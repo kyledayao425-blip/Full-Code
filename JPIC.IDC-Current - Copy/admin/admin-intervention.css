@@ -1,0 +1,2351 @@
+/* =====================================================
+        JPIC.IDC ADMIN INTERVENTIONS
+        PAGE-SPECIFIC CSS ONLY
+====================================================== */
+
+
+/* =====================================================
+                INTERVENTION PAGE
+====================================================== */
+
+.intervention-page{
+
+    width:100%;
+
+    animation:
+        interventionPageIn .4s ease both;
+
+}
+
+
+@keyframes interventionPageIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(8px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+                PAGE INTRO
+====================================================== */
+
+.intervention-intro{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    padding:
+        18px 20px;
+
+    margin-bottom:20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #EAF5EE,
+            #F8FBF9
+        );
+
+    border:
+        1px solid #DCEBE1;
+
+    border-radius:13px;
+
+}
+
+
+.intervention-intro-content{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:13px;
+
+}
+
+
+.intervention-intro-icon{
+
+    width:44px;
+
+    height:44px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+    border-radius:10px;
+
+    background:#DCEFE3;
+
+    color:#247746;
+
+    font-size:17px;
+
+}
+
+
+.intervention-intro-content span{
+
+    display:block;
+
+    color:#4E8062;
+
+    font-size:8px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+.intervention-intro-content h2{
+
+    margin-top:2px;
+
+    color:#1C4029;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+
+.intervention-intro-content p{
+
+    margin-top:3px;
+
+    color:#7D8D83;
+
+    font-size:9px;
+
+}
+
+
+.intervention-period{
+
+    min-width:155px;
+
+    padding-left:20px;
+
+    border-left:
+        1px solid #D5E5DA;
+
+}
+
+
+.intervention-period span{
+
+    display:block;
+
+    color:#819189;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+.intervention-period strong{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#1B5B34;
+
+    font-size:17px;
+
+    font-weight:700;
+
+}
+
+
+.intervention-period small{
+
+    display:block;
+
+    margin-top:3px;
+
+    color:#8D9992;
+
+    font-size:7px;
+
+}
+
+
+/* =====================================================
+                STATISTICS
+====================================================== */
+
+.intervention-statistics{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:12px;
+
+    margin-bottom:20px;
+
+}
+
+
+.intervention-stat-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+    min-height:86px;
+
+    padding:
+        14px;
+
+    background:#FFFFFF;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 3px 12px rgba(20,55,34,.035);
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+
+    animation:
+        interventionStatIn .45s ease both;
+
+}
+
+
+.intervention-stat-card:nth-child(2){
+
+    animation-delay:.05s;
+
+}
+
+
+.intervention-stat-card:nth-child(3){
+
+    animation-delay:.10s;
+
+}
+
+
+.intervention-stat-card:nth-child(4){
+
+    animation-delay:.15s;
+
+}
+
+
+.intervention-stat-card:hover{
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(20,55,34,.07);
+
+}
+
+
+@keyframes interventionStatIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(8px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+.intervention-stat-icon{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+}
+
+
+.intervention-stat-icon.green{
+
+    background:#DFF2E6;
+
+    color:#26784A;
+
+}
+
+
+.intervention-stat-icon.blue{
+
+    background:#E0EFFA;
+
+    color:#347BA9;
+
+}
+
+
+.intervention-stat-icon.orange{
+
+    background:#FFF0D7;
+
+    color:#C58A1C;
+
+}
+
+
+.intervention-stat-icon.red{
+
+    background:#FBE6E6;
+
+    color:#B95A5A;
+
+}
+
+
+.intervention-stat-content span{
+
+    display:block;
+
+    color:#859189;
+
+    font-size:6.5px;
+
+    font-weight:700;
+
+    letter-spacing:.8px;
+
+}
+
+
+.intervention-stat-content strong{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#244330;
+
+    font-size:19px;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+}
+
+
+.intervention-stat-content small{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#9AA49F;
+
+    font-size:7px;
+
+}
+
+
+/* =====================================================
+            INTERVENTION MANAGEMENT CARD
+====================================================== */
+
+.intervention-management-card{
+
+    background:#FFFFFF;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:13px;
+
+    box-shadow:
+        0 3px 13px rgba(20,55,34,.035);
+
+    overflow:hidden;
+
+    animation:
+        interventionCardIn .5s ease both;
+
+}
+
+
+@keyframes interventionCardIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(10px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+            INTERVENTION HEADER
+====================================================== */
+
+.intervention-management-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    padding:
+        18px 20px 15px;
+
+}
+
+
+.intervention-management-title span{
+
+    display:block;
+
+    color:#5C8A6D;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+.intervention-management-title h2{
+
+    margin-top:2px;
+
+    color:#263E30;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+
+.intervention-management-title p{
+
+    margin-top:2px;
+
+    color:#8D9892;
+
+    font-size:8px;
+
+}
+
+
+/* =====================================================
+            INTERVENTION TOOLBAR
+====================================================== */
+
+.intervention-toolbar{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    padding:
+        13px 20px;
+
+    border-top:
+        1px solid #EDF1EE;
+
+    border-bottom:
+        1px solid #E7ECE8;
+
+    background:#FCFDFC;
+
+}
+
+
+/* =====================================================
+                SEARCH
+====================================================== */
+
+.intervention-search{
+
+    width:270px;
+
+    height:35px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:
+        0 10px;
+
+    background:#F8FAF9;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:8px;
+
+    transition:.2s ease;
+
+}
+
+
+.intervention-search:focus-within{
+
+    background:#FFFFFF;
+
+    border-color:#9FC5AA;
+
+    box-shadow:
+        0 0 0 3px rgba(46,139,87,.06);
+
+}
+
+
+.intervention-search i{
+
+    color:#89968F;
+
+    font-size:10px;
+
+}
+
+
+.intervention-search input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#435249;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:9px;
+
+}
+
+
+.intervention-search input::placeholder{
+
+    color:#A0AAA5;
+
+}
+
+
+/* =====================================================
+                FILTER
+====================================================== */
+
+.intervention-filter{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+
+.intervention-filter label{
+
+    color:#68776E;
+
+    font-size:7px;
+
+    font-weight:600;
+
+}
+
+
+.intervention-select-wrapper{
+
+    position:relative;
+
+    width:130px;
+
+    height:35px;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#F8FAF9;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:8px;
+
+}
+
+
+.intervention-select-wrapper > i:first-child{
+
+    margin-left:9px;
+
+    color:#779181;
+
+    font-size:9px;
+
+}
+
+
+.intervention-select-wrapper select{
+
+    width:100%;
+
+    height:100%;
+
+    padding:
+        0 24px 0 7px;
+
+    border:none;
+
+    outline:none;
+
+    appearance:none;
+
+    background:transparent;
+
+    color:#4A5A51;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    cursor:pointer;
+
+}
+
+
+.intervention-select-wrapper .select-arrow{
+
+    position:absolute;
+
+    right:9px;
+
+    color:#8B9890;
+
+    font-size:7px;
+
+    pointer-events:none;
+
+}
+
+
+/* =====================================================
+                DATE FILTER
+====================================================== */
+
+.intervention-date-wrapper{
+
+    width:135px;
+
+    height:35px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:7px;
+
+    padding:
+        0 9px;
+
+    background:#F8FAF9;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:8px;
+
+    transition:.2s ease;
+
+}
+
+
+.intervention-date-wrapper:focus-within{
+
+    background:#FFFFFF;
+
+    border-color:#9FC5AA;
+
+    box-shadow:
+        0 0 0 3px rgba(46,139,87,.06);
+
+}
+
+
+.intervention-date-wrapper i{
+
+    color:#779181;
+
+    font-size:9px;
+
+}
+
+
+.intervention-date-wrapper input{
+
+    width:100%;
+
+    height:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#4A5A51;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+}
+
+
+.intervention-date-wrapper input::-webkit-calendar-picker-indicator{
+
+    cursor:pointer;
+
+    opacity:.55;
+
+}
+
+
+/* =====================================================
+                RESET
+====================================================== */
+
+.reset-intervention-btn{
+
+    height:35px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    padding:
+        0 10px;
+
+    border:
+        1px solid #DFE7E1;
+
+    border-radius:7px;
+
+    background:#FFFFFF;
+
+    color:#718078;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    cursor:pointer;
+
+    transition:.2s ease;
+
+}
+
+
+.reset-intervention-btn:hover{
+
+    background:#F3F8F5;
+
+    border-color:#A7C6B2;
+
+    color:#247746;
+
+}
+
+
+/* =====================================================
+            INTERVENTION LIST HEADING
+====================================================== */
+
+.intervention-list-heading{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:10px;
+
+    padding:
+        14px 20px 10px;
+
+}
+
+
+.intervention-list-heading > div:first-child span{
+
+    color:#7B8981;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:.8px;
+
+}
+
+
+.intervention-record-count{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    color:#89958E;
+
+    font-size:8px;
+
+}
+
+
+.intervention-record-count i{
+
+    color:#6D9A7B;
+
+    font-size:9px;
+
+}
+
+
+/* =====================================================
+        INTERVENTION TABLE
+====================================================== */
+
+.intervention-table-wrapper{
+
+    width:100%;
+
+    overflow-x:auto;
+
+    border-top:
+        1px solid #EDF1EE;
+
+}
+
+
+.intervention-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    table-layout:fixed;
+
+}
+
+
+.intervention-table thead{
+
+    background:#F7FAF8;
+
+}
+
+
+.intervention-table th{
+
+    padding:
+        10px 14px;
+
+    border-bottom:
+        1px solid #E2EAE5;
+
+    color:#718078;
+
+    font-size:6.5px;
+
+    font-weight:700;
+
+    letter-spacing:.8px;
+
+    text-align:left;
+
+    white-space:nowrap;
+
+}
+
+
+.intervention-table th:nth-child(1){
+
+    width:36%;
+
+}
+
+
+.intervention-table th:nth-child(2){
+
+    width:27%;
+
+}
+
+
+.intervention-table th:nth-child(3){
+
+    width:15%;
+
+}
+
+
+.intervention-table th:nth-child(4){
+
+    width:15%;
+
+    text-align:center;
+
+}
+
+
+.intervention-table th:nth-child(5){
+
+    width:12%;
+
+    text-align:center;
+
+}
+
+
+.intervention-table td{
+
+    height:58px;
+
+    padding:
+        9px 14px;
+
+    border-bottom:
+        1px solid #EDF1EE;
+
+    color:#52635A;
+
+    font-size:7.5px;
+
+    vertical-align:middle;
+
+}
+
+
+.intervention-table tbody tr{
+
+    background:#FFFFFF;
+
+    transition:
+        background .2s ease;
+
+}
+
+
+.intervention-table tbody tr:last-child td{
+
+    border-bottom:none;
+
+}
+
+
+.intervention-table tbody tr:hover{
+
+    background:#F9FBFA;
+
+}
+
+
+/* =====================================================
+        SCHOLAR / NAME
+====================================================== */
+
+.intervention-scholar{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    min-width:0;
+
+}
+
+
+.intervention-scholar-photo,
+.intervention-scholar-placeholder{
+
+    width:32px;
+
+    height:32px;
+
+    flex-shrink:0;
+
+    border-radius:50%;
+
+}
+
+
+.intervention-scholar-photo{
+
+    object-fit:cover;
+
+    border:
+        1px solid #DCE7E0;
+
+}
+
+
+.intervention-scholar-placeholder{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#E4F1E8;
+
+    color:#34744D;
+
+    font-size:11px;
+
+}
+
+
+.intervention-scholar > div:last-child{
+
+    min-width:0;
+
+}
+
+
+.intervention-scholar strong{
+
+    display:block;
+
+    color:#31483A;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    line-height:1.35;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+
+.intervention-scholar span{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#98A39D;
+
+    font-size:6.5px;
+
+}
+
+
+/* =====================================================
+        INTERVENTION TYPE
+====================================================== */
+
+.intervention-type{
+
+    display:block;
+
+    color:#40564A;
+
+    font-size:7.5px;
+
+    font-weight:600;
+
+    line-height:1.45;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+
+/* =====================================================
+        DATE
+====================================================== */
+
+.intervention-date{
+
+    color:#65766C;
+
+    font-size:7px;
+
+    white-space:nowrap;
+
+}
+
+
+/* =====================================================
+        VIEW BUTTON
+====================================================== */
+
+.intervention-table .intervention-view-btn{
+
+    height:28px;
+
+    width:100%;
+
+    max-width:145px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:5px;
+
+    padding:
+        0 10px;
+
+    border:
+        1px solid #C7D9CD;
+
+    border-radius:6px;
+
+    background:#F6FAF7;
+
+    color:#34744D;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:7px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    white-space:nowrap;
+
+    transition:.2s ease;
+
+}
+
+
+.intervention-table .intervention-view-btn:hover{
+
+    background:#EAF5EE;
+
+    border-color:#9CBDAB;
+
+    color:#247746;
+
+}
+
+
+.intervention-table .intervention-view-btn i{
+
+    font-size:7px;
+
+}
+
+
+/* =====================================================
+        DELETE BUTTON
+====================================================== */
+
+.intervention-delete-btn{
+
+    height:28px;
+
+    width:100%;
+
+    max-width:72px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:5px;
+
+    padding:
+        0 9px;
+
+    border:
+        1px solid #E5CACA;
+
+    border-radius:6px;
+
+    background:#FFF8F8;
+
+    color:#B65B5B;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:7px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    white-space:nowrap;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease;
+
+}
+
+
+.intervention-delete-btn:hover{
+
+    background:#FCEAEA;
+
+    border-color:#D99D9D;
+
+    color:#A94747;
+
+}
+
+
+.intervention-delete-btn i{
+
+    font-size:7px;
+
+}
+
+
+/* =====================================================
+        ACTION CELL
+====================================================== */
+
+.intervention-table td:nth-child(4),
+.intervention-table td:nth-child(5){
+
+    text-align:center;
+
+}
+
+
+/* =====================================================
+        TABLE EMPTY STATE
+====================================================== */
+
+.intervention-empty{
+
+    display:none;
+
+    padding:
+        45px 20px;
+
+    text-align:center;
+
+}
+
+
+.intervention-empty.show{
+
+    display:block;
+
+}
+
+
+.intervention-empty-icon{
+
+    width:46px;
+
+    height:46px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:
+        0 auto 10px;
+
+    border-radius:50%;
+
+    background:#EFF5F1;
+
+    color:#779281;
+
+    font-size:15px;
+
+}
+
+
+.intervention-empty h3{
+
+    color:#3B4D42;
+
+    font-size:10px;
+
+    font-weight:600;
+
+}
+
+
+.intervention-empty p{
+
+    margin-top:4px;
+
+    color:#929D97;
+
+    font-size:7.5px;
+
+}
+
+
+/* =====================================================
+            INTERVENTION MODAL
+====================================================== */
+
+.intervention-modal{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:9999;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:20px;
+
+}
+
+
+.intervention-modal.show{
+
+    display:flex;
+
+}
+
+
+.intervention-modal-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        rgba(6,38,24,.38);
+
+    backdrop-filter:
+        blur(3px);
+
+}
+
+
+.intervention-modal-card{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    max-width:560px;
+
+    max-height:
+        calc(100vh - 40px);
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#FFFFFF;
+
+    border:
+        1px solid #DDE7E1;
+
+    border-radius:14px;
+
+    box-shadow:
+        0 20px 50px rgba(6,38,24,.18);
+
+    animation:
+        interventionModalIn .25s ease both;
+
+}
+
+
+@keyframes interventionModalIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(12px)
+            scale(.98);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* =====================================================
+            MODAL HEADER
+====================================================== */
+
+.intervention-modal-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    padding:
+        17px 19px;
+
+    border-bottom:
+        1px solid #E9EEEA;
+
+}
+
+
+.intervention-modal-heading{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+}
+
+
+.intervention-modal-icon{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:9px;
+
+    background:#E1F1E7;
+
+    color:#247746;
+
+    font-size:15px;
+
+}
+
+
+.intervention-modal-heading span{
+
+    display:block;
+
+    color:#6B8976;
+
+    font-size:6.5px;
+
+    font-weight:700;
+
+    letter-spacing:.9px;
+
+}
+
+
+.intervention-modal-heading h2{
+
+    margin-top:2px;
+
+    color:#294536;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+.modal-close-btn{
+
+    width:30px;
+
+    height:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:none;
+
+    border-radius:7px;
+
+    background:#F4F7F5;
+
+    color:#7B8981;
+
+    cursor:pointer;
+
+    transition:.2s ease;
+
+}
+
+
+.modal-close-btn:hover{
+
+    background:#E8F0EB;
+
+    color:#285C3C;
+
+}
+
+
+/* =====================================================
+            MODAL BODY
+====================================================== */
+
+.intervention-modal-body{
+
+    overflow-y:auto;
+
+    padding:
+        18px 19px;
+
+}
+
+
+.intervention-modal-body::-webkit-scrollbar{
+
+    width:5px;
+
+}
+
+
+.intervention-modal-body::-webkit-scrollbar-track{
+
+    background:#F2F5F3;
+
+}
+
+
+.intervention-modal-body::-webkit-scrollbar-thumb{
+
+    background:#B7C9BC;
+
+    border-radius:20px;
+
+}
+
+
+/* =====================================================
+            MODAL SECTION LABEL
+====================================================== */
+
+.modal-section-label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#6F8377;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:.7px;
+
+}
+
+
+/* =====================================================
+            SCHOLAR SECTION
+====================================================== */
+
+.modal-scholar-section{
+
+    padding-bottom:15px;
+
+    border-bottom:
+        1px solid #EDF1EE;
+
+}
+
+
+.modal-scholar-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:11px;
+
+    padding:10px;
+
+    background:#F8FAF9;
+
+    border:
+        1px solid #E8EEEA;
+
+    border-radius:9px;
+
+}
+
+
+.modal-scholar-avatar{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+    overflow:hidden;
+
+    border-radius:9px;
+
+    background:#E2F1E7;
+
+    color:#26784A;
+
+    font-size:14px;
+
+}
+
+
+.modal-scholar-avatar img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+
+.modal-scholar-info{
+
+    min-width:0;
+
+}
+
+
+.modal-scholar-info h3{
+
+    color:#30483A;
+
+    font-size:10px;
+
+    font-weight:600;
+
+}
+
+
+.modal-scholar-info span{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#829189;
+
+    font-size:7px;
+
+}
+
+
+.modal-scholar-info small{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#9AA49F;
+
+    font-size:7px;
+
+}
+
+
+/* =====================================================
+            MODAL STATUS
+====================================================== */
+
+.modal-status-row{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    padding:
+        14px 0;
+
+    border-bottom:
+        1px solid #EDF1EE;
+
+}
+
+
+.modal-status-row > div{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+
+.modal-status-label{
+
+    display:block;
+
+    color:#89968F;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:.7px;
+
+}
+
+
+.modal-status-row .intervention-status{
+
+    margin-top:5px;
+
+}
+
+
+.modal-priority-container{
+
+    align-items:flex-end !important;
+
+}
+
+
+.modal-priority-container .intervention-priority{
+
+    margin-top:5px;
+
+}
+
+
+/* =====================================================
+            MODAL DETAIL GRID
+====================================================== */
+
+.modal-detail-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap:9px;
+
+    margin-top:16px;
+
+}
+
+
+.modal-detail-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    min-width:0;
+
+    padding:10px;
+
+    background:#F8FAF9;
+
+    border:
+        1px solid #E8EEEA;
+
+    border-radius:8px;
+
+}
+
+
+.modal-detail-icon{
+
+    width:30px;
+
+    height:30px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+    border-radius:7px;
+
+    background:#E5F1E9;
+
+    color:#34744D;
+
+    font-size:10px;
+
+}
+
+
+.modal-detail-item > div:last-child{
+
+    min-width:0;
+
+}
+
+
+.modal-detail-item span{
+
+    display:block;
+
+    color:#9AA49F;
+
+    font-size:6px;
+
+    font-weight:600;
+
+}
+
+
+.modal-detail-item strong{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#40564A;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+
+/* =====================================================
+            MODAL INFORMATION
+====================================================== */
+
+.modal-information-section{
+
+    margin-top:17px;
+
+    padding-top:15px;
+
+    border-top:
+        1px solid #EDF1EE;
+
+}
+
+
+.modal-information-section > span{
+
+    display:block;
+
+    color:#6F8377;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:.7px;
+
+}
+
+
+.modal-information-section p{
+
+    margin-top:7px;
+
+    color:#68786F;
+
+    font-size:8.5px;
+
+    line-height:1.7;
+
+    white-space:pre-line;
+
+}
+
+
+/* =====================================================
+            MODAL FOOTER
+====================================================== */
+
+.intervention-modal-footer{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:flex-end;
+
+    gap:7px;
+
+    padding:
+        13px 19px;
+
+    border-top:
+        1px solid #E9EEEA;
+
+    background:#FCFDFC;
+
+}
+
+
+.modal-secondary-btn{
+
+    height:32px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    padding:
+        0 12px;
+
+    border:
+        1px solid #DFE7E1;
+
+    border-radius:7px;
+
+    background:#FFFFFF;
+
+    color:#718078;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.2s ease;
+
+}
+
+
+.modal-secondary-btn:hover{
+
+    background:#F3F8F5;
+
+    color:#247746;
+
+}
+
+
+/* =====================================================
+            RESPONSIVE
+====================================================== */
+
+@media(max-width:1150px){
+
+    .intervention-toolbar{
+
+        align-items:stretch;
+
+    }
+
+
+    .intervention-search{
+
+        width:100%;
+
+    }
+
+
+    .intervention-filter{
+
+        flex:1;
+
+    }
+
+
+    .intervention-select-wrapper{
+
+        width:100%;
+
+    }
+
+
+    .intervention-date-wrapper{
+
+        width:100%;
+
+    }
+
+}
+
+
+@media(max-width:1050px){
+
+    .intervention-statistics{
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+
+@media(max-width:800px){
+
+    .intervention-intro{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+    }
+
+
+    .intervention-period{
+
+        width:100%;
+
+        padding:
+            12px 0 0;
+
+        border-left:none;
+
+        border-top:
+            1px solid #D5E5DA;
+
+    }
+
+
+    .intervention-management-header{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+    }
+
+
+    .intervention-toolbar{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+
+    .intervention-filter{
+
+        width:100%;
+
+    }
+
+
+    .intervention-select-wrapper{
+
+        width:100%;
+
+    }
+
+
+    .intervention-date-wrapper{
+
+        width:100%;
+
+    }
+
+
+    .reset-intervention-btn{
+
+        width:100%;
+
+    }
+
+
+    .intervention-table{
+
+        min-width:760px;
+
+    }
+
+
+    .intervention-table-wrapper{
+
+        overflow-x:auto;
+
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .intervention-statistics{
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .intervention-intro-content{
+
+        align-items:flex-start;
+
+    }
+
+
+    .intervention-intro-icon{
+
+        width:38px;
+
+        height:38px;
+
+        font-size:14px;
+
+    }
+
+
+    .intervention-intro-content h2{
+
+        font-size:14px;
+
+    }
+
+
+    .intervention-management-header{
+
+        padding:
+            16px;
+
+    }
+
+
+    .intervention-toolbar{
+
+        padding:
+            12px 16px;
+
+    }
+
+
+    .intervention-list-heading{
+
+        padding:
+            13px 16px 9px;
+
+    }
+
+
+    .intervention-table{
+
+        min-width:720px;
+
+    }
+
+
+    .intervention-modal{
+
+        padding:12px;
+
+    }
+
+
+    .intervention-modal-card{
+
+        max-height:
+            calc(100vh - 24px);
+
+    }
+
+
+    .modal-detail-grid{
+
+        grid-template-columns:
+            1fr;
+
+    }
+
+
+    .intervention-modal-footer{
+
+        flex-direction:column;
+
+    }
+
+
+    .modal-secondary-btn{
+
+        width:100%;
+
+    }
+
+}

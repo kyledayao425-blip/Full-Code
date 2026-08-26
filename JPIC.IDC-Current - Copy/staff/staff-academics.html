@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Academic Records | JPIC.IDC</title>
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../image/JPIC.IDC LOGO.png"
+    >
+
+    <!-- GLOBAL CSS -->
+    <link
+        rel="stylesheet"
+        href="../multivalue/global.css"
+    >
+
+    <!-- ACADEMIC CSS -->
+    <link
+        rel="stylesheet"
+        href="staff-academics.css"
+    >
+
+    <!-- FONT AWESOME -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+
+        <div class="logo-section">
+
+            <img
+                src="../image/JPIC.IDC LOGO.png"
+                alt="JPIC.IDC Logo"
+                class="logo-image"
+            >
+
+            <h2>JPIC.IDC</h2>
+
+            <p>Scholarship Management</p>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- NAVIGATION -->
+
+        <ul class="menu">
+
+            <li>
+
+                <a href="staff-dashboard.html">
+
+                    <i class="fa-solid fa-table-columns"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-scholars.html">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <span>Scholars</span>
+
+                </a>
+
+            </li>
+
+
+            <li class="active">
+
+                <a href="staff-academics.html">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    <span>Academics</span>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-allowance.html">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    <span>Allowance</span>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-intervention.html">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    <span>Intervention</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+
+        <!-- =================================================
+             PROFILE
+        ================================================== -->
+
+        <div class="profile-wrapper">
+
+            <div
+                class="profile-card"
+                id="profileCard"
+            >
+
+                <img
+                    src="../image/Sir John.PNG"
+                    alt="Profile"
+                >
+
+                <div class="profile-info">
+
+                    <h4>John Moreto</h4>
+
+                    <span>Staff</span>
+
+                </div>
+
+                <i
+                    class="fa-solid fa-chevron-down profile-arrow"
+                ></i>
+
+            </div>
+
+
+            <div
+                class="profile-menu"
+                id="profileMenu"
+            >
+
+                <a href="staff-profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+
+                <a
+                    href="../index.html"
+                    class="logout"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main">
+
+
+        <!-- =================================================
+             TOPBAR
+        ================================================== -->
+
+        <header class="topbar">
+
+            <div class="top-right">
+
+                <div class="date-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <select id="academicDate">
+
+                        <option>
+                            Loading date...
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    class="settings"
+                    type="button"
+                >
+
+                    <i class="fa-solid fa-gear"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             PAGE TITLE
+        ================================================== -->
+
+        <section class="page-title">
+
+    <div class="page-title-content">
+
+        <h2>
+            Academic Management
+        </h2>
+
+        <p>
+            Manage scholars academic record and evaluation
+        </p>
+
+    </div>
+
+    <button
+        type="button"
+        id="viewAllRecordsButton"
+        class="view-all-records-button"
+    >
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <span>View All Records</span>
+    </button>
+
+</section>
+
+
+
+        <!-- =================================================
+             STATISTICS
+        ================================================== -->
+
+        <section class="stats">
+
+
+            <!-- TOTAL -->
+
+            <div class="stat-card">
+
+                <div class="icon green">
+
+                    <i class="fa-solid fa-users"></i>
+
+                </div>
+
+                <div>
+
+                    <small>
+                        Total Evaluated
+                    </small>
+
+                    <h2 id="totalEvaluated">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- WARNING -->
+
+            <div class="stat-card">
+
+                <div class="icon red">
+
+                    <i class="fa-solid fa-circle-exclamation"></i>
+
+                </div>
+
+                <div>
+
+                    <small>
+                        Academic Warning
+                    </small>
+
+                    <h2 id="academicWarning">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- PENDING -->
+
+            <div class="stat-card">
+
+                <div class="icon blue">
+
+                    <i class="fa-solid fa-file-pen"></i>
+
+                </div>
+
+                <div>
+
+                    <small>
+                        Pending Grade
+                    </small>
+
+                    <h2 id="pendingGrade">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ACADEMIC TABLE
+        ================================================== -->
+
+        <section class="table-section">
+
+
+            <!-- TABLE HEADER -->
+
+            <div class="table-header">
+
+                <div>
+
+                    <h3>
+                        Scholar Academic Records
+                    </h3>
+
+                    <p>
+                        Monitor and evaluate scholar academic performance
+                    </p>
+
+                </div>
+
+
+                <div class="actions">
+
+                    <button
+                        type="button"
+                        id="filterButton"
+                    >
+
+                        <i class="fa-solid fa-filter"></i>
+
+                        Filter
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="refreshAcademics"
+                    >
+
+                        <i class="fa-solid fa-rotate"></i>
+
+                        Refresh
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SEARCH / FILTER
+            ================================================== -->
+
+            <div class="academic-toolbar">
+
+
+                <div class="academic-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="academicSearch"
+                        placeholder="Search scholar, school or ID..."
+                        autocomplete="off"
+                    >
+
+                </div>
+
+
+                <select id="academicStatusFilter">
+
+                    <option value="">
+                        All Academic Status
+                    </option>
+
+                    <option value="Active">
+                        Active
+                    </option>
+
+                    <option value="For Review">
+                        For Review
+                    </option>
+
+                    <option value="On Hold">
+                        On Hold
+                    </option>
+
+                    <option value="Pending">
+                        Pending
+                    </option>
+
+                    <option value="Inactive">
+                        Inactive
+                    </option>
+
+                </select>
+
+
+                <select id="academicLevelFilter">
+
+                    <option value="">
+                        All School Levels
+                    </option>
+
+                    <option value="Elementary">
+                        Elementary
+                    </option>
+
+                    <option value="Junior High School">
+                        Junior High School
+                    </option>
+
+                    <option value="Senior High School">
+                        Senior High School
+                    </option>
+
+                    <option value="High School">
+                        High School
+                    </option>
+
+                    <option value="College">
+                        College
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TABLE
+            ================================================== -->
+
+            <div class="table-scroll">
+
+                <table id="academicTable">
+<thead>
+
+    <tr>
+
+        <th>
+            Scholar Name
+        </th>
+
+        <th>
+            School
+        </th>
+
+        <th>
+            Grade / Level
+        </th>
+
+        <th>
+            Average Grade
+        </th>
+
+        <th>
+            Status
+        </th>
+
+    </tr>
+
+</thead>
+
+                    <tbody id="academicTableBody">
+
+                        <tr>
+
+                            <td
+                                colspan="5"
+                                class="loading-row"
+                            >
+
+                                <i
+                                    class="fa-solid fa-spinner fa-spin"
+                                ></i>
+
+                                Loading academic records...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TABLE FOOTER
+            ================================================== -->
+
+            <div class="table-footer">
+
+                <span id="academicTableInfo">
+
+                    Loading records...
+
+                </span>
+
+
+                <div class="academic-pagination">
+
+                    <button
+                        type="button"
+                        id="previousPage"
+                        disabled
+                    >
+
+                        <i class="fa-solid fa-chevron-left"></i>
+
+                    </button>
+
+
+                    <span id="academicPageNumber">
+                        1 / 1
+                    </span>
+
+
+                    <button
+                        type="button"
+                        id="nextPage"
+                        disabled
+                    >
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         RIGHT PANEL
+    ====================================================== -->
+
+    <aside class="right-panel">
+
+
+        <div class="announcement-header">
+
+            <img
+                class="annoucment-pic"
+                src="../image/JPIC.IDC LOGO.png"
+                alt="JPIC.IDC"
+            >
+
+            <div>
+
+                <h3>
+                    Information & Announcement Area
+                </h3>
+
+                <button type="button">
+                    All Staff
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ANNOUNCEMENT -->
+
+        <div class="card">
+
+            <h4>
+
+                <i class="fa-solid fa-bullhorn"></i>
+
+                Announcement Overview
+
+            </h4>
+
+
+            <p>
+
+                Good day everyone!
+
+                As we kickstart this new school year,
+                monthly reports for all scholars are
+                requested.
+
+                Please include academic performance,
+                attendance, counseling updates and
+                community involvement.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- PREPARATION -->
+
+        <div class="card">
+
+            <h4>
+
+                <i class="fa-solid fa-file-circle-check"></i>
+
+                What We Need to Prepare
+
+            </h4>
+
+
+            <ul>
+
+                <li>
+                    Complete Monthly Scholar Monitoring
+                </li>
+
+                <li>
+                    Update Scholar Academic Records
+                </li>
+
+                <li>
+                    Identify Scholars Requiring Intervention
+                </li>
+
+                <li>
+                    Strengthen Communication
+                </li>
+
+                <li>
+                    100% On-Time Report Submission
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- REMINDER -->
+
+        <div class="card">
+
+            <h4>
+
+                <i class="fa-regular fa-bell"></i>
+
+                Important Reminder
+
+            </h4>
+
+
+            <p>
+
+                Ensure that all reports are submitted
+                before the designated deadline together
+                with complete documentation.
+
+            </p>
+
+
+            <button
+                class="acknowledge"
+                type="button"
+            >
+
+                ACKNOWLEDGE
+
+            </button>
+
+        </div>
+
+    </aside>
+
+</div>
+
+
+
+<!-- =========================================================
+     ACADEMIC RECORD MODAL
+========================================================= -->
+
+<div
+    class="academic-modal-overlay"
+    id="academicModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="academic-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="academicModalTitle"
+    >
+
+
+        <!-- =================================================
+             MODAL HEADER
+        ================================================== -->
+
+        <div class="academic-modal-header">
+
+            <div class="academic-modal-profile">
+
+                <img
+                    id="academicModalPhoto"
+                    src="../image/JPIC.IDC LOGO.png"
+                    alt="Scholar"
+                >
+
+                <div>
+
+                    <span class="academic-modal-label">
+                        Academic Monitoring
+                    </span>
+
+                    <h2 id="academicModalTitle">
+                        Scholar Academic Record
+                    </h2>
+
+                    <p id="academicModalScholarId">
+                        Scholar ID
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="academic-modal-close"
+                id="academicModalClose"
+                aria-label="Close"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- =================================================
+             MODAL BODY
+        ================================================== -->
+
+        <div class="academic-modal-body">
+
+
+            <!-- ACADEMIC INFORMATION -->
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3>
+                            Academic Information
+                        </h3>
+
+                        <p>
+                            Current academic information of the scholar.
+                        </p>
+
+                    </div>
+
+
+                    <span
+                        id="academicModalStatus"
+                        class="academic-status status-active"
+                    >
+                        Active
+                    </span>
+
+                </div>
+
+
+                <div class="academic-info-grid">
+
+
+                    <div class="academic-info-item">
+
+                        <span>
+                            School
+                        </span>
+
+                        <strong id="academicModalSchool">
+                            Not provided
+                        </strong>
+
+                    </div>
+
+
+                    <div class="academic-info-item">
+
+                        <span>
+                            School Level
+                        </span>
+
+                        <strong id="academicModalLevel">
+                            Not provided
+                        </strong>
+
+                    </div>
+
+
+                    <div class="academic-info-item">
+
+                        <span>
+                            Grade / Year
+                        </span>
+
+                        <strong id="academicModalGrade">
+                            Not provided
+                        </strong>
+
+                    </div>
+
+
+                    <div class="academic-info-item">
+
+                        <span>
+                            Average Grade / GPA
+                        </span>
+
+                        <strong id="academicModalAverage">
+                            Pending
+                        </strong>
+
+                    </div>
+
+
+                    <div class="academic-info-item">
+
+                        <span>
+                            Target Grade
+                        </span>
+
+                        <strong id="academicModalTarget">
+                            Not provided
+                        </strong>
+
+                    </div>
+
+
+                    <div class="academic-info-item">
+
+                        <span>
+                            Scholar Status
+                        </span>
+
+                        <strong id="academicModalScholarStatus">
+                            Active
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- STUDY INFORMATION -->
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3>
+                            Study Information
+                        </h3>
+
+                        <p>
+                            Recorded academic concerns and reasons.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="academic-text-grid">
+
+
+                    <div class="academic-text-item">
+
+                        <span>
+                            Study Problem
+                        </span>
+
+                        <div
+                            class="academic-text-box"
+                            id="academicModalProblem"
+                        >
+                            No study problem recorded.
+                        </div>
+
+                    </div>
+
+
+                    <div class="academic-text-item">
+
+                        <span>
+                            Study Reason
+                        </span>
+
+                        <div
+                            class="academic-text-box"
+                            id="academicModalReason"
+                        >
+                            No study reason recorded.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- MONITORING HISTORY -->
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3>
+                            Monitoring History
+                        </h3>
+
+                        <p>
+                            Previous academic monitoring activities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- LATEST UPDATE -->
+
+                <div
+                    class="academic-latest-update"
+                    id="academicLatestUpdate"
+                >
+
+                    <div class="academic-latest-icon">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    </div>
+
+
+                    <div class="academic-latest-content">
+
+                        <span class="academic-latest-label">
+                            Latest Update
+                        </span>
+
+                        <strong id="academicLatestUpdateDate">
+                            No update recorded
+                        </strong>
+
+                        <small id="academicLatestUpdateTitle">
+                            No academic update recorded yet.
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- HISTORY -->
+
+                <div
+                    id="academicHistory"
+                    class="academic-history"
+                >
+
+                    <div class="academic-history-empty">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        No monitoring history recorded yet.
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+
+        <!-- =================================================
+             MODAL FOOTER
+        ================================================== -->
+
+        <div class="academic-modal-footer">
+
+            <button
+                type="button"
+                class="academic-secondary-button"
+                id="academicModalCancel"
+            >
+
+                Close
+
+            </button>
+
+
+            <button
+                type="button"
+                class="academic-primary-button"
+                id="academicEditButton"
+            >
+
+                <i class="fa-solid fa-pen-to-square"></i>
+
+                Add+ Academic Record
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================================================
+     ALL ACADEMIC MONITORING HISTORY MODAL
+========================================================= -->
+
+<div
+    class="academic-modal-overlay"
+    id="academicAllRecordsModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="academic-modal academic-all-records-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="academicAllRecordsTitle"
+    >
+
+        <!-- HEADER -->
+
+        <div class="academic-modal-header">
+
+            <div>
+
+                <span class="academic-modal-label">
+                    Academic Monitoring
+                </span>
+
+                <h2 id="academicAllRecordsTitle">
+                    Recent Academic Updates
+                </h2>
+
+                <p>
+                    View all recently updated academic monitoring activities.
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="academic-modal-close"
+                id="academicAllRecordsClose"
+                aria-label="Close"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- BODY -->
+
+        <div class="academic-modal-body">
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3>
+                            Academic Monitoring History
+                        </h3>
+
+                        <p>
+                            Recent scholar academic activities arranged from newest to oldest.
+                        </p>
+
+                    </div>
+
+                    <span
+                        id="academicAllRecordsCount"
+                        class="academic-history-count"
+                    >
+                        0 Updates
+                    </span>
+
+                </div>
+
+
+                <!-- ACTIVITY TABLE -->
+
+                <div
+                    class="academic-all-records-table-wrapper"
+                    id="academicAllRecordsBody"
+                >
+
+                    <div class="academic-all-records-loading">
+
+                        <i class="fa-solid fa-spinner fa-spin"></i>
+
+                        Loading monitoring history...
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <div class="academic-modal-footer">
+
+            <button
+                type="button"
+                class="academic-secondary-button"
+                id="academicAllRecordsCloseButton"
+            >
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     HISTORY DETAIL MODAL
+========================================================= -->
+
+<div
+    class="academic-modal-overlay"
+    id="academicHistoryModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="academic-modal academic-history-detail-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="academicHistoryModalTitle"
+    >
+
+
+        <!-- HEADER -->
+
+        <div class="academic-modal-header">
+
+            <div>
+
+                <span class="academic-modal-label">
+                    Academic Monitoring
+                </span>
+
+                <h2 id="academicHistoryModalTitle">
+                    Previous Academic Record
+                </h2>
+
+                <p id="academicHistoryModalDate">
+                    Record date
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="academic-modal-close"
+                id="academicHistoryModalClose"
+                aria-label="Close history record"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- BODY -->
+
+        <div class="academic-modal-body">
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3 id="academicHistoryModalRecordTitle">
+                            Academic Record
+                        </h3>
+
+                        <p>
+                            Previous information stored in monitoring history.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="academicHistoryModalContent"
+                    class="academic-info-grid"
+                >
+
+                    <!-- Generated by JavaScript -->
+
+                </div>
+
+            </section>
+
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3>
+                            Change Description
+                        </h3>
+
+                        <p>
+                            Details recorded for this monitoring activity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="academicHistoryModalDescription"
+                    class="academic-text-box"
+                >
+
+                    No description available.
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+
+        <!-- FOOTER -->
+
+        <div class="academic-modal-footer">
+
+            <button
+                type="button"
+                class="academic-secondary-button"
+                id="academicHistoryModalCloseButton"
+            >
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================================================
+     ALL ACADEMIC RECORDS MODAL
+========================================================= -->
+
+<div
+    class="academic-modal-overlay"
+    id="academicAllRecordsModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="academic-modal academic-all-records-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="academicAllRecordsTitle"
+    >
+
+        <!-- HEADER -->
+
+        <div class="academic-modal-header">
+
+            <div>
+
+                <span class="academic-modal-label">
+                    Academic Monitoring
+                </span>
+
+                <h2 id="academicAllRecordsTitle">
+                    Recent Academic Updates
+                </h2>
+
+                <p>
+                    View all recently updated academic records.
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="academic-modal-close"
+                id="academicAllRecordsClose"
+                aria-label="Close"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- BODY -->
+
+        <div class="academic-modal-body">
+
+            <section class="academic-modal-section">
+
+                <div class="academic-section-heading">
+
+                    <div>
+
+                        <h3>
+                            Academic Monitoring History
+                        </h3>
+
+                        <p>
+                            Recently updated scholar academic records,
+                            arranged from newest to oldest.
+                        </p>
+
+                    </div>
+
+                    <span
+                        class="academic-record-count"
+                        id="academicAllRecordsCount"
+                    >
+                        0 Records
+                    </span>
+
+                </div>
+
+
+                <!-- TABLE -->
+
+                <div class="academic-all-records-table-wrapper">
+
+                    <table
+                        class="academic-all-records-table"
+                        id="academicAllRecordsTable"
+                    >
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Scholar
+                                </th>
+
+                                <th>
+                                    School
+                                </th>
+
+                                <th>
+                                    Academic Status
+                                </th>
+
+                                <th>
+                                    Update
+                                </th>
+
+                                <th>
+                                    Date
+                                </th>
+
+                                <th>
+                                    Action
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody
+                            id="academicAllRecordsBody"
+                        >
+
+                            <tr>
+
+                                <td
+                                    colspan="6"
+                                    class="academic-all-records-loading"
+                                >
+
+                                    <i class="fa-solid fa-spinner fa-spin"></i>
+
+                                    Loading recent academic updates...
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <div class="academic-modal-footer">
+
+            <button
+                type="button"
+                class="academic-secondary-button"
+                id="academicAllRecordsCloseButton"
+            >
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script src="../multivalue/main.js"></script>
+
+<script src="staff-academics.js?v=20260818"></script>
+
+
+</body>
+
+</html>

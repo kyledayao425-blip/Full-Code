@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Profile | JPIC.IDC</title>
+
+    <!-- MAIN PROFILE CSS -->
+    <link rel="stylesheet" href="admin-profile.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-container">
+
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <!--
+            =================================================
+            KEEP YOUR EXISTING ADMIN SIDEBAR HERE
+            =================================================
+
+            Do NOT replace your current sidebar.
+
+            Keep:
+            - JPIC.IDC logo
+            - Dashboard
+            - Users
+            - Tracking
+            - Reports
+            - Sponsors
+            - Admin Profile
+            - Profile dropdown
+            - Logout
+        -->
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+             PAGE HEADER
+        ================================================== -->
+
+        <header class="page-header">
+
+
+            <div class="header-left">
+
+
+                <button
+                    type="button"
+                    class="back-btn"
+                    onclick="goBack()"
+                    aria-label="Go back">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                </button>
+
+
+                <div class="page-heading">
+
+                    <h1>Profile</h1>
+
+                    <p>
+                        Manage your account and personal information
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================================
+             PROFILE HERO
+        ================================================== -->
+
+        <section class="profile-hero">
+
+
+            <div class="profile-identity">
+
+
+                <!-- PROFILE IMAGE -->
+
+                <div class="profile-avatar">
+
+                    <img
+                        src="/image/sample Profile.webp"
+                        alt="Ann Heasuff">
+
+                </div>
+
+
+
+                <!-- PROFILE DETAILS -->
+
+                <div class="profile-information">
+
+
+                    <div class="name-line">
+
+                        <h2>Ann Heasuff</h2>
+
+
+                        <span class="status-badge">
+
+                            <span class="status-dot"></span>
+
+                            Active
+
+                        </span>
+
+                    </div>
+
+
+                    <p class="profile-role">
+
+                        Student Welfare Worker
+
+                    </p>
+
+
+                    <div class="profile-meta">
+
+
+                        <span>
+
+                            <i class="fa-regular fa-id-badge"></i>
+
+                            SW-2021-230
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-solid fa-building"></i>
+
+                            Scholarship Office
+
+                        </span>
+
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Talisay City
+
+                        </span>
+
+
+                    </div>
+
+
+                    <div class="profile-email">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <span>
+                            ann.heasuff@jpic.idc
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- EDIT BUTTON -->
+
+            <button
+                type="button"
+                class="edit-profile-btn"
+                id="editProfileBtn">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Edit Profile
+
+            </button>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             ACCOUNT OVERVIEW
+        ================================================== -->
+
+        <section class="overview-section">
+
+
+            <div class="section-title">
+
+                <div>
+
+                    <h3>Account Overview</h3>
+
+                    <p>
+                        Quick summary of your account
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="overview-grid">
+
+
+                <!-- ASSIGNED SCHOLARS -->
+
+                <div class="overview-card">
+
+
+                    <div class="overview-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <div class="overview-content">
+
+                        <span>
+                            Assigned Scholars
+                        </span>
+
+                        <strong>
+                            24
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- YEARS OF SERVICE -->
+
+                <div class="overview-card">
+
+
+                    <div class="overview-icon">
+
+                        <i class="fa-regular fa-calendar"></i>
+
+                    </div>
+
+
+                    <div class="overview-content">
+
+                        <span>
+                            Years of Service
+                        </span>
+
+                        <strong>
+                            1.2
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ACCOUNT ROLE -->
+
+                <div class="overview-card">
+
+
+                    <div class="overview-icon">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                    </div>
+
+
+                    <div class="overview-content">
+
+                        <span>
+                            Account Role
+                        </span>
+
+                        <strong class="role-value">
+                            Administrator
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             INFORMATION LAYOUT
+        ================================================== -->
+
+        <div class="information-layout">
+
+
+
+            <!-- =================================================
+                 PERSONAL INFORMATION
+            ================================================== -->
+
+            <section class="profile-section">
+
+
+                <div class="section-header">
+
+
+                    <div class="section-heading">
+
+
+                        <div class="section-icon">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Personal Information
+                            </h3>
+
+                            <p>
+                                Basic information associated with your account
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="details-grid">
+
+
+                    <div class="detail-item">
+
+                        <span>Full Name</span>
+
+                        <strong>
+                            Ann Heasuff
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Employee ID</span>
+
+                        <strong>
+                            SW-2021-230
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Gender</span>
+
+                        <strong>
+                            Female
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Date of Birth</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Nationality</span>
+
+                        <strong>
+                            Filipino
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Date Hired</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================================
+                 WORK INFORMATION
+            ================================================== -->
+
+            <section class="profile-section">
+
+
+                <div class="section-header">
+
+
+                    <div class="section-heading">
+
+
+                        <div class="section-icon">
+
+                            <i class="fa-solid fa-briefcase"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Work Information
+                            </h3>
+
+                            <p>
+                                Current employment details
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="details-grid">
+
+
+                    <div class="detail-item">
+
+                        <span>Position</span>
+
+                        <strong>
+                            Student Welfare Worker
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Department</span>
+
+                        <strong>
+                            Scholarship Office
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Work Location</span>
+
+                        <strong>
+                            Talisay City
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Supervisor</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Years of Service</span>
+
+                        <strong>
+                            1.2 Years
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Employee Level</span>
+
+                        <strong>
+                            Administrator
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================================
+                 CONTACT INFORMATION
+            ================================================== -->
+
+            <section class="profile-section">
+
+
+                <div class="section-header">
+
+
+                    <div class="section-heading">
+
+
+                        <div class="section-icon">
+
+                            <i class="fa-solid fa-address-book"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Contact Information
+                            </h3>
+
+                            <p>
+                                Contact and emergency information
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="details-grid">
+
+
+                    <div class="detail-item">
+
+                        <span>Email Address</span>
+
+                        <strong>
+                            ann.heasuff@jpic.idc
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Mobile Number</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Current Address</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Emergency Contact</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Emergency Phone</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="detail-item">
+
+                        <span>Relationship</span>
+
+                        <strong>
+                            —
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =================================================
+                 ACCOUNT & SECURITY
+            ================================================== -->
+
+            <section class="profile-section">
+
+
+                <div class="section-header">
+
+
+                    <div class="section-heading">
+
+
+                        <div class="section-icon">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Account & Security
+                            </h3>
+
+                            <p>
+                                Account access and security information
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="security-list">
+
+
+                    <div class="security-row">
+
+
+                        <div class="security-left">
+
+
+                            <div class="security-small-icon">
+
+                                <i class="fa-solid fa-user-shield"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Account Status
+                                </span>
+
+                                <strong>
+                                    Active
+                                </strong>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <span class="security-status active">
+                            Active
+                        </span>
+
+
+                    </div>
+
+
+
+                    <div class="security-row">
+
+
+                        <div class="security-left">
+
+
+                            <div class="security-small-icon">
+
+                                <i class="fa-solid fa-key"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Password
+                                </span>
+
+                                <strong>
+                                    Last changed recently
+                                </strong>
+
+                            </div>
+
+
+                        </div>
+
+
+                        <button
+                            type="button"
+                            class="security-action"
+                            id="changePasswordBtn">
+
+                            Change Password
+
+                        </button>
+
+
+                    </div>
+
+
+
+                    <div class="security-row">
+
+
+                        <div class="security-left">
+
+
+                            <div class="security-small-icon">
+
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <span>
+                                    Last Login
+                                </span>
+
+                                <strong>
+                                    Today
+                                </strong>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+        </div>
+
+
+    </main>
+
+</div>
+
+
+
+<!-- =========================================================
+     EDIT PROFILE MODAL
+========================================================= -->
+
+<div
+    class="modal-overlay"
+    id="profileModal">
+
+
+    <div
+        class="profile-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle">
+
+
+        <div class="modal-header">
+
+
+            <div>
+
+                <h3 id="modalTitle">
+                    Edit Profile
+                </h3>
+
+                <p>
+                    Update your account information
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="modal-close"
+                id="closeModalBtn"
+                aria-label="Close">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+        </div>
+
+
+
+        <form id="profileForm">
+
+
+            <div class="modal-body">
+
+
+                <div class="modal-form-grid">
+
+
+                    <div class="modal-field">
+
+                        <label for="editFullName">
+                            Full Name
+                        </label>
+
+                        <input
+                            id="editFullName"
+                            type="text"
+                            value="Ann Heasuff">
+
+                    </div>
+
+
+                    <div class="modal-field">
+
+                        <label for="editEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            id="editEmail"
+                            type="email"
+                            value="ann.heasuff@jpic.idc">
+
+                    </div>
+
+
+                    <div class="modal-field">
+
+                        <label for="editMobile">
+                            Mobile Number
+                        </label>
+
+                        <input
+                            id="editMobile"
+                            type="text"
+                            placeholder="Enter mobile number">
+
+                    </div>
+
+
+                    <div class="modal-field">
+
+                        <label for="editAddress">
+                            Current Address
+                        </label>
+
+                        <input
+                            id="editAddress"
+                            type="text"
+                            placeholder="Enter current address">
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="modal-footer">
+
+
+                <button
+                    type="button"
+                    class="cancel-btn"
+                    id="cancelModalBtn">
+
+                    Cancel
+
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="save-btn">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Save Changes
+
+                </button>
+
+
+            </div>
+
+
+        </form>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="admin-profile.js"></script>
+
+</body>
+
+</html>

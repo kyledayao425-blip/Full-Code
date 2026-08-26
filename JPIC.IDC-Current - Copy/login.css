@@ -1,0 +1,1014 @@
+/* =========================================================
+   JPIC.IDC
+   SCHOLARSHIP MANAGEMENT SYSTEM
+   LOGIN PAGE
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================================================
+   HTML / BODY
+========================================================= */
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+
+body {
+    background: #ffffff;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.container {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+}
+
+
+/* =========================================================
+   LEFT PANEL
+========================================================= */
+
+.left-panel {
+
+    width: 41.1%;
+    height: 100vh;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            140deg,
+            #0a4c2c 0%,
+            #14683a 45%,
+            #23884d 75%,
+            #31985a 100%
+        );
+}
+
+
+/* =========================================================
+   LEFT DECORATIVE CURVES
+========================================================= */
+
+.left-panel::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 760px;
+    height: 760px;
+
+    border-radius: 50%;
+
+    left: -520px;
+    bottom: -475px;
+
+    border: 1.5px solid rgba(154, 239, 176, 0.25);
+
+    transform: rotate(12deg);
+
+}
+
+
+/* =========================================================
+   SECOND DECORATIVE CURVE
+========================================================= */
+
+.left-panel::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 650px;
+    height: 650px;
+
+    border-radius: 50%;
+
+    right: -420px;
+    top: -320px;
+
+    border: 1.5px solid rgba(154, 239, 176, 0.24);
+
+}
+
+
+/* =========================================================
+   ADDITIONAL CURVES
+========================================================= */
+
+.left-panel .overlay::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 720px;
+    height: 190px;
+
+    border: 1.5px solid rgba(154, 239, 176, 0.24);
+
+    border-radius: 50%;
+
+    left: -520px;
+    top: 80px;
+
+    transform: rotate(-8deg);
+
+}
+
+
+/* =========================================================
+   OVERLAY
+========================================================= */
+
+.overlay {
+
+    width: 100%;
+    height: 100%;
+
+    position: relative;
+
+    z-index: 10;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   LOGO PLACEHOLDER
+   Uses your actual logo
+========================================================= */
+
+.logo-placeholder {
+
+    width: 292px;
+    height: 292px;
+
+    border-radius: 50%;
+
+    margin-bottom: 25px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background-image:
+        url("image/JPIC.IDC%20LOGO.png");
+
+    background-size: contain;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    border: none;
+
+}
+
+
+/* Remove old LOGO text */
+
+.logo-placeholder::after {
+
+    content: none;
+
+}
+
+
+/* =========================================================
+   BRAND TITLE
+========================================================= */
+
+.left-panel h1 {
+
+    font-size: 28px;
+
+    line-height: 1;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   SYSTEM NAME
+========================================================= */
+
+.left-panel h3 {
+
+    margin-top: 6px;
+
+    font-size: 15px;
+
+    line-height: 1.2;
+
+    font-weight: 600;
+
+    color: #ffffff;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.divider {
+
+    width: 145px;
+
+    height: 2px;
+
+    margin-top: 24px;
+
+    margin-bottom: 20px;
+
+    background: #ffffff;
+
+    border-radius: 10px;
+
+}
+
+
+/* =========================================================
+   MOTTO
+========================================================= */
+
+.motto {
+
+    text-align: center;
+
+    font-size: 11px;
+
+    line-height: 15px;
+
+    font-weight: 400;
+
+    color: rgba(255, 255, 255, 0.96);
+
+}
+
+
+/* =========================================================
+   LEFT BOTTOM GREEN GLOW
+========================================================= */
+
+.left-panel .overlay::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+
+    left: -38px;
+    bottom: 75px;
+
+    border-radius: 50%;
+
+    background: rgba(116, 247, 144, 0.55);
+
+    box-shadow:
+        0 0 35px rgba(116, 247, 144, 0.45);
+
+}
+
+
+/* =========================================================
+   RIGHT PANEL
+========================================================= */
+
+.right-panel {
+
+    width: 58.9%;
+    height: 100vh;
+
+    background: #ffffff;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================================================
+   LOGIN BOX
+========================================================= */
+
+.login-box {
+
+    width: 425px;
+
+    margin-top: -2px;
+}
+
+
+/* =========================================================
+   SHIELD
+========================================================= */
+
+.shield {
+
+    width: 49px;
+    height: 49px;
+
+    margin: 0 auto 7px;
+
+    border-radius: 50%;
+
+    background: #f7faf7;
+
+    color: #13532f;
+
+    border: 1px solid #bdd0c1;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    box-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.10);
+
+}
+
+
+/* =========================================================
+   SHIELD ICON
+========================================================= */
+
+.shield i {
+
+    font-size: 27px;
+
+}
+
+
+/* =========================================================
+   LOGIN TITLE
+========================================================= */
+
+.login-box h2 {
+
+    text-align: center;
+
+    color: #164c2d;
+
+    margin-top: 4px;
+
+    font-size: 29px;
+
+    line-height: 1.2;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.subtitle {
+
+    text-align: center;
+
+    color: #3d604a;
+
+    margin-top: 7px;
+
+    margin-bottom: 41px;
+
+    font-size: 15px;
+
+    line-height: 1.3;
+
+}
+
+
+/* =========================================================
+   INPUT GROUP
+========================================================= */
+
+.input-group {
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.input-group label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 18px;
+
+    line-height: 1.2;
+
+    color: #285d39;
+
+    font-weight: 500;
+
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.input-group input {
+
+    width: 100%;
+
+    height: 33px;
+
+    border: 1.5px solid #316b3e;
+
+    border-radius: 3px;
+
+    outline: none;
+
+    padding: 5px 10px;
+
+    font-size: 14px;
+
+    color: #333333;
+
+    background: #ffffff;
+
+    transition: 0.2s ease;
+
+}
+
+
+/* =========================================================
+   INPUT FOCUS
+========================================================= */
+
+.input-group input:focus {
+
+    border-color: #164d2c;
+
+    box-shadow:
+        0 0 7px rgba(18, 98, 51, 0.16);
+
+}
+
+
+/* =========================================================
+   PASSWORD WRAPPER
+========================================================= */
+
+.password-wrapper {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+/* =========================================================
+   PASSWORD INPUT
+========================================================= */
+
+.password-wrapper input {
+
+    padding-right: 38px;
+
+}
+
+
+/* =========================================================
+   PASSWORD TOGGLE
+========================================================= */
+
+.password-wrapper span {
+
+    position: absolute;
+
+    right: 10px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    cursor: pointer;
+
+    color: #444444;
+
+    font-size: 16px;
+
+}
+
+
+/* =========================================================
+   OPTIONS
+========================================================= */
+
+.options {
+
+    margin-top: 16px;
+
+    margin-bottom: 32px;
+
+}
+
+
+/* =========================================================
+   REMEMBER ME
+========================================================= */
+
+.remember {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    color: #356848;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   CHECKBOX
+========================================================= */
+
+.remember input {
+
+    width: 13px;
+    height: 13px;
+
+    margin: 0;
+
+    accent-color: #155330;
+
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+========================================================= */
+
+#errorMessage {
+
+    text-align: center;
+
+    color: #c62828;
+
+    font-size: 12px;
+
+    min-height: 0;
+
+    margin-top: -20px;
+
+    margin-bottom: 8px;
+
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.login-btn {
+
+    width: 315px;
+
+    height: 34px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #124c2d;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 4px;
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.20);
+
+}
+
+
+/* =========================================================
+   BUTTON HOVER
+========================================================= */
+
+.login-btn:hover {
+
+    background: #0d3d23;
+
+    transform: translateY(-1px);
+
+}
+
+
+/* =========================================================
+   BUTTON ACTIVE
+========================================================= */
+
+.login-btn:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* =========================================================
+   BUTTON DISABLED
+========================================================= */
+
+.login-btn:disabled {
+
+    opacity: 0.70;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+}
+
+
+/* =========================================================
+   INFORMATION BOX
+========================================================= */
+
+.info-box {
+
+    width: 395px;
+
+    min-height: 70px;
+
+    margin: 32px auto 0;
+
+    padding: 11px 15px;
+
+    border: 1px solid #cccccc;
+
+    border-radius: 4px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   INFORMATION TITLE
+========================================================= */
+
+.info-box h4 {
+
+    color: #31643c;
+
+    font-size: 14px;
+
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    margin-bottom: 4px;
+
+}
+
+
+/* =========================================================
+   INFORMATION TEXT
+========================================================= */
+
+.info-box p {
+
+    color: #444444;
+
+    font-size: 11px;
+
+    line-height: 1.3;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .left-panel {
+
+        width: 41%;
+
+    }
+
+    .right-panel {
+
+        width: 59%;
+
+    }
+
+    .logo-placeholder {
+
+        width: 260px;
+        height: 260px;
+
+    }
+
+    .login-box {
+
+        width: 390px;
+
+    }
+
+    .info-box {
+
+        width: 360px;
+
+    }
+
+    .login-btn {
+
+        width: 290px;
+
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 750px) {
+
+    body {
+
+        overflow-y: auto;
+
+    }
+
+    .container {
+
+        height: auto;
+
+        min-height: 100vh;
+
+        flex-direction: column;
+
+    }
+
+    .left-panel {
+
+        width: 100%;
+
+        height: 430px;
+
+        min-height: 430px;
+
+    }
+
+    .right-panel {
+
+        width: 100%;
+
+        min-height: 600px;
+
+        height: auto;
+
+        padding: 50px 25px;
+
+    }
+
+    .logo-placeholder {
+
+        width: 220px;
+        height: 220px;
+
+    }
+
+    .left-panel h1 {
+
+        font-size: 27px;
+
+    }
+
+    .left-panel h3 {
+
+        font-size: 14px;
+
+    }
+
+    .motto {
+
+        font-size: 10px;
+
+    }
+
+    .login-box {
+
+        width: 100%;
+
+        max-width: 425px;
+
+    }
+
+    .login-btn {
+
+        width: 315px;
+
+    }
+
+    .info-box {
+
+        width: 100%;
+
+        max-width: 395px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .left-panel {
+
+        height: 370px;
+
+        min-height: 370px;
+
+    }
+
+    .logo-placeholder {
+
+        width: 175px;
+        height: 175px;
+
+        margin-bottom: 18px;
+
+    }
+
+    .left-panel h1 {
+
+        font-size: 24px;
+
+    }
+
+    .left-panel h3 {
+
+        font-size: 12px;
+
+    }
+
+    .divider {
+
+        width: 130px;
+
+        margin-top: 18px;
+
+        margin-bottom: 16px;
+
+    }
+
+    .motto {
+
+        font-size: 9px;
+
+        line-height: 13px;
+
+    }
+
+    .right-panel {
+
+        padding: 40px 20px;
+
+    }
+
+    .login-box {
+
+        width: 100%;
+
+    }
+
+    .login-box h2 {
+
+        font-size: 27px;
+
+    }
+
+    .subtitle {
+
+        font-size: 13px;
+
+        margin-bottom: 32px;
+
+    }
+
+    .input-group label {
+
+        font-size: 17px;
+
+    }
+
+    .login-btn {
+
+        width: 100%;
+
+    }
+
+    .info-box {
+
+        width: 100%;
+
+    }
+
+}

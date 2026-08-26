@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Settings | JPIC.IDC</title>
+
+    <link rel="stylesheet" href="staff-settings.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="staff-container">
+
+    <!-- ========================= -->
+    <!-- SIDEBAR -->
+    <!-- ========================= -->
+    <aside class="sidebar">
+
+        <div class="logo-section">
+            <img src="/image/JPIC.IDC LOGO.png" alt="JPIC Logo">
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <button class="menu-btn active" data-tab="general">
+                <i class="fas fa-sliders-h"></i>
+                <span>General Settings</span>
+            </button>
+
+            <button class="menu-btn" data-tab="system">
+                <i class="fas fa-gears"></i>
+                <span>System Settings</span>
+            </button>
+
+            <button class="menu-btn" data-tab="company">
+                <i class="fas fa-building"></i>
+                <span>Company Settings</span>
+            </button>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <button class="back-btn" onclick="history.back()">
+                <i class="fas fa-arrow-left"></i>
+                Back
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ========================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ========================= -->
+
+    <main class="settings-content">
+
+        <!-- Header -->
+
+        <div class="page-header">
+
+            <div>
+
+                <h1>Settings</h1>
+
+                <p>
+                    Manage system performances and configuration
+                </p>
+
+            </div>
+
+            <div class="welcome-banner">
+                Heal and Innovate towards the Future! JPIC
+            </div>
+
+        </div>
+
+
+
+        <!-- ========================= -->
+        <!-- GENERAL SETTINGS -->
+        <!-- ========================= -->
+
+        <section class="settings-card">
+
+            <div class="card-title">
+
+                <h2>
+                    <i class="fas fa-circle"></i>
+                    General Settings
+                </h2>
+
+                <p>
+                    Configure basic information about the JPIC.IDC System
+                </p>
+
+            </div>
+
+
+            <div class="general-grid">
+
+                <div class="left-form">
+
+                    <div class="input-group">
+                        <label>System Name</label>
+
+                        <div class="input-wrapper">
+                            <input
+                                type="text"
+                                value="Scholarship Management System">
+
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>Academic Year</label>
+
+                        <div class="input-wrapper">
+
+                            <input
+                                type="text"
+                                value="2025 - 2026">
+
+                            <i class="fas fa-lock"></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="right-form">
+
+                    <div class="input-group">
+
+                        <label>Time Zone</label>
+
+                        <div class="input-wrapper">
+
+                            <input
+                                type="text"
+                                value="(GMT +12:00) Asia/Manila">
+
+                            <i class="fas fa-lock"></i>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="input-group">
+
+                        <label>Company Name</label>
+
+                        <div class="input-wrapper">
+
+                            <input
+                                type="text"
+                                value="JPIC.IDC">
+
+                            <i class="fas fa-lock"></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="settings-image">
+
+                    <img src="images/settings-computer.png"
+                         alt="Settings">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================= -->
+        <!-- SYSTEM CONFIGURATION -->
+        <!-- ========================= -->
+
+        <section class="settings-card">
+
+            <div class="card-title">
+
+                <h2>
+
+                    <i class="fas fa-circle"></i>
+
+                    System Configuration
+
+                </h2>
+
+                <p>
+
+                    Manage system-wide configuration and preferences
+
+                </p>
+
+            </div>
+
+
+            <div class="switch-grid">
+
+                <div class="switch-item">
+
+                    <div>
+
+                        <h4>Allow New Applicant</h4>
+
+                        <small>
+                            Enable or disable new applications.
+                        </small>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox" checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+                <div class="switch-item">
+
+                    <div>
+
+                        <h4>Enable Captcha on Forms</h4>
+
+                        <small>
+                            Add CAPTCHA verification.
+                        </small>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox">
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="switch-item">
+
+                    <div>
+
+                        <h4>Auto Email Notification</h4>
+
+                        <small>
+                            Notify users automatically.
+                        </small>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox" checked>
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="switch-item">
+
+                    <div>
+
+                        <h4>Maintenance Mode</h4>
+
+                        <small>
+                            Restrict access during maintenance.
+                        </small>
+
+                    </div>
+
+                    <label class="switch">
+
+                        <input type="checkbox">
+
+                        <span class="slider"></span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================= -->
+        <!-- SECURITY SETTINGS -->
+        <!-- ========================= -->
+
+        <section class="settings-card">
+
+            <div class="card-title">
+
+                <h2>
+
+                    <i class="fas fa-circle"></i>
+
+                    Security Settings
+
+                </h2>
+
+                <p>
+
+                    Manage security policies and account protection.
+
+                </p>
+
+            </div>
+
+
+            <div class="security-grid">
+
+
+                <div class="security-left">
+
+                    <div class="input-group">
+
+                        <label>Password Policy</label>
+
+                        <div class="input-wrapper">
+
+                            <input
+                                type="text"
+                                value="Minimum 8 Characters">
+
+                            <i class="fas fa-lock"></i>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="input-group">
+
+                        <label>Session Timeout</label>
+
+                        <div class="input-wrapper">
+
+                            <input
+                                type="text"
+                                value="30 Minutes">
+
+                            <i class="fas fa-lock"></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="security-right">
+
+                    <div class="switch-item">
+
+                        <div>
+
+                            <h4>Auto Lock</h4>
+
+                            <small>
+
+                                Lock after multiple failed attempts.
+
+                            </small>
+
+                        </div>
+
+                        <label class="switch">
+
+                            <input type="checkbox">
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <div class="switch-item">
+
+                        <div>
+
+                            <h4>Automatic Detector</h4>
+
+                            <small>
+
+                                Suspicious login monitoring.
+
+                            </small>
+
+                        </div>
+
+                        <label class="switch">
+
+                            <input type="checkbox" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="staff-settings.js"></script>
+
+</body>
+</html>

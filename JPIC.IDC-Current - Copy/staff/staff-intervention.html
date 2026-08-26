@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Visits & Intervention</title>
+
+    <!-- =====================================================
+                            GLOBAL CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../multivalue/global.css">
+
+    <!-- =====================================================
+                            PAGE CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="staff-intervention.css">
+
+    <!-- =====================================================
+                            FAVICON
+    ====================================================== -->
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../image/JPIC.IDC LOGO.png">
+
+    <!-- =====================================================
+                            FONT AWESOME
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- =====================================================
+                            SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo-section">
+
+            <img
+                src="../image/JPIC.IDC LOGO.png"
+                class="logo-image"
+                alt="JPIC.IDC Logo">
+
+            <h2>JPIC.IDC</h2>
+
+            <p>Scholarship Management</p>
+
+        </div>
+
+        <hr>
+
+        <ul class="menu">
+
+            <li>
+
+                <a href="staff-dashboard.html">
+
+                    <i class="fa-solid fa-table-columns"></i>
+
+                    <span>Dashboard</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="staff-scholars.html">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <span>Scholars</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="staff-academics.html">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    <span>Academics</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a href="staff-allowance.html">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    <span>Allowance</span>
+
+                </a>
+
+            </li>
+
+            <li class="active">
+
+                <a href="staff-intervention.html">
+
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+
+                    <span>Intervention</span>
+
+                </a>
+
+            </li>
+
+            
+
+            
+
+        </ul>
+
+        <!-- =================================================
+                            PROFILE
+        ================================================== -->
+
+        <div class="profile-wrapper">
+
+            <div
+                class="profile-card"
+                id="profileCard">
+
+                <img
+                    src="../image/Sir John.PNG"
+                    alt="Staff">
+
+                <div class="profile-info">
+
+                    <h4>John Moreto</h4>
+
+                    <span>Staff</span>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+            </div>
+
+            <div
+                class="profile-menu"
+                id="profileMenu">
+
+                <a href="staff-profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+                <a
+                    href="../index.html"
+                    class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+                            MAIN CONTENT
+    ====================================================== -->
+
+    <main class="main">
+
+        <!-- =================================================
+                            TOPBAR
+        ================================================== -->
+
+        <header class="topbar">
+
+            <div class="top-right">
+
+                <div class="date-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <select>
+
+                        <option>May 20, 2026</option>
+
+                    </select>
+
+                </div>
+
+                <button
+                    class="settings"
+                    type="button">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- =================================================
+                            PAGE HEADER
+        ================================================== -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>Visits & Intervention</h1>
+
+                <p>
+                    Monitor scholar home visits, intervention
+                    activities, follow-up schedules, case
+                    monitoring and social worker interventions.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+                            SUMMARY CARDS
+        ================================================== -->
+
+        <section class="cards">
+
+            <!-- Total Visits -->
+
+            <div class="card">
+
+                <div class="icon">
+
+                    <i class="fa-solid fa-house"></i>
+
+                </div>
+
+                <div>
+
+                    <span>Home Visits</span>
+
+                    <h2 id="totalVisits">0</h2>
+
+                    <small>Completed Visits</small>
+
+                </div>
+
+            </div>
+
+
+            <!-- Active Cases -->
+
+            <div class="card">
+
+                <div class="icon">
+
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+
+                </div>
+
+                <div>
+
+                    <span>Active Cases</span>
+
+                    <h2 id="activeCases">0</h2>
+
+                    <small>Ongoing Intervention</small>
+
+                </div>
+
+            </div>
+
+
+            <!-- High Priority -->
+
+            <div class="card">
+
+                <div class="icon">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                </div>
+
+                <div>
+
+                    <span>Follow up</span>
+
+                    <h2 id="priorityCases">0</h2>
+
+                    <small>Having Follow Up Schedule</small>
+
+                </div>
+
+            </div>
+
+
+            <!-- Closed Cases -->
+
+            <div class="card">
+
+                <div class="icon">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                </div>
+
+                <div>
+
+                    <span>Closed Cases</span>
+
+                    <h2 id="closedCases">0</h2>
+
+                    <small>Successfully Resolved</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+                        MONITORING LAYOUT
+        ================================================== -->
+
+        <div class="monitoring-layout">
+
+
+            <!-- =============================================
+                            TABLE CARD
+            ============================================== -->
+
+            <section class="table-card">
+
+                <div class="table-header">
+
+                    <div>
+
+                        <h2>Scholar Intervention Monitoring</h2>
+
+                        <p>
+                            Scholars automatically appear here
+                            after being added in Scholar Management.
+                        </p>
+
+                    </div>
+
+
+                    <!-- =====================================
+                                TABLE TOOLBAR
+                    ====================================== -->
+
+                    <div class="table-toolbar">
+
+                        <!-- Search -->
+
+                        <div class="search-box">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input
+                                type="text"
+                                id="searchScholar"
+                                placeholder="Search scholar..."
+                                autocomplete="off">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =========================================
+                                TABLE
+                ========================================== -->
+
+                <div class="table-wrapper">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>ID</th>
+
+                                <th>Scholar Name</th>
+
+                                <th>School</th>
+
+                                <th>Action</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="interventionTable">
+
+                            <tr class="empty-row">
+
+                                <td colspan="4">
+
+                                    <div class="empty-state">
+
+                                        <div class="empty-icon">
+
+                                            <i class="fa-solid fa-user-graduate"></i>
+
+                                        </div>
+
+                                        <h3>
+                                            No Scholars Available
+                                        </h3>
+
+                                        <p>
+                                            Scholars added from the
+                                            Scholar page will
+                                            automatically appear here.
+                                        </p>
+
+                                    </div>
+
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- =========================================
+                            TABLE FOOTER
+                ========================================== -->
+
+                <div class="table-footer">
+
+                    <div class="footer-left">
+
+                        Showing
+
+                        <strong id="showingCount">0</strong>
+
+                        of
+
+                        <strong id="totalCount">0</strong>
+
+                        Scholars
+
+                    </div>
+
+
+                    <div class="pagination">
+
+                        <button
+                            type="button"
+                            id="previousPage"
+                            disabled>
+
+                            <i class="fa-solid fa-angle-left"></i>
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="active"
+                            id="currentPage">
+
+                            1
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="nextPage"
+                            disabled>
+
+                            <i class="fa-solid fa-angle-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =============================================
+                        UPCOMING SCHEDULE CARD
+            ============================================== -->
+
+            <aside class="schedule-card">
+
+                <div class="schedule-header">
+
+                    <div>
+
+                        <h3>
+                            Upcoming Visits & Intervention
+                        </h3>
+
+                        <p>
+                            Scheduled activities requiring attention.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="schedule-list"
+                    id="scheduleList">
+
+                    <div class="schedule-empty">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                        <h4>
+                            No Upcoming Schedule
+                        </h4>
+
+                        <p>
+                            Upcoming home visits,
+                            interventions and
+                            follow-up schedules
+                            will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="schedule-footer">
+
+                    <button
+                        type="button"
+                        class="primary-btn"
+                        id="viewCalendar">
+
+                        <i class="fa-solid fa-calendar"></i>
+
+                        View Calendar
+
+                    </button>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+
+        <!-- =================================================
+                    SCHOLAR PROFILE MODAL
+        ================================================== -->
+
+        <div
+            class="modal-overlay"
+            id="scholarModal">
+
+            <div class="modal scholar-modal">
+
+                <div class="modal-header">
+
+                    <div>
+
+                        <h2>Scholar Profile</h2>
+
+                        <p>
+                            View complete scholar information.
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="close-modal"
+                        id="closeScholarModal">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="modal-body">
+
+                    <div class="profile-section">
+
+                        <img
+                            id="scholarPhoto"
+                            src="../image/default-profile.png"
+                            alt="Scholar">
+
+                        <div>
+
+                            <h3 id="scholarName">
+                                Scholar Name
+                            </h3>
+
+                            <span id="scholarID">
+                                SCH-00001
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-grid">
+
+                        <div>
+
+                            <label>School</label>
+
+                            <p id="profileSchool">-</p>
+
+                        </div>
+
+                        <div>
+
+                            <label>Grade / Year</label>
+
+                            <p id="profileYear">-</p>
+
+                        </div>
+
+                        <div>
+
+                            <label>Guardian</label>
+
+                            <p id="profileGuardian">-</p>
+
+                        </div>
+
+                        <div>
+
+                            <label>Contact Number</label>
+
+                            <p id="profileContact">-</p>
+
+                        </div>
+
+                        <div>
+
+                            <label>Address</label>
+
+                            <p id="profileAddress">-</p>
+
+                        </div>
+
+                        <div>
+
+                            <label>Scholarship Status</label>
+
+                            <p id="profileStatus">-</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="modal-actions">
+
+                        <button
+                            type="button"
+                            class="primary-btn"
+                            id="viewInterventionBtn">
+
+                            <i class="fa-solid fa-file-lines"></i>
+
+                            View Intervention
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="secondary-btn"
+                            id="addInterventionBtn">
+
+                            <i class="fa-solid fa-plus"></i>
+
+                            Add Intervention
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    INTERVENTION HISTORY MODAL
+        ================================================== -->
+
+        <div
+            class="modal-overlay"
+            id="interventionModal">
+
+            <div class="modal intervention-modal">
+
+                <div class="modal-header">
+
+                    <div>
+
+                        <h2>Intervention History</h2>
+
+                        <p>
+                            Previous home visits and interventions.
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="close-modal"
+                        id="closeInterventionModal">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div
+                    class="modal-body intervention-history"
+                    id="interventionHistory">
+
+                    <div class="empty-history">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        <h3>
+                            No Intervention Record
+                        </h3>
+
+                        <p>
+                            Previous interventions
+                            will appear here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+                    ADD INTERVENTION MODAL
+        ================================================== -->
+
+        <div
+            class="modal-overlay"
+            id="addInterventionModal">
+
+            <div class="modal intervention-form-modal">
+
+                <!-- HEADER -->
+
+                <div class="modal-header">
+
+                    <div>
+
+                        <h2>Add Intervention</h2>
+
+                        <p>
+                            Record a new intervention activity.
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="button"
+                        class="close-modal"
+                        id="closeAddInterventionModal">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+
+                <!-- BODY -->
+
+                <div class="modal-body">
+
+                    <div class="form-grid">
+
+                        <!-- SCHOLAR -->
+
+                        <div class="form-group full-width">
+
+                            <label for="selectedScholar">
+                                Scholar
+                            </label>
+
+                            <input
+                                type="text"
+                                id="selectedScholar"
+                                readonly>
+
+                        </div>
+
+
+                        <!-- INTERVENTION TYPE -->
+
+                        <div class="form-group">
+
+                            <label for="interventionType">
+                                Intervention Type
+                            </label>
+
+                            <select id="interventionType">
+
+                                <option value="Guidance Counseled">
+                                    Guidance Counseled
+                                </option>
+
+                                <option value="Parent Counseled">
+                                    Parent Counseled
+                                </option>
+
+                                <option value="Financial">
+                                    Financial
+                                </option>
+
+                                <option value="Medical">
+                                    Medical
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- INTERVENTION MODE -->
+
+                        <div class="form-group">
+
+                            <label for="interventionMode">
+                                Intervention Mode
+                            </label>
+
+                            <select id="interventionMode">
+
+                                <option value="Home Visit">
+                                    Home Visit
+                                </option>
+
+                                <option value="School Visit">
+                                    School Visit
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- DATE -->
+
+                        <div class="form-group full-width">
+
+                            <label for="interventionDate">
+                                Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="interventionDate">
+
+                        </div>
+
+
+                        <!-- CONCERNS -->
+
+                        <div class="form-group full-width">
+
+                            <label for="concerns">
+                                Concerns
+                            </label>
+
+                            <textarea
+                                id="concerns"
+                                rows="5"
+                                placeholder="Enter concerns..."></textarea>
+
+                        </div>
+
+
+                        <!-- REMARKS -->
+
+                        <div class="form-group full-width">
+
+                            <label for="remarks">
+                                Remarks
+                            </label>
+
+                            <textarea
+                                id="remarks"
+                                rows="5"
+                                placeholder="Enter remarks..."></textarea>
+
+                        </div>
+
+
+                        <!-- =================================================
+                                    FOLLOW-UP SCHEDULE
+                        ================================================== -->
+
+                        <div class="form-group full-width follow-up-group">
+
+                            <label for="followUpDate">
+                                Follow-Up Schedule
+                            </label>
+
+                            <small class="follow-up-description">
+                                Set a date for the next follow-up.
+                            </small>
+
+                            <div class="follow-up-date-wrapper">
+
+                                <i class="fa-regular fa-calendar"></i>
+
+                                <input
+                                    type="date"
+                                    id="followUpDate"
+                                    name="follow_up_date">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FOOTER -->
+
+                <div class="modal-footer">
+
+                    <button
+                        type="button"
+                        class="cancel-btn"
+                        id="cancelIntervention">
+
+                        Cancel
+
+                    </button>
+
+                    <button
+                        type="button"
+                        class="save-btn"
+                        id="saveIntervention">
+
+                        <i class="fa-solid fa-floppy-disk"></i>
+
+                        Save Intervention
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =====================================================
+                            JAVASCRIPT
+        ====================================================== -->
+
+        <script src="../multivalue/main.js"></script>
+
+        <script src="staff-intervention.js"></script>
+
+</body>
+
+</html>

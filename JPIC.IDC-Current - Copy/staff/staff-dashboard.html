@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC Staff Dashboard</title>
+
+
+    <!-- GLOBAL CSS -->
+
+    <link rel="stylesheet"
+          href="../multivalue/global.css">
+
+
+    <!-- STAFF DASHBOARD CSS -->
+
+    <link rel="stylesheet"
+          href="staff-dashboard.css">
+
+
+    <!-- FAVICON -->
+
+    <link rel="icon"
+          type="image/png"
+          href="/image/JPIC.IDC LOGO.png">
+
+
+    <!-- Google Icons -->
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+          rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- =====================================================
+                            SIDEBAR
+    ====================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo-section">
+
+            <img class="logo-image"
+                 src="../image/JPIC.IDC LOGO.png"
+                 alt="JPIC.IDC Logo">
+
+            <h2>JPIC.IDC</h2>
+
+            <p>Scholarship Management</p>
+
+        </div>
+
+
+        <hr>
+
+
+        <!-- MENU -->
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <a href="staff-dashboard.html">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    Dashboard
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-scholars.html">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    Scholars
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-academics.html">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    Academics
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-allowance.html">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    Allowances
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-intervention.html">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    Intervention
+
+                </a>
+
+            </li>
+
+        </ul>
+
+
+        <!-- =================================================
+                            PROFILE
+        ================================================== -->
+
+        <div class="profile-wrapper">
+
+
+            <!-- PROFILE MENU -->
+
+            <div class="profile-menu"
+                 id="profileMenu">
+
+                <a href="staff-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>View Profile</span>
+
+                </a>
+
+
+                <a href="../index.html"
+                   class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Log Out</span>
+
+                </a>
+
+            </div>
+
+
+            <!-- PROFILE CARD -->
+
+            <div class="profile-card"
+                 id="profileCard">
+
+                <img src="/image/Sir John.PNG"
+                     alt="John Moreto">
+
+                <div class="profile-info">
+
+                    <h4>John Moreto</h4>
+
+                    <span>Staff</span>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+                            MAIN
+    ====================================================== -->
+
+    <main class="main">
+
+
+        <!-- =================================================
+                            TOPBAR
+        ================================================== -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>Dashboard</h1>
+
+                <p>
+                    Welcome back, John. Here's your scholarship
+                    management overview.
+                </p>
+
+            </div>
+
+
+            <div class="top-right">
+
+
+                <div class="date-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <select id="dateSelect">
+
+                        <option>
+                            Loading...
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button class="settings"
+                        type="button"
+                        onclick="window.location.href='staff-settings.html'">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+                        DASHBOARD SUMMARY
+        ================================================== -->
+
+        <section class="dashboard-summary">
+
+
+            <div class="summary-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        STAFF OVERVIEW
+                    </span>
+
+                    <h2>
+                        Your Scholarship Activities
+                    </h2>
+
+                    <p>
+                        Monitor your assigned scholars,
+                        academic tasks, and reporting activities.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                            KPI CARDS
+            ================================================== -->
+
+            <div class="cards">
+
+
+                <!-- ASSIGNED SCHOLARS -->
+
+                <div class="card">
+
+                    <div class="card-icon green">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span>
+                            Assigned Scholars
+                        </span>
+
+                        <h2 id="assignedScholars">
+                            0
+                        </h2>
+
+                        <small class="positive">
+
+                            <i class="fa-solid fa-arrow-up"></i>
+
+                            Active assignments
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ACTIVE SCHOLARS -->
+
+                <div class="card">
+
+                    <div class="card-icon blue">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span>
+                            Active Scholars
+                        </span>
+
+                        <h2 id="activeScholars">
+                            0
+                        </h2>
+
+                        <small>
+
+                            Currently monitored
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PENDING TASKS -->
+
+                <div class="card">
+
+                    <div class="card-icon orange">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span>
+                            Pending Tasks
+                        </span>
+
+                        <h2 id="pendingTasks">
+                            0
+                        </h2>
+
+                        <small class="warning">
+
+                            Requires attention
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- REPORTS SENT -->
+
+                <div class="card">
+
+                    <div class="card-icon purple">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span>
+                            Reports Sent
+                        </span>
+
+                        <h2 id="reportsSent">
+                            0
+                        </h2>
+
+                        <small>
+
+                            Submitted to Admin
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+                    DASHBOARD MAIN GRID
+        ================================================== -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- =================================================
+                    SCHOLARSHIP OVERVIEW
+            ================================================== -->
+
+            <div class="dashboard-panel overview-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>
+                            Scholarship Overview
+                        </h3>
+
+                        <p>
+                            Current status of your assigned scholars.
+                        </p>
+
+                    </div>
+
+
+                    <a href="staff-scholars.html"
+                       class="view-link">
+
+                        View Scholars
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <div class="overview-content">
+
+
+                    <div class="overview-stat">
+
+                        <div class="overview-icon active">
+
+                            <i class="fa-solid fa-user-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong id="overviewActive">
+                                0
+                            </strong>
+
+                            <span>
+                                Active Scholars
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-stat">
+
+                        <div class="overview-icon pending">
+
+                            <i class="fa-solid fa-hourglass-half"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong id="overviewPending">
+                                0
+                            </strong>
+
+                            <span>
+                                Pending Review
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-stat">
+
+                        <div class="overview-icon completed">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong id="overviewCompleted">
+                                0
+                            </strong>
+
+                            <span>
+                                Completed Tasks
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="progress-section">
+
+                    <div class="progress-header">
+
+                        <span>
+                            Monitoring Progress
+                        </span>
+
+                        <strong id="monitoringProgress">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <span id="monitoringProgressBar"
+                              style="width:0%;"></span>
+
+                    </div>
+
+                    <p>
+                        Overall monitoring completion for assigned scholars.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                        QUICK ACTIONS
+            ================================================== -->
+
+            <div class="dashboard-panel quick-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>
+                            Quick Actions
+                        </h3>
+
+                        <p>
+                            Frequently used staff functions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+
+                    <a href="staff-scholars.html"
+                       class="quick-action">
+
+                        <div class="quick-icon green">
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Manage Scholars
+                            </strong>
+
+                            <span>
+                                View and update scholar records
+                            </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </a>
+
+
+                    <a href="staff-academics.html"
+                       class="quick-action">
+
+                        <div class="quick-icon blue">
+
+                            <i class="fa-solid fa-book-open"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Academic Records
+                            </strong>
+
+                            <span>
+                                Monitor academic performance
+                            </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </a>
+
+
+                    <button class="quick-action"
+                            type="button"
+                            id="quickReportButton">
+
+                        <div class="quick-icon purple">
+
+                            <i class="fa-solid fa-file-circle-plus"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Generate Report
+                            </strong>
+
+                            <span>
+                                Send a report to Admin
+                            </span>
+
+                        </div>
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                        UPCOMING TASKS
+            ================================================== -->
+
+            <div class="dashboard-panel tasks-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>
+                            Upcoming Tasks
+                        </h3>
+
+                        <p>
+                            Activities that need your attention.
+                        </p>
+
+                    </div>
+
+
+                    <a href="staff-intervention.html"
+                       class="view-link">
+
+                        View Records
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!--
+                    JavaScript will populate this section
+                    using data from staff-dashboard.php.
+                -->
+
+                <div class="task-list"
+                     id="taskList">
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                        RECENT ACTIVITY
+            ================================================== -->
+
+            <div class="dashboard-panel activity-panel">
+
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <h3>
+                            Recent Activity
+                        </h3>
+
+                        <p>
+                            Your latest system activities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!--
+                    JavaScript will populate this section
+                    using data from staff-dashboard.php.
+                -->
+
+                <div class="activity-list"
+                     id="activityList">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+
+<!-- =====================================================
+                    REPORT MODAL
+====================================================== -->
+
+<div class="modal-overlay"
+     id="reportModal">
+
+
+    <div class="report-modal">
+
+
+        <div class="modal-header">
+
+            <div>
+
+                <span class="modal-label">
+                    REPORT CENTER
+                </span>
+
+                <h2>
+                    Generate Staff Report
+                </h2>
+
+                <p>
+                    Prepare a report to be submitted to the Admin Dashboard.
+                </p>
+
+            </div>
+
+
+            <button class="modal-close"
+                    type="button"
+                    id="closeReportButton">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <form id="reportForm">
+
+
+            <div class="form-grid">
+
+
+                <div class="form-group">
+
+                    <label for="reportType">
+                        Report Type
+                    </label>
+
+                    <select id="reportType"
+                            required>
+
+                        <option value="">
+                            Select report type
+                        </option>
+
+                        <option value="Academic Monitoring">
+                            Academic Monitoring
+                        </option>
+
+                        <option value="Scholar Monitoring">
+                            Scholar Monitoring
+                        </option>
+
+                        <option value="Visit & Intervention">
+                            Visit & Intervention
+                        </option>
+
+                        <option value="Monthly Staff Report">
+                            Monthly Staff Report
+                        </option>
+
+                        <option value="Scholarship Status">
+                            Scholarship Status
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="reportPeriod">
+                        Report Period
+                    </label>
+
+                    <select id="reportPeriod"
+                            required>
+
+                        <option value="">
+                            Select period
+                        </option>
+
+                        <option value="Current Month">
+                            Current Month
+                        </option>
+
+                        <option value="Previous Month">
+                            Previous Month
+                        </option>
+
+                        <option value="Current Quarter">
+                            Current Quarter
+                        </option>
+
+                        <option value="Custom">
+                            Custom Period
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="reportTitle">
+                    Report Title
+                </label>
+
+                <input type="text"
+                       id="reportTitle"
+                       placeholder="Enter report title"
+                       required>
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="reportDescription">
+                    Report Description
+                </label>
+
+                <textarea id="reportDescription"
+                          rows="5"
+                          placeholder="Provide a short description of the report..."
+                          required></textarea>
+
+            </div>
+
+
+
+            <!-- =================================================
+                        REPORT ATTACHMENT
+            ================================================== -->
+
+            <div class="form-group">
+
+                <label for="reportFile">
+                    Report Attachment
+                </label>
+
+                <div class="file-upload-area"
+                     id="fileUploadArea">
+
+                    <input type="file"
+                           id="reportFile"
+                           accept=".doc,.docx"
+                           hidden>
+
+                    <div class="file-upload-content">
+
+                        <div class="file-upload-icon">
+
+                            <i class="fa-solid fa-file-word"></i>
+
+                        </div>
+
+                        <strong>
+                            Drag & drop your Word file here
+                        </strong>
+
+                        <span>
+                            or
+
+                            <button type="button"
+                                    id="browseFileButton"
+                                    class="browse-file-button">
+
+                                Browse Files
+
+                            </button>
+
+                        </span>
+
+                        <small>
+                            Supported files: .doc, .docx
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SELECTED FILE -->
+
+                <div class="selected-file"
+                     id="selectedFile"
+                     style="display:none;">
+
+                    <div class="selected-file-icon">
+
+                        <i class="fa-solid fa-file-word"></i>
+
+                    </div>
+
+                    <div class="selected-file-info">
+
+                        <strong id="selectedFileName">
+                            File name
+                        </strong>
+
+                        <span id="selectedFileSize">
+                            0 KB
+                        </span>
+
+                    </div>
+
+                    <button type="button"
+                            class="remove-file-button"
+                            id="removeFileButton"
+                            title="Remove file">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="report-summary">
+
+                <div>
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <span>
+                        This report will be submitted to the Admin Dashboard
+                        under Staff Reports.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="modal-actions">
+
+                <button class="secondary-button"
+                        type="button"
+                        id="cancelReportButton">
+
+                    Cancel
+
+                </button>
+
+
+                <button class="primary-action"
+                        type="submit">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                    Send to Admin
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+                REPORT DETAILS MODAL
+====================================================== -->
+
+<div class="modal-overlay"
+     id="reportDetailsModal">
+
+
+    <div class="report-details-modal">
+
+
+        <!-- MODAL HEADER -->
+
+        <div class="modal-header">
+
+
+            <div>
+
+                <span class="modal-label">
+                    REPORT DETAILS
+                </span>
+
+                <h2 id="detailsReportTitle">
+                    Report Details
+                </h2>
+
+                <p>
+                    Review the submitted staff report.
+                </p>
+
+            </div>
+
+
+            <button class="modal-close"
+                    type="button"
+                    id="closeReportDetailsButton">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- REPORT DETAILS -->
+
+        <div class="report-details-content">
+
+
+            <!-- REPORT INFORMATION -->
+
+            <div class="report-detail-grid">
+
+
+                <div class="report-detail-item">
+
+                    <span>
+                        Report ID
+                    </span>
+
+                    <strong id="detailsReportId">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div class="report-detail-item">
+
+                    <span>
+                        Report Type
+                    </span>
+
+                    <strong id="detailsReportType">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div class="report-detail-item">
+
+                    <span>
+                        Report Period
+                    </span>
+
+                    <strong id="detailsReportPeriod">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div class="report-detail-item">
+
+                    <span>
+                        Submitted By
+                    </span>
+
+                    <strong id="detailsReportStaff">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div class="report-detail-item">
+
+                    <span>
+                        Submitted Date
+                    </span>
+
+                    <strong id="detailsReportDate">
+                        -
+                    </strong>
+
+                </div>
+
+
+                <div class="report-detail-item">
+
+                    <span>
+                        Status
+                    </span>
+
+                    <strong>
+
+                        <span class="details-status"
+                              id="detailsReportStatus">
+
+                            Sent
+
+                        </span>
+
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- DESCRIPTION -->
+
+            <div class="report-description-box">
+
+
+                <div class="details-section-title">
+
+                    <i class="fa-regular fa-file-lines"></i>
+
+                    <span>
+                        Report Description
+                    </span>
+
+                </div>
+
+
+                <p id="detailsReportDescription">
+                    -
+                </p>
+
+
+            </div>
+
+
+
+            <!-- ATTACHMENT -->
+
+            <div class="report-attachment-box">
+
+
+                <div class="details-section-title">
+
+                    <i class="fa-solid fa-paperclip"></i>
+
+                    <span>
+                        Attachment
+                    </span>
+
+                </div>
+
+
+                <div class="attachment-empty"
+                     id="detailsAttachmentEmpty">
+
+                    <i class="fa-regular fa-folder-open"></i>
+
+                    <span>
+                        No file attached to this report.
+                    </span>
+
+                </div>
+
+
+                <div class="attachment-file"
+                     id="detailsAttachmentFile"
+                     style="display:none;">
+
+                    <div class="attachment-icon">
+
+                        <i class="fa-solid fa-file-word"></i>
+
+                    </div>
+
+
+                    <div class="attachment-info">
+
+                        <strong id="detailsAttachmentName">
+                            Report.docx
+                        </strong>
+
+                        <span id="detailsAttachmentSize">
+                            Word Document
+                        </span>
+
+                    </div>
+
+
+                    <button type="button"
+                            class="attachment-download"
+                            id="detailsAttachmentDownload">
+
+                        <i class="fa-solid fa-download"></i>
+
+                        Download
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- FOOTER -->
+
+        <div class="details-modal-footer">
+
+            <button class="secondary-button"
+                    type="button"
+                    id="closeReportDetailsFooter">
+
+                Close
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- GLOBAL JS -->
+
+<script src="../multivalue/main.js"></script>
+
+
+<!-- STAFF DASHBOARD JS -->
+
+<script src="staff-dashboard.js"></script>
+
+
+</body>
+
+</html>

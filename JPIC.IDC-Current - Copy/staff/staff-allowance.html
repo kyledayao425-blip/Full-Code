@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Allowance Monitoring</title>
+
+    <link rel="icon"
+          type="image/png"
+          href="../image/JPIC.IDC LOGO.png">
+
+    <link rel="stylesheet"
+          href="../multivalue/global.css">
+
+    <link rel="stylesheet"
+          href="staff-allowance.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- =========================================================
+         SIDEBAR
+    ========================================================== -->
+    <aside class="sidebar">
+
+        <div class="logo-section">
+
+            <img src="../image/JPIC.IDC LOGO.png"
+                 alt="JPIC.IDC Logo"
+                 class="logo-image">
+
+            <h2>JPIC.IDC</h2>
+
+            <p>Scholarship Management</p>
+
+        </div>
+
+
+        <hr>
+
+
+        <ul class="menu">
+
+            <li>
+
+                <a href="staff-dashboard.html">
+
+                    <i class="fa-solid fa-table-columns"></i>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-scholars.html">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <span>
+                        Scholars
+                    </span>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-academics.html">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    <span>
+                        Academics
+                    </span>
+
+                </a>
+
+            </li>
+
+
+            <li class="active">
+
+                <a href="staff-allowance.html">
+
+                    <i class="fa-solid fa-hand-holding-dollar"></i>
+
+                    <span>
+                        Allowance
+                    </span>
+
+                </a>
+
+            </li>
+
+
+            <li>
+
+                <a href="staff-intervention.html">
+
+                    <i class="fa-solid fa-chart-column"></i>
+
+                    <span>
+                        Intervention
+                    </span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+
+        <!-- PROFILE -->
+        <div class="profile-wrapper">
+
+            <div
+                class="profile-card"
+                id="profileCard"
+            >
+
+                <img
+                    src="../image/Sir John.PNG"
+                    alt="John Moreto"
+                >
+
+                <div class="profile-info">
+
+                    <h4>
+                        John Moreto
+                    </h4>
+
+                    <span>
+                        Staff
+                    </span>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+            </div>
+
+
+            <div
+                class="profile-menu"
+                id="profileMenu"
+            >
+
+                <a href="staff-profile.html">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    Profile
+
+                </a>
+
+
+                <a href="staff-settings.html">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    Settings
+
+                </a>
+
+
+                <a
+                    href="../index.html"
+                    class="logout"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    Logout
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================================================
+         MAIN CONTENT
+    ========================================================== -->
+    <main class="main">
+
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="top-right">
+
+                <div class="date-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <span id="currentDate">
+                        August 16, 2026
+                    </span>
+
+                </div>
+
+
+                <button
+                    class="settings"
+                    type="button"
+                    title="Settings"
+                    onclick="window.location.href='staff-settings.html'"
+                >
+
+                    <i class="fa-solid fa-gear"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE TITLE -->
+        <section class="page-title">
+
+            <div>
+
+                <h2>
+                    Allowance Monitoring
+                </h2>
+
+                <p>
+                    Monitor and record scholar allowance distribution.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             SUMMARY CARDS
+        ====================================================== -->
+        <section class="allowance-cards">
+
+
+            <!-- TOTAL RELEASED -->
+            <div class="allowance-card">
+
+                <div class="allowance-icon green">
+
+                    <i class="fa-solid fa-money-bill-transfer"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Total Released
+                    </span>
+
+                    <h2 id="totalReleased">
+                        ₱0.00
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- PENDING -->
+            <div class="allowance-card">
+
+                <div class="allowance-icon orange">
+
+                    <i class="fa-solid fa-clock"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Pending Allowance
+                    </span>
+
+                    <h2 id="pendingCount">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- RECORD COUNT -->
+            <div class="allowance-card">
+
+                <div class="allowance-icon blue">
+
+                    <i class="fa-solid fa-receipt"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Allowance Records
+                    </span>
+
+                    <h2 id="recordCount">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <!-- SCHOLARS COVERED -->
+            <div class="allowance-card">
+
+                <div class="allowance-icon red">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Scholars Covered
+                    </span>
+
+                    <h2 id="scholarCount">
+                        0
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             TOOLBAR
+        ====================================================== -->
+        <section class="allowance-toolbar">
+
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="allowanceSearch"
+                    placeholder="Search allowance records..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <div class="toolbar-right">
+
+                <select
+                    id="frequencyFilter"
+                    aria-label="Filter by frequency"
+                >
+
+                    <option value="">
+                        All Frequencies
+                    </option>
+
+                    <option value="Daily">
+                        Daily
+                    </option>
+
+                    <option value="Weekly">
+                        Weekly
+                    </option>
+
+                    <option value="Monthly">
+                        Monthly
+                    </option>
+
+                    <option value="Quarterly">
+                        Quarterly
+                    </option>
+
+                    <option value="Yearly">
+                        Yearly
+                    </option>
+
+                </select>
+
+
+                <select
+                    id="statusFilter"
+                    aria-label="Filter by status"
+                >
+
+                    <option value="">
+                        All Status
+                    </option>
+
+                    <option value="Released">
+                        Released
+                    </option>
+
+                    <option value="Pending">
+                        Pending
+                    </option>
+
+                    <option value="Cancelled">
+                        Cancelled
+                    </option>
+
+                </select>
+
+
+                <button
+                    type="button"
+                    class="export-btn"
+                    id="exportBtn"
+                >
+
+                    <i class="fa-solid fa-download"></i>
+
+                    Export
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ALLOWANCE TABLE
+        ====================================================== -->
+        <section class="table-section">
+
+
+            <div class="table-header">
+
+                <div>
+
+                    <h3>
+                        Allowance Records
+                    </h3>
+
+                    <p>
+                        View and monitor scholar allowance transactions.
+                    </p>
+
+                </div>
+
+
+                <span
+                    class="record-summary"
+                    id="recordSummary"
+                >
+
+                    0 scholars
+
+                </span>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table id="allowanceTable">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                #
+                            </th>
+
+                            <th>
+                                Scholar
+                            </th>
+
+                            <th>
+                                Scholar ID
+                            </th>
+
+                            <th>
+                                Frequency
+                            </th>
+
+                            <th>
+                                Amount
+                            </th>
+
+                            <th>
+                                Date Given
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Action
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="allowanceTableBody">
+                    </tbody>
+
+                </table>
+
+
+                <!-- EMPTY STATE -->
+                <div
+                    class="empty-state"
+                    id="emptyState"
+                    hidden
+                >
+
+                    <div class="empty-icon">
+
+                        <i class="fa-solid fa-receipt"></i>
+
+                    </div>
+
+                    <h3>
+                        No allowance records found
+                    </h3>
+
+                    <p>
+                        Try changing your search or filters.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- TABLE FOOTER -->
+            <div class="table-footer">
+
+                <span id="recordsFooterText">
+                    Showing 0 scholars
+                </span>
+
+
+                <div class="pagination">
+
+                    <button
+                        type="button"
+                        class="page-btn active"
+                        aria-label="Page 1"
+                    >
+
+                        1
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- =============================================================
+     SCHOLAR ALLOWANCE PROFILE MODAL
+============================================================== -->
+<div
+    class="allowance-profile-modal"
+    id="allowanceProfileModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="allowance-profile-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="profileModalTitle"
+    >
+
+
+        <!-- PROFILE HEADER -->
+        <div class="profile-modal-header">
+
+            <div class="profile-modal-heading">
+
+                <div class="profile-modal-icon">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                </div>
+
+                <div>
+
+                    <h2 id="profileModalTitle">
+                        Allowance Profile
+                    </h2>
+
+                    <p>
+                        View this scholar's current allowance information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="profile-modal-close"
+                id="closeProfileModal"
+                aria-label="Close allowance profile"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- PROFILE BODY -->
+        <div class="profile-modal-body">
+
+
+            <!-- SCHOLAR INFORMATION -->
+            <section class="scholar-profile-summary">
+
+                <div
+                    class="scholar-avatar"
+                    id="profileScholarAvatar"
+                >
+
+                    --
+
+                </div>
+
+
+                <div class="scholar-profile-text">
+
+                    <h3 id="profileScholarName">
+                        Scholar Name
+                    </h3>
+
+                    <span id="profileScholarId">
+                        Scholar ID
+                    </span>
+
+                    <small id="profileScholarSchool">
+                        School
+                    </small>
+
+                </div>
+
+            </section>
+
+
+            <!-- ALLOWANCE INFORMATION -->
+            <section class="profile-information-section">
+
+
+                <div class="profile-section-heading">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                    <div>
+
+                        <h3>
+                            Allowance Information
+                        </h3>
+
+                        <p>
+                            Current allowance details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-info-grid">
+
+
+                    <!-- AMOUNT -->
+                    <div class="profile-info-card">
+
+                        <span>
+                            Allowance
+                        </span>
+
+                        <strong id="profileAllowance">
+                            ₱0.00
+                        </strong>
+
+                    </div>
+
+
+                    <!-- FREQUENCY -->
+                    <div class="profile-info-card">
+
+                        <span>
+                            Frequency
+                        </span>
+
+                        <strong id="profileFrequency">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <!-- LAST GIVEN -->
+                    <div class="profile-info-card">
+
+                        <span>
+                            Last Given
+                        </span>
+
+                        <strong id="profileLastGiven">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <!-- NEXT ALLOWANCE -->
+                    <div class="profile-info-card">
+
+                        <span>
+                            Next Allowance
+                        </span>
+
+                        <strong id="profileNextAllowance">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <!-- STATUS -->
+                    <div class="profile-info-card profile-info-wide">
+
+                        <span>
+                            Status
+                        </span>
+
+                        <strong
+                            id="profileStatus"
+                            class="status-badge status-none"
+                        >
+
+                            No Record
+
+                        </strong>
+
+                    </div>
+
+
+                    <!-- REMARKS -->
+                    <div class="profile-info-card profile-info-wide">
+
+                        <span>
+                            Remarks
+                        </span>
+
+                        <strong id="profileRemarks">
+                            No remarks.
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- PROFILE ACTIONS -->
+       <div class="profile-modal-footer">
+
+    <button
+        type="button"
+        class="modal-secondary-btn"
+        id="viewAllowanceMonthsBtn">
+
+        <i class="fa-solid fa-calendar-days"></i>
+
+        Allowance Months
+
+    </button>
+
+
+    <button
+        type="button"
+        class="modal-secondary-btn"
+        id="viewAllowanceRecordBtn">
+
+        <i class="fa-solid fa-clock-rotate-left"></i>
+
+        View Record
+
+    </button>
+
+
+    <button
+        type="button"
+        class="modal-primary-btn"
+        id="addAllowanceFromProfileBtn">
+
+        <i class="fa-solid fa-plus"></i>
+
+        Allowance
+
+    </button>
+
+</div>
+
+    </div>
+
+</div>
+
+
+<!-- =============================================================
+     ALLOWANCE HISTORY MODAL
+============================================================== -->
+<div
+    class="allowance-history-modal"
+    id="allowanceHistoryModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="allowance-history-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="historyModalTitle"
+    >
+
+
+        <!-- HISTORY HEADER -->
+        <div class="history-modal-header">
+
+            <div class="history-modal-title-row">
+
+                <div class="history-modal-icon">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                </div>
+
+                <div>
+
+                    <h2 id="historyModalTitle">
+                        Allowance History
+                    </h2>
+
+                    <p id="historyScholarName">
+                        Scholar allowance records
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="history-modal-close"
+                id="closeAllowanceHistoryModal"
+                aria-label="Close allowance history"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- HISTORY BODY -->
+        <div class="history-modal-body">
+
+
+            <!-- HISTORY SUMMARY -->
+            <div class="history-summary">
+
+                <div>
+
+                    <span>
+                        Scholar ID
+                    </span>
+
+                    <strong id="historyScholarId">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        Current Status
+                    </span>
+
+                    <strong id="historyCurrentStatus">
+                        No Record
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- HISTORY LIST -->
+            <div
+                class="history-record-list"
+                id="allowanceHistoryList"
+            >
+
+                <div class="history-empty">
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <strong>
+                        No allowance history yet.
+                    </strong>
+
+                    <span>
+                        Previous allowance transactions will appear here.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HISTORY FOOTER -->
+        <div class="history-modal-footer">
+
+            <button
+                type="button"
+                class="modal-secondary-btn"
+                id="closeHistoryFooterBtn"
+            >
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     NEW ALLOWANCE MODAL
+     
+     MONTHLY-ONLY WORKFLOW
+===================================================== -->
+<div
+    class="allowance-entry-modal"
+    id="allowanceEntryModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="allowance-entry-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="allowanceEntryTitle"
+    >
+
+
+        <!-- HEADER -->
+        <div class="allowance-entry-header">
+
+            <div class="allowance-entry-title-wrap">
+
+                <div class="allowance-entry-icon">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                </div>
+
+                <div>
+
+                    <h3 id="allowanceEntryTitle">
+                        New Monthly Allowance
+                    </h3>
+
+                    <p>
+                        Set the next monthly allowance for this scholar.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="entry-modal-close"
+                id="closeAllowanceEntryModal"
+                aria-label="Close"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- SCHOLAR INFORMATION -->
+        <div class="allowance-entry-scholar">
+
+            <div
+                class="entry-scholar-avatar"
+                id="entryScholarAvatar"
+            >
+                SS
+            </div>
+
+
+            <div class="entry-scholar-info">
+
+                <strong id="entryScholarName">
+                    Scholar Name
+                </strong>
+
+                <span id="entryScholarId">
+                    SD-000000
+                </span>
+
+                <small id="entryScholarSchool">
+                    School
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORM -->
+        <form
+            id="allowanceEntryForm"
+            novalidate
+        >
+
+
+            <div class="entry-section-title">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+                <div>
+
+                    <strong>
+                        Monthly Allowance
+                    </strong>
+
+                    <span>
+                        The next allowance month is automatically determined.
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- FREQUENCY + AMOUNT -->
+            <div class="entry-form-grid">
+
+
+                <!-- FREQUENCY -->
+                <div class="entry-form-group">
+
+                    <label for="entryFrequency">
+                        Frequency
+                    </label>
+
+
+                    <select
+                        id="entryFrequency"
+                        name="frequency"
+                        required
+                        disabled
+                    >
+
+                        <option
+                            value="Monthly"
+                            selected
+                        >
+                            Monthly
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- AMOUNT -->
+                <div class="entry-form-group">
+
+                    <label for="entryAmount">
+                        Amount
+                    </label>
+
+
+                    <div class="amount-input-wrap">
+
+                        <span>
+                            ₱
+                        </span>
+
+
+                        <input
+                            type="number"
+                            id="entryAmount"
+                            name="amount"
+                            min="500"
+                            step="0.01"
+                            value="500"
+                            placeholder="500.00"
+                            readonly
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NEXT ALLOWANCE DATE -->
+            <div class="entry-form-group">
+
+                <label for="entryDateGiven">
+                    Next Allowance
+                </label>
+
+
+                <input
+                    type="date"
+                    id="entryDateGiven"
+                    name="dateGiven"
+                    required
+                >
+
+            </div>
+
+
+            <!-- STATUS -->
+            <div class="entry-form-group">
+
+                <label for="entryStatus">
+                    Status
+                </label>
+
+
+                <select
+                    id="entryStatus"
+                    name="status"
+                    required
+                >
+
+                    <option value="Pending">
+                        Non-Contnuous
+                    </option>
+
+                    <option
+                        value="Released"
+                        selected
+                    >
+                        Released
+                    </option>
+
+                    
+
+                </select>
+
+            </div>
+
+
+            <!-- REMARKS -->
+            <div class="entry-form-group">
+
+                <label for="entryRemarks">
+                    Remarks
+                </label>
+
+
+                <textarea
+                    id="entryRemarks"
+                    name="remarks"
+                    rows="3"
+                    maxlength="500"
+                    placeholder="Enter remarks about this allowance..."
+                ></textarea>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+            <div class="allowance-entry-actions">
+
+
+                <button
+                    type="button"
+                    class="entry-cancel-btn"
+                    id="cancelAllowanceEntryBtn"
+                >
+
+                    Cancel
+
+                </button>
+
+
+                <button
+                    type="submit"
+                    class="entry-save-btn"
+                    id="saveAllowanceBtn"
+                >
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Save Allowance
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+
+<!-- =============================================================
+     ALLOWANCE TOAST
+============================================================== -->
+<div
+    class="allowance-toast"
+    id="allowanceToast"
+>
+
+    <i class="fa-solid fa-circle-check"></i>
+
+    <div>
+
+        <strong id="toastTitle">
+            Success
+        </strong>
+
+        <span id="toastMessage">
+            Allowance saved successfully.
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- =============================================================
+     JAVASCRIPT
+============================================================== -->
+
+<script src="../multivalue/main.js"></script>
+
+<script src="staff-allowance.js"></script>
+
+</body>
+
+</html>

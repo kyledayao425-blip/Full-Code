@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Interventions</title>
+
+
+    <!-- ==========================================
+                GLOBAL ADMIN CSS
+    =========================================== -->
+
+    <link rel="stylesheet"
+          href="../multivalue/global-admin.css">
+
+
+    <!-- ==========================================
+                INTERVENTION PAGE CSS
+    =========================================== -->
+
+    <link rel="stylesheet"
+          href="admin-intervention.css">
+
+
+    <!-- ==========================================
+                FAVICON
+    =========================================== -->
+
+    <link rel="icon"
+          type="image/png"
+          href="/image/JPIC.IDC LOGO.png">
+
+
+    <!-- ==========================================
+                FONT AWESOME
+    =========================================== -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- ==========================================
+                POPPINS
+    =========================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+                ADMIN LAYOUT
+================================================== -->
+
+<div class="admin-layout">
+
+
+    <!-- =================================================
+                    SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo-section">
+
+
+            <div class="logo">
+
+                <img src="../image/JPIC.IDC LOGO.png"
+                     alt="JPIC.IDC Logo">
+
+            </div>
+
+
+            <h2>
+                JPIC.IDC
+            </h2>
+
+
+            <span>
+                Scholarship Management
+            </span>
+
+        </div>
+
+
+
+        <!-- =================================================
+                        NAVIGATION
+        ================================================== -->
+
+        <nav class="sidebar-menu">
+
+
+            <a href="admin-dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+
+            <a href="admin-users.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>
+                    Users
+                </span>
+
+            </a>
+
+
+
+            <a href="admin-tracking.html">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <span>
+                    Tracking
+                </span>
+
+            </a>
+
+
+
+            <a href="admin-intervention.html"
+               class="active">
+
+                <i class="fa-solid fa-hand-holding-heart"></i>
+
+                <span>
+                    Interventions
+                </span>
+
+            </a>
+
+
+              <a href="admin-allowances.html">
+
+                <i class="fa-solid fa-wallet"></i>
+
+                <span>
+                    Allowance
+                </span>
+
+            </a>
+
+
+              <a href="admin-academics.html">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Academics
+                </span>
+
+            </a>
+
+
+          
+
+
+        </nav>
+
+
+
+        <!-- =================================================
+                        PROFILE
+        ================================================== -->
+
+        <div class="admin-profile"
+             id="profileDropdown">
+
+
+            <img src="../image/sample Profile.webp"
+                 alt="Administrator">
+
+
+            <div class="profile-info">
+
+                <h4>
+                    John Moreto
+                </h4>
+
+                <span>
+                    Administrator
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-chevron-down arrow"></i>
+
+
+
+            <!-- PROFILE MENU -->
+
+            <div class="profile-menu"
+                 id="profileMenu">
+
+
+                <a href="admin-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        View Profile
+                    </span>
+
+                </a>
+
+
+
+                <a href="../index.html"
+                   class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Log Out
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+                    MAIN CONTENT
+    ================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+                    GLOBAL TOP HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+
+            <div class="page-title">
+
+                <h1>
+                    Interventions
+                </h1>
+
+                <p>
+                    Monitor and review interventions conducted for scholars
+                </p>
+
+            </div>
+
+
+
+            <div class="header-right">
+
+
+                <!-- CALENDAR -->
+
+                <div class="calendar">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input type="date"
+                           id="headerDate">
+
+                </div>
+
+
+
+                <!-- NOTIFICATION -->
+
+                <button class="notification"
+                        type="button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                </button>
+
+
+
+                <!-- PROFILE -->
+
+                <button class="profile-btn"
+                        type="button">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+                INTERVENTION PAGE
+        ================================================== -->
+
+        <section class="intervention-page">
+
+
+            <!-- =================================================
+                    PAGE INTRO
+            ================================================== -->
+
+            <div class="intervention-intro">
+
+
+                <div class="intervention-intro-content">
+
+
+                    <div class="intervention-intro-icon">
+
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                    </div>
+
+
+
+                    <div>
+
+                        <span>
+                            SCHOLAR INTERVENTIONS
+                        </span>
+
+
+                        <h2>
+                            Intervention Monitoring
+                        </h2>
+
+
+                        <p>
+                            Monitor interventions conducted by staff
+                            and review their outcomes and follow-up actions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CURRENT PERIOD -->
+
+                <div class="intervention-period">
+
+
+                    <span>
+                        CURRENT SCHOOL YEAR
+                    </span>
+
+
+                    <strong>
+                        2025–2026
+                    </strong>
+
+
+                    <small>
+                        Intervention monitoring overview
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    INTERVENTION STATISTICS
+            ================================================== -->
+
+            <section class="intervention-statistics">
+
+
+                <!-- TOTAL INTERVENTIONS -->
+
+                <div class="intervention-stat-card">
+
+
+                    <div class="intervention-stat-icon green">
+
+                        <i class="fa-solid fa-hands-holding-child"></i>
+
+                    </div>
+
+
+                    <div class="intervention-stat-content">
+
+                        <span>
+                            TOTAL INTERVENTIONS
+                        </span>
+
+
+                        <strong id="totalInterventions">
+                            0
+                        </strong>
+
+
+                        <small>
+                            All recorded interventions
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ONGOING -->
+
+                <div class="intervention-stat-card">
+
+
+                    <div class="intervention-stat-icon blue">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+
+                    <div class="intervention-stat-content">
+
+                        <span>
+                            ONGOING
+                        </span>
+
+
+                        <strong id="ongoingInterventions">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Currently being followed up
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- COMPLETED -->
+
+                <div class="intervention-stat-card">
+
+
+                    <div class="intervention-stat-icon orange">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+
+                    <div class="intervention-stat-content">
+
+                        <span>
+                            COMPLETED
+                        </span>
+
+
+                        <strong id="completedInterventions">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Successfully completed
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- HIGH PRIORITY -->
+
+                <div class="intervention-stat-card">
+
+
+                    <div class="intervention-stat-icon red">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+
+                    <div class="intervention-stat-content">
+
+                        <span>
+                            HIGH PRIORITY
+                        </span>
+
+
+                        <strong id="highPriorityInterventions">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Requiring close attention
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                    INTERVENTION DIRECTORY
+            ================================================== -->
+
+            <section class="intervention-management-card">
+
+
+                <!-- =================================================
+                        HEADER
+                ================================================== -->
+
+                <div class="intervention-management-header">
+
+
+                    <div class="intervention-management-title">
+
+
+                        <span>
+                            INTERVENTION DIRECTORY
+                        </span>
+
+
+                        <h2>
+                            Staff Intervention Records
+                        </h2>
+
+
+                        <p>
+                            View and monitor interventions recorded for scholars.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        FILTER TOOLBAR
+                ================================================== -->
+
+                <div class="intervention-toolbar">
+
+
+                    <!-- SEARCH -->
+
+                    <div class="intervention-search">
+
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+
+                        <input
+                            type="search"
+                            id="interventionSearch"
+                            placeholder="Search scholar or intervention..."
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+
+
+                    <!-- STATUS -->
+
+                    <div class="intervention-filter">
+
+
+                        <label for="interventionStatus">
+                            Status
+                        </label>
+
+
+                        <div class="intervention-select-wrapper">
+
+
+                            <i class="fa-solid fa-circle-half-stroke"></i>
+
+
+                            <select id="interventionStatus">
+
+
+                                <option value="all">
+                                    All Status
+                                </option>
+
+
+                                <option value="ongoing">
+                                    Ongoing
+                                </option>
+
+
+                                <option value="completed">
+                                    Completed
+                                </option>
+
+
+                                <option value="pending">
+                                    Pending
+                                </option>
+
+
+                                <option value="cancelled">
+                                    Cancelled
+                                </option>
+
+
+                            </select>
+
+
+                            <i class="fa-solid fa-chevron-down select-arrow"></i>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PRIORITY -->
+
+                    <div class="intervention-filter">
+
+
+                        <label for="interventionPriority">
+                            Priority
+                        </label>
+
+
+                        <div class="intervention-select-wrapper">
+
+
+                            <i class="fa-solid fa-flag"></i>
+
+
+                            <select id="interventionPriority">
+
+
+                                <option value="all">
+                                    All Priorities
+                                </option>
+
+
+                                <option value="high">
+                                    High
+                                </option>
+
+
+                                <option value="medium">
+                                    Medium
+                                </option>
+
+
+                                <option value="low">
+                                    Low
+                                </option>
+
+
+                            </select>
+
+
+                            <i class="fa-solid fa-chevron-down select-arrow"></i>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- INTERVENTION MODE -->
+
+                    <div class="intervention-filter">
+
+
+                        <label for="interventionMode">
+                            Mode
+                        </label>
+
+
+                        <div class="intervention-select-wrapper">
+
+
+                            <i class="fa-solid fa-comments"></i>
+
+
+                            <select id="interventionMode">
+
+
+                                <option value="all">
+                                    All Modes
+                                </option>
+
+
+                                <option value="Face-to-Face">
+                                    Face-to-Face
+                                </option>
+
+
+                                <option value="Home Visit">
+                                    Home Visit
+                                </option>
+
+
+                                <option value="Phone Call">
+                                    Phone Call
+                                </option>
+
+
+                                <option value="Online">
+                                    Online
+                                </option>
+
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+
+                            </select>
+
+
+                            <i class="fa-solid fa-chevron-down select-arrow"></i>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- DATE -->
+
+                    <div class="intervention-filter">
+
+
+                        <label for="interventionDate">
+                            Date
+                        </label>
+
+
+                        <div class="intervention-date-wrapper">
+
+
+                            <i class="fa-solid fa-calendar-days"></i>
+
+
+                            <input
+                                type="date"
+                                id="interventionDate"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- RESET -->
+
+                    <button
+                        class="reset-intervention-btn"
+                        id="resetInterventionFilters"
+                        type="button"
+                    >
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        RECENT INTERVENTIONS
+                ================================================== -->
+
+                <div class="intervention-list-heading">
+
+
+                    <div>
+
+                        <span>
+                            RECENT INTERVENTIONS
+                        </span>
+
+                    </div>
+
+
+                    <div class="intervention-record-count">
+
+                        <i class="fa-solid fa-database"></i>
+
+                        <span id="interventionRecordCount">
+                            0 Interventions
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        INTERVENTION TABLE
+                ================================================== -->
+
+                <div class="intervention-table-wrapper">
+
+
+                    <table class="intervention-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    NAME
+                                </th>
+
+
+                                <th>
+                                    INTERVENTION TYPE
+                                </th>
+
+
+                                <th>
+                                    DATE
+                                </th>
+
+
+                                <th>
+                                    VIEW
+                                </th>
+
+
+                                <th>
+                                    ACTION
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="interventionTableBody">
+
+                            <!-- JavaScript will load intervention records here -->
+
+                        </tbody>
+
+
+                    </table>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        EMPTY STATE
+                ================================================== -->
+
+                <div class="intervention-empty"
+                     id="interventionEmpty">
+
+
+                    <div class="intervention-empty-icon">
+
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                    </div>
+
+
+                    <h3>
+                        No intervention records found
+                    </h3>
+
+
+                    <p>
+                        No intervention records match the current filters.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+        </section>
+
+    </main>
+
+</div>
+
+
+
+<!-- =================================================
+                INTERVENTION DETAILS MODAL
+================================================== -->
+
+<div class="intervention-modal"
+     id="interventionModal">
+
+
+    <!-- OVERLAY -->
+
+    <div class="intervention-modal-overlay"
+         id="interventionModalOverlay">
+    </div>
+
+
+
+    <!-- MODAL CARD -->
+
+    <div class="intervention-modal-card">
+
+
+        <!-- =================================================
+                    MODAL HEADER
+        ================================================== -->
+
+        <div class="intervention-modal-header">
+
+
+            <div class="intervention-modal-heading">
+
+
+                <div class="intervention-modal-icon">
+
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        INTERVENTION RECORD
+                    </span>
+
+
+                    <h2 id="modalInterventionTitle">
+                        Intervention Details
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+            <button
+                class="modal-close-btn"
+                id="closeInterventionModal"
+                type="button"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <!-- =================================================
+                    MODAL BODY
+        ================================================== -->
+
+        <div class="intervention-modal-body">
+
+
+            <!-- =================================================
+                    SCHOLAR INFORMATION
+            ================================================== -->
+
+            <div class="modal-scholar-section">
+
+
+                <span class="modal-section-label">
+                    SCHOLAR INFORMATION
+                </span>
+
+
+                <div class="modal-scholar-card">
+
+
+                    <div class="modal-scholar-avatar"
+                         id="modalScholarAvatar">
+
+
+                        <i class="fa-solid fa-user-graduate"></i>
+
+                    </div>
+
+
+                    <div class="modal-scholar-info">
+
+
+                        <h3 id="modalScholarName">
+                            Scholar Name
+                        </h3>
+
+
+                        <span id="modalScholarId">
+                            Scholar ID
+                        </span>
+
+
+                        <small id="modalScholarSchool">
+                            School Name
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    STATUS ROW
+            ================================================== -->
+
+            <div class="modal-status-row">
+
+
+                <div>
+
+
+                    <span class="modal-status-label">
+                        INTERVENTION STATUS
+                    </span>
+
+
+                    <span
+                        class="intervention-status"
+                        id="modalInterventionStatus"
+                    >
+                        Ongoing
+                    </span>
+
+                </div>
+
+
+
+                <div class="modal-priority-container">
+
+
+                    <span class="modal-status-label">
+                        PRIORITY
+                    </span>
+
+
+                    <span
+                        class="intervention-priority"
+                        id="modalInterventionPriority"
+                    >
+                        High
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    INTERVENTION DETAILS
+            ================================================== -->
+
+            <div class="modal-detail-grid">
+
+
+                <!-- INTERVENTION -->
+
+                <div class="modal-detail-item">
+
+
+                    <div class="modal-detail-icon">
+
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <span>
+                            INTERVENTION
+                        </span>
+
+
+                        <strong id="modalIntervention">
+                            Intervention Type
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- MODE -->
+
+                <div class="modal-detail-item">
+
+
+                    <div class="modal-detail-icon">
+
+                        <i class="fa-solid fa-comments"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <span>
+                            INTERVENTION MODE
+                        </span>
+
+
+                        <strong id="modalInterventionMode">
+                            Face-to-Face
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DATE -->
+
+                <div class="modal-detail-item">
+
+
+                    <div class="modal-detail-icon">
+
+                        <i class="fa-solid fa-calendar-days"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <span>
+                            INTERVENTION DATE
+                        </span>
+
+
+                        <strong id="modalInterventionDate">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CREATED -->
+
+                <div class="modal-detail-item">
+
+
+                    <div class="modal-detail-icon">
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    </div>
+
+
+                    <div>
+
+
+                        <span>
+                            RECORDED
+                        </span>
+
+
+                        <strong id="modalInterventionCreated">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    CONCERNS
+            ================================================== -->
+
+            <div class="modal-information-section">
+
+
+                <span>
+                    CONCERNS
+                </span>
+
+
+                <p id="modalInterventionConcerns">
+                    No concerns recorded.
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    REMARKS
+            ================================================== -->
+
+            <div class="modal-information-section">
+
+
+                <span>
+                    STAFF REMARKS
+                </span>
+
+
+                <p id="modalInterventionRemarks">
+                    No remarks recorded.
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    OUTCOME
+            ================================================== -->
+
+            <div class="modal-information-section">
+
+
+                <span>
+                    INTERVENTION OUTCOME
+                </span>
+
+
+                <p id="modalInterventionOutcome">
+                    No outcome recorded.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+                    MODAL FOOTER
+        ================================================== -->
+
+        <div class="intervention-modal-footer">
+
+
+            <button
+                class="modal-secondary-btn"
+                id="closeInterventionModalBottom"
+                type="button"
+            >
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =================================================
+                    GLOBAL JS
+================================================== -->
+
+<script src="../multivalue/main-admin.js"></script>
+
+
+
+<!-- =================================================
+                INTERVENTION JS
+================================================== -->
+
+<script src="admin-intervention.js"></script>
+
+
+</body>
+
+</html>

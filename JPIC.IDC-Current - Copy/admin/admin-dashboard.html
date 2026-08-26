@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Admin Dashboard</title>
+
+
+    <!-- =================================================
+                    FAVICON
+    ================================================== -->
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../image/JPIC.IDC LOGO.png"
+    >
+
+
+    <!-- =================================================
+                    GLOBAL ADMIN CSS
+    ================================================== -->
+
+    <link rel="stylesheet"
+          href="../multivalue/global-admin.css">
+
+
+    <!-- =================================================
+                    DASHBOARD CSS
+    ================================================== -->
+
+    <link rel="stylesheet"
+          href="admin-dashboard.css">
+
+
+    <!-- =================================================
+                    FONT AWESOME
+    ================================================== -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- =================================================
+                    POPPINS
+    ================================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+                    ADMIN LAYOUT
+====================================================== -->
+
+<div class="admin-layout">
+
+
+    <!-- =================================================
+                        SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo-section">
+
+            <div class="logo">
+
+                <img src="../image/JPIC.IDC LOGO.png"
+                     alt="JPIC.IDC Logo">
+
+            </div>
+
+            <h2>
+                JPIC.IDC
+            </h2>
+
+            <span>
+                Scholarship Management
+            </span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-menu">
+
+
+            <!-- DASHBOARD -->
+
+            <a href="admin-dashboard.html"
+               class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <!-- USERS -->
+
+            <a href="admin-users.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>
+                    Users
+                </span>
+
+            </a>
+
+
+            <!-- TRACKING -->
+
+            <a href="admin-tracking.html">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <span>
+                    Tracking
+                </span>
+
+            </a>
+
+
+            <!-- INTERVENTIONS -->
+
+            <a href="admin-intervention.html">
+
+                <i class="fa-solid fa-hand-holding-heart"></i>
+
+                <span>
+                    Interventions
+                </span>
+
+            </a>
+
+
+            <!-- ALLOWANCE -->
+
+            <a href="admin-allowances.html">
+
+                <i class="fa-solid fa-wallet"></i>
+
+                <span>
+                    Allowance
+                </span>
+
+            </a>
+
+
+            <!-- ACADEMICS -->
+
+            <a href="admin-academics.html">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Academics
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+        <!-- =================================================
+                        ADMIN PROFILE
+        ================================================== -->
+
+        <div class="admin-profile"
+             id="profileDropdown">
+
+
+            <img src="/image/sample Profile.webp"
+                 alt="Administrator">
+
+
+            <div class="profile-info">
+
+                <h4>
+                    John Moreto
+                </h4>
+
+                <span>
+                    Administrator
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-chevron-down arrow"></i>
+
+
+            <div class="profile-menu"
+                 id="profileMenu">
+
+
+                <!-- VIEW PROFILE -->
+
+                <a href="admin-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        View Profile
+                    </span>
+
+                </a>
+
+
+                <!-- LOG OUT -->
+
+                <a href="../index.html"
+                   class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Log Out
+                    </span>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+                        MAIN CONTENT
+    ================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+                            HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+
+            <div class="page-title">
+
+                <span class="page-label">
+                    ADMINISTRATION
+                </span>
+
+                <h1>
+                    Dashboard
+                </h1>
+
+                <p>
+                    Scholarship management overview and system monitoring.
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <!-- DATE -->
+
+                <div class="calendar">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input type="date"
+                           id="dashboardDate">
+
+                </div>
+
+
+                <!-- NOTIFICATION -->
+
+                <button class="notification"
+                        type="button"
+                        aria-label="Notifications">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                <!-- PROFILE -->
+
+                <button class="profile-btn"
+                        type="button"
+                        aria-label="Administrator Profile">
+
+                    <img src="/image/sample Profile.webp"
+                         alt="Profile">
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+                        DASHBOARD WELCOME
+        ================================================== -->
+
+        <section class="dashboard-welcome">
+
+
+            <div class="welcome-content">
+
+
+                <div class="welcome-icon">
+
+                    <i class="fa-solid fa-chart-pie"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span class="welcome-label">
+                        SCHOLARSHIP MANAGEMENT
+                    </span>
+
+                    <h2>
+                        Program Overview
+                    </h2>
+
+                    <p>
+                        Monitor scholar records, academic performance,
+                        visits, interventions, and scholarship activities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="welcome-date">
+
+                <span>
+                    TODAY
+                </span>
+
+                <strong id="displayDate">
+                    May 20, 2026
+                </strong>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+                        KPI SECTION
+        ================================================== -->
+
+        <section class="dashboard-section">
+
+
+            <div class="section-heading">
+
+
+                <div>
+
+                    <span>
+                        OVERVIEW
+                    </span>
+
+                    <h2>
+                        Program Statistics
+                    </h2>
+
+                </div>
+
+
+                <div class="updated-label">
+
+                    <span class="status-dot"></span>
+
+                    System overview
+
+                </div>
+
+            </div>
+
+
+
+            <div class="cards">
+
+
+                <!-- =================================================
+                            TOTAL SCHOLARS
+                ================================================== -->
+
+                <article class="dashboard-card">
+
+
+                    <div class="card-top">
+
+
+                        <div class="card-icon green">
+
+                            <i class="fa-solid fa-users"></i>
+
+                        </div>
+
+
+                        <span class="card-tag green-text">
+                            Scholars
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span class="card-label">
+                            Total Scholars
+                        </span>
+
+                        <h2 id="totalScholars">
+                            0
+                        </h2>
+
+                        <p>
+                            Registered scholarship records
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================================
+                            ACTIVE SCHOLARS
+                ================================================== -->
+
+                <article class="dashboard-card">
+
+
+                    <div class="card-top">
+
+
+                        <div class="card-icon emerald">
+
+                            <i class="fa-solid fa-user-check"></i>
+
+                        </div>
+
+
+                        <span class="card-tag emerald-text">
+                            Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span class="card-label">
+                            Active Scholars
+                        </span>
+
+                        <h2 id="activeScholars">
+                            0
+                        </h2>
+
+                        <p>
+                            Currently active scholars
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================================
+                            ACADEMIC ALERTS
+                ================================================== -->
+
+                <article class="dashboard-card">
+
+
+                    <div class="card-top">
+
+
+                        <div class="card-icon orange">
+
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        </div>
+
+
+                        <span class="card-tag orange-text">
+                            Attention
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span class="card-label">
+                            Academic Alerts
+                        </span>
+
+                        <h2 id="academicAlerts">
+                            0
+                        </h2>
+
+                        <p>
+                            Scholars needing review
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================================
+                            PENDING VISITS
+                ================================================== -->
+
+                <article class="dashboard-card">
+
+
+                    <div class="card-top">
+
+
+                        <div class="card-icon blue">
+
+                            <i class="fa-regular fa-calendar-days"></i>
+
+                        </div>
+
+
+                        <span class="card-tag blue-text">
+                            Monitoring
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span class="card-label">
+                            Pending Visits
+                        </span>
+
+                        <h2 id="interventionRecords">
+                            0
+                        </h2>
+
+                        <p>
+                            Visits awaiting completion
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- =================================================
+                            STAFF ACCOUNTS
+                ================================================== -->
+
+                <article class="dashboard-card">
+
+
+                    <div class="card-top">
+
+
+                        <div class="card-icon teal">
+
+                            <i class="fa-solid fa-user-shield"></i>
+
+                        </div>
+
+
+                        <span class="card-tag teal-text">
+                            Users
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-content">
+
+                        <span class="card-label">
+                            Staff Accounts
+                        </span>
+
+                        <h2 id="staffAccounts">
+                            0
+                        </h2>
+
+                        <p>
+                            Active system personnel
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+                    SCHOLARSHIP + MONITORING
+        ================================================== -->
+
+        <section class="overview-grid">
+
+
+            <!-- =================================================
+                    SCHOLARSHIP OVERVIEW
+            ================================================== -->
+
+            <section class="panel overview-panel">
+
+
+                <div class="panel-header">
+
+
+                    <div>
+
+                        <span class="panel-label">
+                            SCHOLARSHIP MANAGEMENT
+                        </span>
+
+                        <h3>
+                            Scholarship Overview
+                        </h3>
+
+                        <p>
+                            Current distribution of scholar records
+                        </p>
+
+                    </div>
+
+
+                    <a href="admin-tracking.html"
+                       class="view-all">
+
+                        Manage
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+
+                <div class="overview-body">
+
+
+                    <!-- ACTIVE -->
+
+                    <div class="overview-stat-row">
+
+
+                        <div class="overview-stat">
+
+
+                            <div class="overview-stat-icon green">
+
+                                <i class="fa-solid fa-circle-check"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <span id="scholarshipActive">
+                                    0
+                                </span>
+
+                                <span>
+                                    Active
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="overview-bar">
+
+                            <div class="bar-fill green-fill"
+                                 id="scholarshipActiveBar"
+                                 style="width:0%;">
+
+                            </div>
+
+                        </div>
+
+
+                        <span id="scholarshipActivePercent">
+                            0%
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- PENDING -->
+
+                    <div class="overview-stat-row">
+
+
+                        <div class="overview-stat">
+
+
+                            <div class="overview-stat-icon orange">
+
+                                <i class="fa-solid fa-clock"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <span id="scholarshipPending">
+                                    0
+                                </span>
+
+                                <span>
+                                    Pending
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="overview-bar">
+
+                            <div class="bar-fill orange-fill"
+                                 id="scholarshipPendingBar"
+                                 style="width:0%;">
+
+                            </div>
+
+                        </div>
+
+
+                        <span id="scholarshipPendingPercent">
+                            0%
+                        </span>
+
+                    </div>
+
+
+
+                    <!-- COMPLETED -->
+
+                    <div class="overview-stat-row">
+
+
+                        <div class="overview-stat">
+
+
+                            <div class="overview-stat-icon blue">
+
+                                <i class="fa-solid fa-flag-checkered"></i>
+
+                            </div>
+
+
+                            <div>
+
+                                <span id="scholarshipCompleted">
+                                    0
+                                </span>
+
+                                <span>
+                                    Completed
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="overview-bar">
+
+                            <div class="bar-fill blue-fill"
+                                 id="scholarshipCompletedBar"
+                                 style="width:0%;">
+
+                            </div>
+
+                        </div>
+
+
+                        <span id="scholarshipCompletedPercent">
+                            0%
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                    MONITORING OVERVIEW
+            ================================================== -->
+
+            <section class="panel monitoring-panel">
+
+
+                <div class="panel-header">
+
+
+                    <div>
+
+                        <span class="panel-label">
+                            MONITORING
+                        </span>
+
+                        <h3>
+                            Areas Requiring Attention
+                        </h3>
+
+                        <p>
+                            Current monitoring workload
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="monitoring-list">
+
+
+                    <!-- =================================================
+                            ACADEMIC REVIEW
+                    ================================================== -->
+
+                    <div class="monitoring-item">
+
+
+                        <div class="monitoring-icon orange">
+
+                            <i class="fa-solid fa-graduation-cap"></i>
+
+                        </div>
+
+
+                        <div class="monitoring-info">
+
+                            <strong>
+                                Academic Review
+                            </strong>
+
+                            <span>
+                                Scholars needing academic attention
+                            </span>
+
+                        </div>
+
+
+                        <strong class="monitoring-count"
+                                id="monitoringAcademic">
+
+                            0
+
+                        </strong>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                            INTERVENTIONS
+                    ================================================== -->
+
+                    <div class="monitoring-item">
+
+
+                        <div class="monitoring-icon blue">
+
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+
+                        </div>
+
+
+                        <div class="monitoring-info">
+
+                            <strong>
+                                Intervention Records
+                            </strong>
+
+                            <span>
+                                Recorded scholar interventions
+                            </span>
+
+                        </div>
+
+
+                        <strong class="monitoring-count"
+                                id="monitoringInterventions">
+
+                            0
+
+                        </strong>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                            PENDING VISITS
+                    ================================================== -->
+
+                    <div class="monitoring-item">
+
+
+                        <div class="monitoring-icon purple">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                        </div>
+
+
+                        <div class="monitoring-info">
+
+                            <strong>
+                                Pending Visits
+                            </strong>
+
+                            <span>
+                                Scholar visits awaiting completion
+                            </span>
+
+                        </div>
+
+
+                        <strong class="monitoring-count"
+                                id="monitoringVisits">
+
+                            0
+
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+                    MAIN DASHBOARD GRID
+        ================================================== -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- =================================================
+                        RECENT SCHOLARS
+            ================================================== -->
+
+            <section class="panel scholars-panel">
+
+
+                <div class="panel-header">
+
+
+                    <div>
+
+                        <span class="panel-label">
+                            SCHOLAR MANAGEMENT
+                        </span>
+
+                        <h3>
+                            Recent Scholars
+                        </h3>
+
+                        <p>
+                            Latest updated scholar records
+                        </p>
+
+                    </div>
+
+
+                    <a href="admin-tracking.html"
+                       class="view-all">
+
+                        View All
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- =================================================
+                            TABLE TOOLS
+                ================================================== -->
+
+                <div class="table-tools">
+
+
+                    <div class="search-box">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+                        <input type="text"
+                               id="scholarSearch"
+                               placeholder="Search scholar...">
+
+                    </div>
+
+
+                    <button class="filter-btn"
+                            type="button">
+
+                        <i class="fa-solid fa-sliders"></i>
+
+                        Filter
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- =================================================
+                            TABLE
+                ================================================== -->
+
+                <div class="table-wrapper">
+
+
+                    <table>
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    #
+                                </th>
+
+                                <th>
+                                    Scholar
+                                </th>
+
+                                <th>
+                                    Scholar ID
+                                </th>
+
+                                <th>
+                                    Barangay
+                                </th>
+
+                                <th>
+                                    Grade
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Updated
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="scholarTableBody">
+                        </tbody>
+
+
+                    </table>
+
+                </div>
+
+
+
+                <!-- =================================================
+                            TABLE FOOTER
+                ================================================== -->
+
+                <div class="table-footer">
+
+
+                    <span id="tableResult">
+                        Showing 1–8 of 0 scholars
+                    </span>
+
+
+                    <div class="pagination">
+
+
+                        <button type="button">
+
+                            <i class="fa-solid fa-chevron-left"></i>
+
+                        </button>
+
+
+                        <button type="button"
+                                class="active">
+
+                            1
+
+                        </button>
+
+
+                        <button type="button">
+                            2
+                        </button>
+
+
+                        <button type="button">
+                            3
+                        </button>
+
+
+                        <button type="button">
+                            4
+                        </button>
+
+
+                        <button type="button">
+                            5
+                        </button>
+
+
+                        <span>
+                            ...
+                        </span>
+
+
+                        <button type="button">
+
+                            <i class="fa-solid fa-chevron-right"></i>
+
+                        </button>
+
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                        SYSTEM ACTIVITY
+            ================================================== -->
+
+            <aside class="panel activity-panel">
+
+
+                <div class="panel-header">
+
+
+                    <div>
+
+                        <span class="panel-label">
+                            SYSTEM
+                        </span>
+
+                        <h3>
+                            Recent Activity
+                        </h3>
+
+                        <p>
+                            Latest administrative actions
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="activity-list">
+
+
+                    <!-- =================================================
+                            NEW SCHOLAR
+                    ================================================== -->
+
+                    <div class="activity-item">
+
+
+                        <div class="activity-icon green">
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                        </div>
+
+
+                        <div class="activity-content">
+
+                            <strong>
+                                New scholar added
+                            </strong>
+
+                            <span>
+                                Recent scholar record was added
+                                to the system.
+                            </span>
+
+                            <small>
+                                Recent
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                            ACADEMIC UPDATE
+                    ================================================== -->
+
+                    <div class="activity-item">
+
+
+                        <div class="activity-icon blue">
+
+                            <i class="fa-solid fa-file-circle-check"></i>
+
+                        </div>
+
+
+                        <div class="activity-content">
+
+                            <strong>
+                                Academic record updated
+                            </strong>
+
+                            <span>
+                                Academic information was updated.
+                            </span>
+
+                            <small>
+                                Recent
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                            VISIT
+                    ================================================== -->
+
+                    <div class="activity-item">
+
+
+                        <div class="activity-icon orange">
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+                        </div>
+
+
+                        <div class="activity-content">
+
+                            <strong>
+                                Visit completed
+                            </strong>
+
+                            <span>
+                                Scholar monitoring visit was completed.
+                            </span>
+
+                            <small>
+                                Recent
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                            USER
+                    ================================================== -->
+
+                    <div class="activity-item">
+
+
+                        <div class="activity-icon purple">
+
+                            <i class="fa-solid fa-user-shield"></i>
+
+                        </div>
+
+
+                        <div class="activity-content">
+
+                            <strong>
+                                User account updated
+                            </strong>
+
+                            <span>
+                                Staff account information was modified.
+                            </span>
+
+                            <small>
+                                Recent
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </aside>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+                    QUICK ACTIONS
+        ================================================== -->
+
+        <section class="quick-actions">
+
+
+            <div class="quick-actions-heading">
+
+
+                <span>
+                    QUICK ACTIONS
+                </span>
+
+
+                <h3>
+                    Common Administrative Tasks
+                </h3>
+
+
+            </div>
+
+
+
+            <div class="quick-action-grid">
+
+
+                <!-- =================================================
+                            MANAGE SCHOLARS
+                ================================================== -->
+
+                <a href="admin-tracking.html"
+                   class="quick-action">
+
+
+                    <div class="quick-action-icon green">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Manage Scholars
+                        </strong>
+
+                        <span>
+                            View and update scholar records
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+
+                <!-- =================================================
+                            MANAGE USERS
+                ================================================== -->
+
+                <a href="admin-users.html"
+                   class="quick-action">
+
+
+                    <div class="quick-action-icon blue">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Manage Users
+                        </strong>
+
+                        <span>
+                            Review staff accounts
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+
+                <!-- =================================================
+                            INTERVENTIONS
+                ================================================== -->
+
+                <a href="admin-intervention.html"
+                   class="quick-action">
+
+
+                    <div class="quick-action-icon purple">
+
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Interventions
+                        </strong>
+
+                        <span>
+                            Monitor scholar interventions
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+
+                <!-- =================================================
+                            ACADEMICS
+                ================================================== -->
+
+                <a href="admin-academics.html"
+                   class="quick-action">
+
+
+                    <div class="quick-action-icon orange">
+
+                        <i class="fa-solid fa-book-open"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Academic Records
+                        </strong>
+
+                        <span>
+                            Monitor scholar academic performance
+                        </span>
+
+                    </div>
+
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+
+<!-- =====================================================
+                    GLOBAL ADMIN JS
+====================================================== -->
+
+<script src="../multivalue/main-admin.js"></script>
+
+
+
+<!-- =====================================================
+                    DASHBOARD JS
+====================================================== -->
+
+<script src="admin-dashboard.js"></script>
+
+
+</body>
+
+</html>

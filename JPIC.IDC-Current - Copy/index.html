@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC Scholarship Management System</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="login.css">
+
+     <link rel="icon" type="image/png" href="/image/JPIC.IDC LOGO.png">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ===========================
+         LEFT PANEL
+    =============================-->
+
+    <div class="left-panel">
+
+        <div class="overlay">
+
+            <!-- LOGO PLACEHOLDER -->
+
+            <div class="logo-placeholder">
+
+                <!--
+                Replace this later with
+
+                <img src="images/logo.png">
+                -->
+
+            </div>
+
+            <h1>JPIC.IDC</h1>
+
+            <h3>Scholarship Management System</h3>
+
+            <div class="divider"></div>
+
+            <p class="motto">
+                Educate and Help New Generation of Learners
+                <br>
+                Education is Key to the Future
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ===========================
+         RIGHT PANEL
+    =============================-->
+
+    <div class="right-panel">
+
+        <div class="login-box">
+
+            <div class="shield">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+            </div>
+
+            <h2> Login</h2>
+
+            <p class="subtitle">
+                Login using your Administrator or Staff account
+            </p>
+
+            <form id="loginForm">
+
+                <!-- USERNAME -->
+
+                <div class="input-group">
+
+                    <label>Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter Username"
+                        required>
+
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-group">
+
+                    <label>Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter Password"
+                            required>
+
+                        <span id="togglePassword">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <!-- OPTIONS -->
+
+                <div class="options">
+
+                    <label class="remember">
+
+                        <input type="checkbox">
+
+                        Remember Me
+
+                    </label>
+
+                </div>
+
+                <!-- ERROR -->
+
+                <p id="errorMessage"></p>
+
+                <!-- BUTTON -->
+
+                <button
+                    type="submit"
+                    class="login-btn">
+
+                    Confirm
+
+                </button>
+
+            </form>
+
+            <!-- INFO -->
+
+            
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,2519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPIC | Scholars</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="../multivalue/global.css">
+    <link rel="stylesheet" href="staff-scholars.css">
+
+    <link rel="icon" type="image/png" href="../image/JPIC.IDC LOGO.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+
+<div class="container">
+
+    <!-- ===========================
+         SIDEBAR
+    ============================ -->
+
+    <aside class="sidebar">
+
+        <div class="logo-section">
+
+            <img src="../image/JPIC.IDC LOGO.png"
+                alt="JPIC.IDC Logo"
+                class="logo-image">
+
+            <h2>JPIC.IDC</h2>
+
+            <p>Scholarship Management</p>
+
+        </div>
+
+        <hr>
+
+        <ul class="menu">
+
+            <li>
+                <a href="staff-dashboard.html">
+                    <i class="fa-solid fa-table-columns"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li class="active">
+                <a href="staff-scholars.html">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <span>Scholars</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="staff-academics.html">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Academics</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="staff-allowance.html">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Allowance</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="staff-intervention.html">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>Intervention</span>
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Profile -->
+
+        <div class="profile-wrapper">
+
+            <div class="profile-card" id="profileCard">
+
+                <img src="../image/Sir John.PNG" alt="Profile">
+
+                <div class="profile-info">
+
+                    <h4>John Moreto</h4>
+
+                    <span>Staff</span>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+            </div>
+
+            <div class="profile-menu" id="profileMenu">
+
+                <a href="staff-profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    Profile
+                </a>
+
+                <a href="/index.html" class="logout">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- ===========================
+         MAIN
+    ============================ -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="top-right">
+
+                <div class="date-box">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <select>
+
+                        <option>May 20, 2026</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE TITLE -->
+
+        <section class="page-title">
+
+            <div>
+
+                <h1>Scholar Management</h1>
+
+                <p>Manage scholars, update records and monitor progress.</p>
+
+            </div>
+
+            <button class="add-btn" id="addScholarBtn">
+                <i class="fas fa-plus"></i>
+                Add Scholar
+            </button>
+
+        </section>
+
+
+        <!-- ================= STAT CARDS ================= -->
+
+        <section class="cards">
+
+            <!-- TOTAL SCHOLARS -->
+            <div class="card green">
+
+                <div class="icon-box">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <div>
+                    <h4>Total Scholars</h4>
+                    <h2 id="totalScholars">0</h2>
+                </div>
+
+            </div>
+
+
+            <!-- ACTIVE SCHOLARS -->
+            <div class="card blue">
+
+                <div class="icon-box">
+                    <i class="fas fa-user-check"></i>
+                </div>
+
+                <div>
+                    <h4>Active Scholars</h4>
+                    <h2 id="activeScholars">0</h2>
+                </div>
+
+            </div>
+
+
+            <!-- PENDING REVIEW -->
+            <div class="card orange">
+
+                <div class="icon-box">
+                    <i class="fas fa-user-clock"></i>
+                </div>
+
+                <div>
+                    <h4>Pending Review</h4>
+                    <h2 id="pendingScholars">0</h2>
+                </div>
+
+            </div>
+
+
+            <!-- INACTIVE -->
+            <div class="card red">
+
+                <div class="icon-box">
+                    <i class="fas fa-user-xmark"></i>
+                </div>
+
+                <div>
+                    <h4>Inactive</h4>
+                    <h2 id="inactiveScholars">0</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FILTER ================= -->
+
+        <section class="toolbar">
+
+            <div class="left-tools">
+
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search scholar name...">
+
+            </div>
+
+            <div class="right-tools">
+
+                <select id="statusFilter">
+
+                    <option value="">All Status</option>
+
+                    <option>Active</option>
+
+                    <option>For Review</option>
+
+                    <option>On Hold</option>
+
+                </select>
+
+                <button>
+
+                    <i class="fas fa-filter"></i>
+
+                    Filter
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TABLE ================= -->
+
+        <section class="table-container">
+
+            <table id="scholarTable">
+
+               <thead>
+                      <tr>
+                         <th>ID</th>
+                         <th>SCHOLAR NAME</th>
+                         <th>SCHOOL</th>
+                         <th>GRADE</th>
+                          <th>LAST UPDATE</th>
+                        <th>MONITOR</th>
+                    </tr>
+                </thead>
+
+                <tbody id="scholarTableBody">
+                    <!-- Scholars from database will appear here -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- =====================================================
+     ADD SCHOLAR MODAL
+===================================================== -->
+
+<div class="modal" id="scholarModal">
+
+    <div class="wizard-modal">
+
+        <!-- ==========================
+             HEADER
+        =========================== -->
+
+        <div class="wizard-header">
+
+            <div class="wizard-title">
+
+                <div class="wizard-logo">
+                    <span>S</span>
+                </div>
+
+                <div>
+
+                    <h2>Add New Scholar</h2>
+
+                    <p>
+                        JPIC.IDC Scholarship Education Program
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button
+                class="close-modal"
+                id="closeModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- ==========================
+             STEP INDICATOR
+        =========================== -->
+
+        <div class="wizard-progress">
+
+            <div class="wizard-step active">
+
+                <div class="step-circle">1</div>
+
+                <span>Personal</span>
+
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="wizard-step">
+
+                <div class="step-circle">2</div>
+
+                <span>Family</span>
+
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="wizard-step">
+
+                <div class="step-circle">3</div>
+
+                <span>School</span>
+
+            </div>
+
+            <div class="step-line"></div>
+
+            <div class="wizard-step">
+
+                <div class="step-circle">4</div>
+
+                <span>Review</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==========================
+             BODY
+        =========================== -->
+
+        <div class="wizard-body">
+
+            <!-- ==========================
+                 LEFT PANEL
+            =========================== -->
+
+            <aside class="wizard-sidebar">
+
+                <div class="photo-card">
+
+                    <label
+                        for="scholarPhoto"
+                        class="photo-upload">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        <img
+                            id="photoPreview"
+                            src=""
+                            alt="">
+
+                    </label>
+
+                    <input
+                        type="file"
+                        id="scholarPhoto"
+                        accept="image/*"
+                        hidden>
+
+                    <h4>Upload Picture</h4>
+
+                    <small>
+                        PNG • JPG • JPEG
+                    </small>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <label>Scholar ID</label>
+
+                    <strong id="generatedScholarID">
+                        SD-000001
+                    </strong>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <label>Date Registered</label>
+
+                    <strong id="currentDate">
+                        August 5, 2026
+                    </strong>
+
+                </div>
+
+
+                <div class="progress-card">
+
+                    <label>
+                        Progress
+                    </label>
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-fill"
+                            id="wizardProgress">
+                        </div>
+
+                    </div>
+
+                    <span id="progressPercent">
+                        25%
+                    </span>
+
+                </div>
+
+            </aside>
+
+
+            <!-- ==========================
+                 FORM AREA
+            =========================== -->
+
+            <div class="wizard-content">
+
+                <form id="scholarForm">
+
+                    <!-- =====================================
+                         STEP 1
+                    ====================================== -->
+
+                    <div
+                        class="wizard-page active"
+                        id="step1">
+
+                        <h2>
+                            Personal Information
+                        </h2>
+
+                        <p>
+                            Enter the scholar's identity,
+                            address and personal details.
+                        </p>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Location Information
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Area Code /
+                                        Block /
+                                        Lot /
+                                        Purok /
+                                        Sitio
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="areaCode"
+                                        placeholder="Sitio Sampaguita">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        LRN Number
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="lrnNumber"
+                                        placeholder="Learner Reference Number">
+
+                                </div>
+
+
+                                <div class="form-group full-width">
+
+                                    <label>
+                                        Barangay /
+                                        Municipality /
+                                        City
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="barangayCity"
+                                        placeholder="Barangay, Municipality, City">
+
+                                </div>
+
+
+                                <div class="form-group full-width">
+
+                                    <label>
+                                        Complete Address
+                                    </label>
+
+                                    <textarea
+                                        id="completeAddress"
+                                        rows="3"
+                                        placeholder="House No., Street, Purok, Barangay"></textarea>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Scholar Information
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+
+                                    <label>
+                                        First Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="firstName"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Middle Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="middleName">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Last Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="lastName"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Gender
+                                    </label>
+
+                                    <select id="gender">
+
+                                        <option value="">
+                                            Select Gender
+                                        </option>
+
+                                        <option>
+                                            Male
+                                        </option>
+
+                                        <option>
+                                            Female
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Birth Date
+                                    </label>
+
+                                    <input
+                                        type="date"
+                                        id="birthDate">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Age
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="age"
+                                        readonly>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =====================================
+                         STEP 2
+                    ====================================== -->
+
+                    <div
+                        class="wizard-page"
+                        id="step2">
+
+                        <h2>
+                            Family Information
+                        </h2>
+
+                        <p>
+                            Enter the parent, guardian and household information.
+                        </p>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Parents Information
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+
+                                    <label>Father's Name</label>
+
+                                    <input
+                                        type="text"
+                                        id="fatherName"
+                                        placeholder="First and Last Name">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Father's Occupation</label>
+
+                                    <input
+                                        type="text"
+                                        id="fatherOccupation"
+                                        placeholder="Occupation">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Mother's Name</label>
+
+                                    <input
+                                        type="text"
+                                        id="motherName"
+                                        placeholder="First and Last Name">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Mother's Occupation</label>
+
+                                    <input
+                                        type="text"
+                                        id="motherOccupation"
+                                        placeholder="Occupation">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Guardian Information
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+
+                                    <label>Guardian Name</label>
+
+                                    <input
+                                        type="text"
+                                        id="guardianName"
+                                        placeholder="Guardian Full Name">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Relationship</label>
+
+                                    <select id="guardianRelation">
+
+                                        <option value="">
+                                            Select Relationship
+                                        </option>
+
+                                        <option>Father</option>
+                                        <option>Mother</option>
+                                        <option>Grandfather</option>
+                                        <option>Grandmother</option>
+                                        <option>Brother</option>
+                                        <option>Sister</option>
+                                        <option>Aunt</option>
+                                        <option>Uncle</option>
+                                        <option>Cousin</option>
+                                        <option>Guardian</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Contact Number</label>
+
+                                    <input
+                                        type="tel"
+                                        id="guardianContact"
+                                        placeholder="09XXXXXXXXX">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Occupation</label>
+
+                                    <input
+                                        type="text"
+                                        id="guardianOccupation"
+                                        placeholder="Occupation">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>
+                                        Years in Sponsorship Program
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        id="yearsSponsored"
+                                        min="0"
+                                        placeholder="0">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <div class="section-header">
+
+                                <div>
+
+                                    <h3>
+                                        Family Profile
+                                    </h3>
+
+                                    <p>
+                                        Household members of the scholar.
+                                    </p>
+
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="add-member-btn"
+                                    id="openFamilyModal">
+
+                                    <i class="fa-solid fa-plus"></i>
+
+                                    Add Family Member
+
+                                </button>
+
+                            </div>
+
+
+                            <div class="table-wrapper">
+
+                                <table
+                                    class="family-table"
+                                    id="familyTable">
+
+                                    <thead>
+
+                                        <tr>
+
+                                            <th>Name</th>
+                                            <th>Relationship</th>
+                                            <th>Age</th>
+                                            <th>Civil Status</th>
+                                            <th>Gender</th>
+                                            <th>Educational Attainment</th>
+                                            <th>Occupation</th>
+                                            <th>Source of Income</th>
+                                            <th>Remarks</th>
+                                            <th>Action</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody id="familyTableBody">
+
+                                        <tr class="empty-row">
+
+                                            <td colspan="10">
+                                                No family members added yet.
+                                            </td>
+
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Family Monthly Income
+                            </h3>
+
+                            <div class="income-grid">
+
+                                <label class="income-option">
+                                    <input
+                                        type="radio"
+                                        name="monthlyIncome"
+                                        value="15,000 and Above">
+                                    ₱15,000 and Above
+                                </label>
+
+                                <label class="income-option">
+                                    <input
+                                        type="radio"
+                                        name="monthlyIncome"
+                                        value="10,000 - 14,999">
+                                    ₱10,000 - 14,999
+                                </label>
+
+                                <label class="income-option">
+                                    <input
+                                        type="radio"
+                                        name="monthlyIncome"
+                                        value="5,000 - 9,999">
+                                    ₱5,000 - 9,999
+                                </label>
+
+                                <label class="income-option">
+                                    <input
+                                        type="radio"
+                                        name="monthlyIncome"
+                                        value="3,000 - 4,999">
+                                    ₱3,000 - 4,999
+                                </label>
+
+                                <label class="income-option">
+                                    <input
+                                        type="radio"
+                                        name="monthlyIncome"
+                                        value="1,000 - 2,999">
+                                    ₱1,000 - 2,999
+                                </label>
+
+                                <label class="income-option">
+                                    <input
+                                        type="radio"
+                                        name="monthlyIncome"
+                                        value="999 and Below">
+                                    ₱999 and Below
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =====================================
+                         STEP 3
+                    ====================================== -->
+
+                    <div
+                        class="wizard-page"
+                        id="step3">
+
+                        <h2>
+                            School Information
+                        </h2>
+
+                        <p>
+                            Enter the scholar's educational and academic information.
+                        </p>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                School Information
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group">
+
+                                    <label>School Name</label>
+
+                                    <input
+                                        type="text"
+                                        id="schoolName"
+                                        placeholder="School Name">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>School Level</label>
+
+                                    <select id="schoolLevel">
+
+                                        <option value="">
+                                            Select Level
+                                        </option>
+
+                                        <option>Elementary</option>
+                                        <option>Junior High School</option>
+                                        <option>Senior High School</option>
+                                        <option>College</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Grade / Year Level</label>
+
+                                    <input
+                                        type="text"
+                                        id="gradeYear">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>School ID</label>
+
+                                    <input
+                                        type="text"
+                                        id="schoolID">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Average Grade</label>
+
+                                    <input
+                                        type="number"
+                                        id="averageGrade"
+                                        min="60"
+                                        max="100">
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label>Academic Status</label>
+
+                                    <select id="academicStatus">
+
+                                        <option>Active</option>
+                                        <option>For Review</option>
+                                        <option>On Hold</option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Academic Standing
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group full-width">
+
+                                    <label>
+                                        Does the scholar have difficulties in studies?
+                                    </label>
+
+                                    <div class="radio-group">
+
+                                        <label>
+
+                                            <input
+                                                type="radio"
+                                                name="studyProblem"
+                                                value="No"
+                                                checked>
+
+                                            No
+
+                                        </label>
+
+                                        <label>
+
+                                            <input
+                                                type="radio"
+                                                name="studyProblem"
+                                                value="Yes">
+
+                                            Yes
+
+                                        </label>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-group full-width">
+
+                                    <label>
+                                        If YES, explain briefly
+                                    </label>
+
+                                    <textarea
+                                        id="studyReason"
+                                        rows="3"
+                                        placeholder="Reason..."></textarea>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <div class="section-header">
+
+                                <div>
+
+                                    <h3>
+                                        Subject Evaluation
+                                    </h3>
+
+                                    <p>
+                                        Add school subjects and their level of difficulty.
+                                    </p>
+
+                                </div>
+
+                                <button
+                                    type="button"
+                                    class="add-member-btn"
+                                    id="addSubjectBtn">
+
+                                    <i class="fa-solid fa-plus"></i>
+
+                                    Add Subject
+
+                                </button>
+
+                            </div>
+
+
+                            <div class="table-wrapper">
+
+                                <table id="subjectTable">
+
+                                    <thead>
+
+                                        <tr>
+
+                                            <th>Subject</th>
+                                            <th>Difficulty</th>
+                                            <th>Remarks</th>
+                                            <th>Action</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody id="subjectTableBody">
+
+                                        <tr class="empty-row">
+
+                                            <td colspan="4">
+                                                No subjects added yet.
+                                            </td>
+
+                                        </tr>
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Learning Intervention
+                            </h3>
+
+                            <div class="checkbox-grid">
+
+                                <label>
+                                    <input
+                                        type="checkbox"
+                                        value="Tutorial">
+                                    Tutorial
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="checkbox"
+                                        value="Remedial">
+                                    Remedial Classes
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="checkbox"
+                                        value="Study Habits">
+                                    Improve Study Habits
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="checkbox"
+                                        value="Learning Materials">
+                                    Learning Materials
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="checkbox"
+                                        value="Parents Support">
+                                    Parent Support
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="checkbox"
+                                        value="Others">
+                                    Others
+                                </label>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Target Average Grade
+                            </h3>
+
+                            <div class="radio-grid">
+
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="targetGrade">
+                                    91 and Above
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="targetGrade">
+                                    86 - 90
+                                </label>
+
+                                <label>
+                                    <input
+                                        type="radio"
+                                        name="targetGrade">
+                                    80 - 85
+                                </label>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="section-block">
+
+                            <h3>
+                                Preschool / Kindergarten
+                            </h3>
+
+                            <div class="form-grid">
+
+                                <div class="form-group full-width">
+
+                                    <label>
+                                        Previous Preschool / Kindergarten School
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="preschoolName">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =====================================
+                         STEP 4
+                    ====================================== -->
+
+                    <div
+                        class="wizard-page"
+                        id="step4">
+
+                        <h2>
+                            Review Scholar Information
+                        </h2>
+
+                        <p>
+                            Please review all information before saving this scholar.
+                        </p>
+
+
+                        <div class="review-container">
+
+
+                            <!-- PERSONAL INFORMATION -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-user"></i>
+
+                                        <h3>Personal Information</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="1">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <div
+                                    id="reviewPersonal"
+                                    class="review-grid">
+                                </div>
+
+                            </div>
+
+
+                            <!-- FAMILY INFORMATION -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-house"></i>
+
+                                        <h3>Family Information</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="2">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <div
+                                    id="reviewFamily"
+                                    class="review-grid">
+                                </div>
+
+                            </div>
+
+
+                            <!-- FAMILY MEMBERS -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-people-group"></i>
+
+                                        <h3>Family Members</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="2">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <table class="review-table">
+
+                                    <thead>
+
+                                        <tr>
+
+                                            <th>Name</th>
+                                            <th>Relationship</th>
+                                            <th>Age</th>
+                                            <th>Gender</th>
+                                            <th>Occupation</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody id="reviewFamilyMembers">
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+
+                            <!-- SCHOOL INFORMATION -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-school"></i>
+
+                                        <h3>School Information</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="3">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <div
+                                    id="reviewSchool"
+                                    class="review-grid">
+                                </div>
+
+                            </div>
+
+
+                            <!-- SUBJECT EVALUATION -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-book-open"></i>
+
+                                        <h3>Subject Evaluation</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="3">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <table class="review-table">
+
+                                    <thead>
+
+                                        <tr>
+
+                                            <th>Subject</th>
+                                            <th>Difficulty</th>
+                                            <th>Remarks</th>
+
+                                        </tr>
+
+                                    </thead>
+
+                                    <tbody id="reviewSubjects">
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+
+
+                            <!-- INTERVENTIONS -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                                        <h3>Learning Intervention</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="3">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <div id="reviewIntervention">
+                                </div>
+
+                            </div>
+
+
+                            <!-- TARGET GRADE -->
+
+                            <div class="review-section">
+
+                                <div class="review-header">
+
+                                    <div class="review-title">
+
+                                        <i class="fa-solid fa-bullseye"></i>
+
+                                        <h3>Target Average Grade</h3>
+
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="review-edit-btn"
+                                        data-edit-step="3">
+
+                                        <i class="fa-solid fa-pen"></i>
+                                        Edit
+
+                                    </button>
+
+                                </div>
+
+                                <div id="reviewTargetGrade">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =====================================
+                         WIZARD FOOTER
+                    ====================================== -->
+
+                    <div class="wizard-footer">
+
+                        <button
+                            type="button"
+                            class="cancel-btn"
+                            id="previousStep">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                            Previous
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="save-btn"
+                            id="nextStep">
+
+                            Next
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                        <button
+                            type="submit"
+                            class="save-btn"
+                            id="saveScholar"
+                            style="display:none;">
+
+                            <i class="fa-solid fa-floppy-disk"></i>
+
+                            Save Scholar
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     FAMILY MEMBER MODAL
+========================================== -->
+
+<div class="modal" id="familyMemberModal">
+
+    <div class="modal-content family-modal">
+
+        <div class="family-header">
+
+            <div class="family-title">
+
+                <h2>Add Family Member</h2>
+
+                <p>
+                    Add another member of the scholar's household.
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                class="close-family"
+                id="closeFamilyModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <form id="familyMemberForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        id="memberName"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Relationship</label>
+
+                    <select id="memberRelation">
+
+                        <option value="">Select</option>
+
+                        <option>Father</option>
+                        <option>Mother</option>
+                        <option>Brother</option>
+                        <option>Sister</option>
+                        <option>Grandfather</option>
+                        <option>Grandmother</option>
+                        <option>Aunt</option>
+                        <option>Uncle</option>
+                        <option>Cousin</option>
+                        <option>Guardian</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Age</label>
+
+                    <input
+                        type="number"
+                        id="memberAge">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Civil Status</label>
+
+                    <select id="memberCivilStatus">
+
+                        <option>Single</option>
+                        <option>Married</option>
+                        <option>Widowed</option>
+                        <option>Separated</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Gender</label>
+
+                    <select id="memberGender">
+
+                        <option>Male</option>
+                        <option>Female</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Educational Attainment</label>
+
+                    <input
+                        type="text"
+                        id="memberEducation">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Occupation</label>
+
+                    <input
+                        type="text"
+                        id="memberOccupation">
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Source of Income</label>
+
+                    <input
+                        type="text"
+                        id="memberIncome">
+
+                </div>
+
+                <div class="form-group full-width">
+
+                    <label>Remarks</label>
+
+                    <textarea
+                        id="memberRemarks"
+                        rows="3"></textarea>
+
+                </div>
+
+            </div>
+
+
+            <div class="modal-buttons">
+
+                <button
+                    type="button"
+                    class="cancel-btn"
+                    id="cancelFamilyModal">
+
+                    Cancel
+
+                </button>
+
+                <button
+                    type="submit"
+                    class="save-btn">
+
+                    Save Member
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ==========================================
+     SUBJECT MODAL
+========================================== -->
+
+<div class="modal" id="subjectModal">
+
+    <div class="modal-content family-modal">
+
+        <div class="family-header">
+
+            <div class="family-title">
+
+                <h2>Add Subject</h2>
+
+                <p>
+                    Add one subject for evaluation.
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                class="close-family"
+                id="closeSubjectModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <form id="subjectForm">
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Subject Name</label>
+
+                    <input
+                        type="text"
+                        id="subjectName"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label>Difficulty</label>
+
+                    <select id="subjectDifficulty">
+
+                        <option>Very Easy</option>
+                        <option>Easy</option>
+                        <option>Average</option>
+                        <option>Difficult</option>
+                        <option>Very Difficult</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group full-width">
+
+                    <label>Remarks</label>
+
+                    <textarea
+                        id="subjectRemarks"
+                        rows="3"></textarea>
+
+                </div>
+
+            </div>
+
+
+            <div class="modal-buttons">
+
+                <button
+                    type="button"
+                    class="cancel-btn"
+                    id="cancelSubjectModal">
+
+                    Cancel
+
+                </button>
+
+                <button
+                    type="submit"
+                    class="save-btn">
+
+                    Save Subject
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     SCHOLAR DETAILS MODAL
+========================================================= -->
+
+<div
+    class="scholar-monitor-overlay"
+    id="scholarMonitorModal">
+
+    <div class="scholar-monitor-modal">
+
+
+        <!-- HEADER -->
+
+        <div class="monitor-header">
+
+            <div class="monitor-title">
+
+                <div
+                    class="monitor-avatar"
+                    id="monitorAvatar">
+
+                    <span>S</span>
+
+                </div>
+
+                <div>
+
+                    <h2 id="monitorScholarName">
+                        Scholar Details
+                    </h2>
+
+                    <p id="monitorScholarId">
+                        Scholar ID
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="monitor-close"
+                onclick="closeScholarMonitoring()">
+
+                &times;
+
+            </button>
+
+        </div>
+
+
+        <!-- BODY -->
+
+        <div class="monitor-body">
+
+
+            <!-- STATUS -->
+
+            <div class="monitor-status-row">
+
+                <div>
+
+                    <span class="monitor-label">
+                        Current Status
+                    </span>
+
+                    <span
+                        class="monitor-status active"
+                        id="monitorStatus">
+
+                        Active
+
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 PERSONAL INFORMATION
+            ================================================== -->
+
+            <section class="monitor-section">
+
+                <div class="monitor-section-title">
+
+                    <div class="monitor-section-icon">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Personal Information
+                        </h3>
+
+                        <p>
+                            Basic information about the scholar.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="monitor-info-grid">
+
+                    <div class="monitor-info-item">
+
+                        <span>Full Name</span>
+
+                        <strong id="monitorFullName">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>Gender</span>
+
+                        <strong id="monitorGender">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>Birth Date</span>
+
+                        <strong id="monitorBirthDate">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>Age</span>
+
+                        <strong id="monitorAge">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 SCHOOL INFORMATION
+            ================================================== -->
+
+            <section class="monitor-section">
+
+                <div class="monitor-section-title">
+
+                    <div class="monitor-section-icon">
+
+                        <i class="fa-solid fa-school"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            School Information
+                        </h3>
+
+                        <p>
+                            Current educational information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="monitor-info-grid">
+
+                    <div class="monitor-info-item">
+
+                        <span>School</span>
+
+                        <strong id="monitorSchool">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>Grade / Year Level</span>
+
+                        <strong id="monitorGrade">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>School Year</span>
+
+                        <strong id="monitorSchoolYear">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>Target Average Grade</span>
+
+                        <strong id="monitorTargetGrade">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =================================================
+     LOCATION INFORMATION
+================================================== -->
+
+<section class="monitor-section">
+
+    <div class="monitor-section-title">
+
+        <div class="monitor-section-icon">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+        </div>
+
+        <div>
+
+            <h3>
+                Location Information
+            </h3>
+
+            <p>
+                Address and learner reference information.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="monitor-info-grid">
+
+        <div class="monitor-info-item">
+
+            <span>Area Code / Block / Lot / Purok / Sitio</span>
+
+            <strong id="monitorAreaCode">
+                —
+            </strong>
+
+        </div>
+
+
+        <div class="monitor-info-item">
+
+            <span>LRN Number</span>
+
+            <strong id="monitorLRN">
+                —
+            </strong>
+
+        </div>
+
+
+        <div class="monitor-info-item">
+
+            <span>Barangay / Municipality / City</span>
+
+            <strong id="monitorBarangayCity">
+                —
+            </strong>
+
+        </div>
+
+
+        <div class="monitor-info-item full-width">
+
+            <span>Complete Address</span>
+
+            <strong id="monitorCompleteAddress">
+                —
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+            <!-- =================================================
+                 GUARDIAN INFORMATION
+            ================================================== -->
+
+            <section class="monitor-section">
+
+                <div class="monitor-section-title">
+
+                    <div class="monitor-section-icon">
+
+                        <i class="fa-solid fa-people-roof"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Guardian Information
+                        </h3>
+
+                        <p>
+                            Primary guardian information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="monitor-info-grid">
+
+                    <div class="monitor-info-item">
+
+                        <span>Guardian</span>
+
+                        <strong id="monitorGuardian">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="monitor-info-item">
+
+                        <span>Relationship</span>
+
+                        <strong id="monitorRelationship">
+                            —
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 FAMILY MEMBERS
+            ================================================== -->
+
+            <section class="monitor-section">
+
+                <div class="monitor-section-title">
+
+                    <div class="monitor-section-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Family Members
+                        </h3>
+
+                        <p>
+                            Family and household information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="family-members-list"
+                    id="monitorFamilyMembers">
+
+                    <div class="monitor-empty">
+
+                        No family members recorded.
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 ACADEMIC SUBJECTS
+            ================================================== -->
+
+            <section class="monitor-section">
+
+                <div class="monitor-section-title">
+
+                    <div class="monitor-section-icon">
+
+                        <i class="fa-solid fa-book-open"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Academic Subjects
+                        </h3>
+
+                        <p>
+                            Subject evaluation information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="subjects-list"
+                    id="monitorSubjects">
+
+                    <div class="monitor-empty">
+
+                        No subjects recorded.
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================================
+                 LEARNING INTERVENTION
+            ================================================== -->
+
+            <section class="monitor-section">
+
+                <div class="monitor-section-title">
+
+                    <div class="monitor-section-icon">
+
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Learning Intervention
+                        </h3>
+
+                        <p>
+                            Support provided to the scholar.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="monitor-detail-box">
+
+                    <span id="monitorIntervention">
+                        No intervention recorded.
+                    </span>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <div class="monitor-footer">
+
+            <button
+                type="button"
+                class="monitor-secondary-btn"
+                onclick="closeScholarMonitoring()">
+
+                Close
+
+            </button>
+
+
+            <button
+                type="button"
+                class="monitor-primary-btn"
+                id="editScholarBtn">
+
+                <i class="fa-solid fa-pen"></i>
+
+                Edit Scholar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="../multivalue/main.js"></script>
+<script src="staff-scholars.js?v=7"></script>
+
+</body>
+
+</html>

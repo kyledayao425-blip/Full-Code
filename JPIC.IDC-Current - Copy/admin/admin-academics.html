@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Academics</title>
+
+
+    <!-- =================================================
+                    FAVICON
+    ================================================== -->
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../image/JPIC.IDC LOGO.png">
+
+
+    <!-- =================================================
+                    GLOBAL ADMIN CSS
+    ================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../multivalue/global-admin.css">
+
+
+    <!-- =================================================
+                    PAGE-SPECIFIC CSS
+    ================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin-academics.css">
+
+
+    <!-- =================================================
+                    FONT AWESOME
+    ================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- =================================================
+                    GOOGLE FONT
+    ================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+    <!-- =================================================
+                    SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo-section">
+
+            <div class="logo">
+
+                <img
+                    src="../image/JPIC.IDC LOGO.png"
+                    alt="JPIC.IDC Logo">
+
+            </div>
+
+
+            <h2>
+                JPIC.IDC
+            </h2>
+
+
+            <span>
+                Scholarship Management
+            </span>
+
+        </div>
+
+
+
+        <!-- =================================================
+                        SIDEBAR MENU
+        ================================================== -->
+
+        <nav class="sidebar-menu">
+
+
+            <!-- DASHBOARD -->
+
+            <a href="admin-dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+
+            <!-- USERS -->
+
+            <a href="admin-users.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>
+                    Users
+                </span>
+
+            </a>
+
+
+
+            <!-- TRACKING -->
+
+            <a href="admin-tracking.html">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <span>
+                    Tracking
+                </span>
+
+            </a>
+
+
+
+            <!-- INTERVENTIONS -->
+
+            <a href="admin-intervention.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>
+                    Interventions
+                </span>
+
+            </a>
+
+
+
+            <!-- ALLOWANCE -->
+
+            <a href="admin-allowances.html">
+
+                <i class="fa-solid fa-wallet"></i>
+
+                <span>
+                    Allowance
+                </span>
+
+            </a>
+
+
+
+            <!-- ACADEMICS -->
+
+            <a
+                href="admin-academics.html"
+                class="active">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Academics
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+
+        <!-- =================================================
+                        ADMIN PROFILE
+        ================================================== -->
+
+        <div
+            class="admin-profile"
+            id="profileDropdown">
+
+
+            <img
+                src="../image/sample Profile.webp"
+                alt="Administrator">
+
+
+            <div class="profile-info">
+
+                <h4>
+                    John Moreto
+                </h4>
+
+                <span>
+                    Administrator
+                </span>
+
+            </div>
+
+
+            <i
+                class="fa-solid fa-chevron-down arrow">
+            </i>
+
+
+
+            <!-- PROFILE MENU -->
+
+            <div
+                class="profile-menu"
+                id="profileMenu">
+
+
+                <a href="admin-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        View Profile
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="../index.html"
+                    class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Log Out
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+                    MAIN CONTENT
+    ================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+                        TOP HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+
+            <div class="page-title">
+
+                <h1>
+                    Academics
+                </h1>
+
+                <p>
+                    Monitor and manage scholar academic performance
+                </p>
+
+            </div>
+
+
+
+            <!-- HEADER RIGHT -->
+
+            <div class="header-right">
+
+
+                <!-- DATE -->
+
+                <div class="calendar">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input
+                        type="date">
+
+                </div>
+
+
+
+                <!-- NOTIFICATION -->
+
+                <button
+                    class="notification"
+                    type="button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                </button>
+
+
+
+                <!-- PROFILE -->
+
+                <button
+                    class="profile-btn"
+                    type="button">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+                    ACADEMICS PAGE
+        ================================================== -->
+
+        <section class="academics-page">
+
+
+            <!-- =================================================
+                        ACADEMIC INTRO
+            ================================================== -->
+
+            <div class="academics-intro">
+
+
+                <div class="academics-intro-left">
+
+
+                    <div class="academics-intro-icon">
+
+                        <i class="fa-solid fa-book-open-reader"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            ACADEMIC MONITORING
+                        </span>
+
+
+                        <h2>
+                            Scholar Academic Records
+                        </h2>
+
+
+                        <p>
+                            Monitor the academic performance,
+                            grades and academic standing of
+                            registered scholars.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TOTAL SCHOLARS -->
+
+                <div class="academics-total">
+
+
+                    <span>
+                        TOTAL SCHOLARS
+                    </span>
+
+
+                    <strong id="totalAcademicScholars">
+                        0
+                    </strong>
+
+
+                    <small>
+                        Academic records
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    ACADEMIC SUMMARY CARDS
+            ================================================== -->
+
+            <div class="academic-summary-grid">
+
+
+                <!-- TOTAL -->
+
+                <div class="academic-summary-card">
+
+
+                    <div class="academic-summary-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            TOTAL SCHOLARS
+                        </span>
+
+
+                        <strong id="academicTotalCount">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Registered scholars
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PASSING -->
+
+                <div class="academic-summary-card">
+
+
+                    <div class="academic-summary-icon passing">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            PASSING
+                        </span>
+
+
+                        <strong id="academicPassingCount">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Satisfactory academic standing
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- WARNING -->
+
+                <div class="academic-summary-card">
+
+
+                    <div class="academic-summary-icon warning">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            NEEDS ATTENTION
+                        </span>
+
+
+                        <strong id="academicWarningCount">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Requires monitoring
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PENDING -->
+
+                <div class="academic-summary-card">
+
+
+                    <div class="academic-summary-icon pending">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            PENDING
+                        </span>
+
+
+                        <strong id="academicPendingCount">
+                            0
+                        </strong>
+
+
+                        <small>
+                            Awaiting evaluation
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                    ACADEMIC RECORDS CARD
+            ================================================== -->
+
+            <section class="academic-card">
+
+
+                <!-- =================================================
+                        CARD HEADER
+                ================================================== -->
+
+                <div class="academic-card-header">
+
+
+                    <div class="academic-heading">
+
+                        <span>
+                            SCHOLAR ACADEMICS
+                        </span>
+
+
+                        <h2>
+                            Academic Performance
+                        </h2>
+
+
+                        <p>
+                            Review and manage academic information
+                            synchronized with scholar records.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        ACADEMIC TABS
+                ================================================== -->
+
+                <div class="academic-tabs">
+
+
+                    <!-- ALL -->
+
+                    <button
+                        class="academic-tab active"
+                        data-tab="all"
+                        type="button">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        All Scholars
+
+                    </button>
+
+
+
+                    <!-- PASSING -->
+
+                    <button
+                        class="academic-tab"
+                        data-tab="passing"
+                        type="button">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Passing
+
+                    </button>
+
+
+
+                    <!-- ATTENTION -->
+
+                    <button
+                        class="academic-tab"
+                        data-tab="attention"
+                        type="button">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        Needs Attention
+
+                    </button>
+
+
+
+                    <!-- PENDING -->
+
+                    <button
+                        class="academic-tab"
+                        data-tab="pending"
+                        type="button">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        Pending
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        TOOLBAR
+                ================================================== -->
+
+                <div class="academic-toolbar">
+
+
+                    <!-- SEARCH -->
+
+                    <div class="academic-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+
+                        <input
+                            type="search"
+                            id="academicSearch"
+                            placeholder="Search scholar, ID or school..."
+                            autocomplete="off">
+
+                    </div>
+
+
+
+                    <!-- FILTERS -->
+
+                    <div class="academic-filters">
+
+
+                        <!-- SCHOOL LEVEL -->
+
+                        <select
+                            id="schoolLevelFilter"
+                            class="academic-filter">
+
+                            <option value="">
+                                All School Levels
+                            </option>
+
+                        </select>
+
+
+
+                        <!-- ACADEMIC STATUS -->
+
+                        <select
+                            id="academicStatusFilter"
+                            class="academic-filter">
+
+                            <option value="">
+                                All Academic Status
+                            </option>
+
+                        </select>
+
+
+
+                        <!-- GRADE -->
+
+                        <select
+                            id="gradeYearFilter"
+                            class="academic-filter">
+
+                            <option value="">
+                                All Grades / Years
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+
+                    <!-- RESULT COUNT -->
+
+                    <div class="academic-result-info">
+
+                        <i class="fa-solid fa-filter"></i>
+
+                        <span id="academicResultCount">
+                            0 Records
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        ACADEMIC TABLE
+                ================================================== -->
+
+                <div class="academic-table-wrapper">
+
+
+                    <table class="academic-table">
+
+
+                        <thead>
+
+                            <tr>
+
+
+                                <!-- SCHOLAR ID -->
+
+                                <th>
+                                    Scholar ID
+                                </th>
+
+
+
+                                <!-- STUDENT -->
+
+                                <th>
+                                    Student Name
+                                </th>
+
+
+
+                                <!-- SCHOOL -->
+
+                                <th>
+                                    School
+                                </th>
+
+
+
+                                <!-- LEVEL -->
+
+                                <th>
+                                    Level
+                                </th>
+
+
+
+                                <!-- GRADE -->
+
+                                <th>
+                                    Grade / Year
+                                </th>
+
+
+
+                                <!-- AVERAGE -->
+
+                                <th>
+                                    Average
+                                </th>
+
+
+
+                                <!-- TARGET -->
+
+                                <th>
+                                    Target
+                                </th>
+
+
+
+                                <!-- ACADEMIC STATUS -->
+
+                                <th>
+                                    Academic Status
+                                </th>
+
+
+
+                                <!-- UPDATED -->
+
+                                <th>
+                                    Updated
+                                </th>
+
+
+
+                                <!-- ACTION -->
+
+                                <th class="academic-action-column">
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+
+                        <tbody id="academicBody">
+                        </tbody>
+
+                    </table>
+
+
+
+                    <!-- =================================================
+                            EMPTY STATE
+                    ================================================== -->
+
+                    <div
+                        class="academic-empty"
+                        id="academicEmpty">
+
+
+                        <div class="academic-empty-icon">
+
+                            <i class="fa-solid fa-book-open"></i>
+
+                        </div>
+
+
+                        <h3>
+                            No academic records found
+                        </h3>
+
+
+                        <p>
+                            Try another scholar,
+                            school or academic status.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                        TABLE FOOTER
+                ================================================== -->
+
+                <div class="academic-footer">
+
+
+                    <span id="academicSummary">
+                        Showing 0 of 0 Entries
+                    </span>
+
+
+                    <div
+                        class="academic-pagination"
+                        id="academicPagination">
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+
+<!-- =================================================
+                ACADEMIC DRAWER OVERLAY
+================================================== -->
+
+<div
+    class="academic-drawer-overlay"
+    id="academicDrawerOverlay">
+</div>
+
+
+
+<!-- =================================================
+                ACADEMIC DRAWER
+================================================== -->
+
+<aside
+    class="academic-drawer"
+    id="academicDrawer">
+
+
+    <!-- =================================================
+                    DRAWER HEADER
+    ================================================== -->
+
+    <div class="academic-drawer-header">
+
+
+        <div>
+
+            <span id="academicDrawerModeLabel">
+                ACADEMIC RECORD
+            </span>
+
+
+            <h2 id="academicDrawerTitle">
+                Academic Information
+            </h2>
+
+        </div>
+
+
+
+        <button
+            type="button"
+            id="closeAcademicDrawer"
+            class="academic-drawer-close">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+
+    <!-- =================================================
+                    ACADEMIC FORM
+    ================================================== -->
+
+    <form id="academicForm">
+
+
+        <!-- DATABASE ID -->
+
+        <input
+            type="hidden"
+            id="academicDatabaseId"
+            name="id">
+
+
+
+        <!-- =================================================
+                    SCHOLAR INFORMATION
+        ================================================== -->
+
+        <div class="academic-drawer-section">
+
+
+            <div class="academic-drawer-section-title">
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+                Scholar Information
+
+            </div>
+
+
+
+            <div class="academic-drawer-grid">
+
+
+                <!-- SCHOLAR ID -->
+
+                <div class="academic-field">
+
+                    <label>
+                        Scholar ID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicScholarId"
+                        name="scholar_id"
+                        readonly>
+
+                </div>
+
+
+
+                <!-- STUDENT NAME -->
+
+                <div class="academic-field">
+
+                    <label>
+                        Student Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicStudentName"
+                        name="student_name"
+                        readonly>
+
+                </div>
+
+
+
+                <!-- SCHOOL -->
+
+                <div class="academic-field full">
+
+                    <label>
+                        School Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicSchoolName"
+                        name="school_name"
+                        readonly>
+
+                </div>
+
+
+
+                <!-- SCHOOL LEVEL -->
+
+                <div class="academic-field">
+
+                    <label>
+                        School Level
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicSchoolLevel"
+                        name="school_level"
+                        readonly>
+
+                </div>
+
+
+
+                <!-- GRADE -->
+
+                <div class="academic-field">
+
+                    <label>
+                        Grade / Year
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicGradeYear"
+                        name="grade_year"
+                        readonly>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+                    ACADEMIC PERFORMANCE
+        ================================================== -->
+
+        <div class="academic-drawer-section">
+
+
+            <div class="academic-drawer-section-title">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Academic Performance
+
+            </div>
+
+
+
+            <div class="academic-drawer-grid">
+
+
+                <!-- AVERAGE -->
+
+                <div class="academic-field">
+
+                    <label>
+                        Average Grade
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicAverageGrade"
+                        name="average_grade"
+                        placeholder="e.g. 90.50"
+                        required>
+
+                </div>
+
+
+
+                <!-- TARGET -->
+
+                <div class="academic-field">
+
+                    <label>
+                        Target Grade
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicTargetGrade"
+                        name="target_grade"
+                        placeholder="e.g. 92">
+
+                </div>
+
+
+
+                <!-- ACADEMIC STATUS -->
+
+                <div class="academic-field">
+
+                    <label>
+                        Academic Status
+                    </label>
+
+                    <select
+                        id="academicAcademicStatus"
+                        name="academic_status">
+
+                        <option value="">
+                            Select Status
+                        </option>
+
+                        <option value="Passing">
+                            Passing
+                        </option>
+
+                        <option value="Warning">
+                            Warning
+                        </option>
+
+                        <option value="Probation">
+                            Probation
+                        </option>
+
+                        <option value="Failing">
+                            Failing
+                        </option>
+
+                        <option value="Pending">
+                            Pending
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <!-- SCHOOL ID -->
+
+                <div class="academic-field">
+
+                    <label>
+                        School ID
+                    </label>
+
+                    <input
+                        type="text"
+                        id="academicSchoolId"
+                        name="school_id"
+                        readonly>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+                    ACADEMIC NOTES
+        ================================================== -->
+
+        <div class="academic-drawer-section">
+
+
+            <div class="academic-drawer-section-title">
+
+                <i class="fa-solid fa-note-sticky"></i>
+
+                Academic Notes
+
+            </div>
+
+
+
+            <div class="academic-drawer-grid">
+
+
+                <div class="academic-field full">
+
+                    <label>
+                        Academic Remarks
+                    </label>
+
+                    <textarea
+                        id="academicRemarks"
+                        name="academic_remarks"
+                        rows="4"
+                        placeholder="Enter academic remarks or observations..."></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+                    DRAWER FOOTER
+        ================================================== -->
+
+        <div
+            class="academic-drawer-footer"
+            id="academicDrawerFooter">
+
+
+            <button
+                type="button"
+                class="academic-cancel-btn"
+                id="academicCancelBtn">
+
+                Cancel
+
+            </button>
+
+
+            <button
+                type="submit"
+                class="academic-save-btn"
+                id="academicSaveBtn">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Changes
+
+            </button>
+
+        </div>
+
+    </form>
+
+</aside>
+
+
+
+<!-- =================================================
+                ACADEMIC ACTION MENU
+================================================== -->
+
+<!--
+    This menu will be created dynamically
+    by admin-academics.js.
+
+    Actions:
+
+        View Academic Record
+        Edit Academic Record
+        Update Academic Status
+
+    Keeping it dynamic prevents unnecessary
+    duplicate HTML elements.
+-->
+
+
+
+<!-- =================================================
+                JAVASCRIPT
+================================================== -->
+
+<script src="../multivalue/main-admin.js"></script>
+
+<script src="admin-academics.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,2525 @@
+/* =====================================================
+        JPIC.IDC ADMIN TRACKING
+        PAGE-SPECIFIC CSS ONLY
+====================================================== */
+
+
+/* =====================================================
+                TRACKING PAGE
+====================================================== */
+
+.tracking-page{
+
+    width:100%;
+
+    animation:
+        trackingPageIn .4s ease both;
+
+}
+
+
+@keyframes trackingPageIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(8px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+                PAGE INTRO
+====================================================== */
+
+.tracking-intro{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    margin-bottom:20px;
+
+    padding:18px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #EAF5EE,
+            #F8FBF9
+        );
+
+    border:
+        1px solid #DCEBE1;
+
+    border-radius:13px;
+
+}
+
+
+.tracking-intro-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:13px;
+
+}
+
+
+.tracking-intro-icon{
+
+    width:44px;
+
+    height:44px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+    border-radius:10px;
+
+    background:#DCEFE3;
+
+    color:#247746;
+
+    font-size:17px;
+
+}
+
+
+.tracking-intro-left span{
+
+    display:block;
+
+    color:#4E8062;
+
+    font-size:8px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+.tracking-intro-left h2{
+
+    margin-top:2px;
+
+    color:#1C4029;
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+
+.tracking-intro-left p{
+
+    margin-top:3px;
+
+    color:#7D8D83;
+
+    font-size:9px;
+
+}
+
+
+.tracking-total{
+
+    min-width:125px;
+
+    padding-left:20px;
+
+    border-left:
+        1px solid #D5E5DA;
+
+}
+
+
+.tracking-total span{
+
+    display:block;
+
+    color:#819189;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+.tracking-total strong{
+
+    display:block;
+
+    margin-top:2px;
+
+    color:#1B5B34;
+
+    font-size:25px;
+
+    line-height:1.1;
+
+}
+
+
+.tracking-total small{
+
+    display:block;
+
+    margin-top:3px;
+
+    color:#8D9992;
+
+    font-size:7px;
+
+}
+
+
+/* =====================================================
+                TRACKING CARD
+====================================================== */
+
+.tracking-card{
+
+    width:100%;
+
+    background:#FFFFFF;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:13px;
+
+    box-shadow:
+        0 3px 13px rgba(20,55,34,.035);
+
+    overflow:hidden;
+
+    animation:
+        trackingCardIn .45s ease both;
+
+}
+
+
+@keyframes trackingCardIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(12px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+                CARD HEADER
+====================================================== */
+
+.tracking-card-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    padding:
+        18px 20px 15px;
+
+}
+
+
+.tracking-heading > span{
+
+    display:block;
+
+    margin-bottom:3px;
+
+    color:#5C8A6D;
+
+    font-size:7px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+.tracking-heading h2{
+
+    color:#263E30;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+
+.tracking-heading p{
+
+    margin-top:2px;
+
+    color:#8D9892;
+
+    font-size:8px;
+
+}
+
+
+/* =====================================================
+                NEW ENTRY BUTTON
+====================================================== */
+
+.new-entry-btn{
+
+    height:35px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:7px;
+
+    padding:0 13px;
+
+    border:none;
+
+    border-radius:7px;
+
+    background:#1A6A3B;
+
+    color:#FFFFFF;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:9px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+
+}
+
+
+.new-entry-btn:hover{
+
+    background:#145C36;
+
+    transform:
+        translateY(-1px);
+
+    box-shadow:
+        0 5px 12px rgba(25,103,56,.16);
+
+}
+
+
+/* =====================================================
+                TABS
+====================================================== */
+
+.tracking-tabs{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:4px;
+
+    padding:
+        0 20px;
+
+    border-top:
+        1px solid #EDF1EE;
+
+    border-bottom:
+        1px solid #E6ECE8;
+
+    background:#FAFBFA;
+
+}
+
+
+.tracking-tab{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    height:43px;
+
+    padding:
+        0 11px;
+
+    border:none;
+
+    background:transparent;
+
+    color:#78857D;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:
+        color .2s ease;
+
+}
+
+
+.tracking-tab i{
+
+    font-size:10px;
+
+}
+
+
+.tracking-tab:hover{
+
+    color:#247746;
+
+}
+
+
+.tracking-tab.active{
+
+    color:#196738;
+
+    font-weight:600;
+
+}
+
+
+.tracking-tab.active::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:8px;
+
+    right:8px;
+
+    bottom:0;
+
+    height:2px;
+
+    border-radius:4px 4px 0 0;
+
+    background:#1A6A3B;
+
+}
+
+
+/* =====================================================
+                TOOLBAR
+====================================================== */
+
+.tracking-toolbar{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:12px;
+
+    padding:
+        13px 20px;
+
+    background:#FFFFFF;
+
+}
+
+
+.tracking-search{
+
+    width:310px;
+
+    height:34px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:
+        0 10px;
+
+    background:#F8FAF9;
+
+    border:
+        1px solid #E2E9E4;
+
+    border-radius:8px;
+
+    transition:.2s ease;
+
+}
+
+
+.tracking-search:focus-within{
+
+    background:#FFFFFF;
+
+    border-color:#9FC5AA;
+
+    box-shadow:
+        0 0 0 3px rgba(46,139,87,.06);
+
+}
+
+
+.tracking-search i{
+
+    color:#89968F;
+
+    font-size:10px;
+
+}
+
+
+.tracking-search input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#435249;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:9px;
+
+}
+
+
+.tracking-search input::placeholder{
+
+    color:#A0AAA5;
+
+}
+
+
+.tracking-filter-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    color:#8A968F;
+
+    font-size:8px;
+
+}
+
+
+.tracking-filter-info i{
+
+    color:#6D9A7B;
+
+    font-size:9px;
+
+}
+
+
+/* =====================================================
+                TABLE WRAPPER
+====================================================== */
+
+.tracking-table-wrapper{
+
+    width:100%;
+
+    overflow-x:auto;
+
+}
+
+
+.tracking-table{
+
+    width:100%;
+
+    min-width:850px;
+
+    border-collapse:collapse;
+
+}
+
+
+/* =====================================================
+                TABLE HEADER
+====================================================== */
+
+.tracking-table thead{
+
+    background:#F7FAF8;
+
+}
+
+
+.tracking-table th{
+
+    padding:
+        11px 14px;
+
+    text-align:left;
+
+    color:#65756B;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    letter-spacing:.3px;
+
+    white-space:nowrap;
+
+    border-top:
+        1px solid #EDF1EE;
+
+    border-bottom:
+        1px solid #E4EBE6;
+
+}
+
+
+.tracking-action-column{
+
+    width:45px;
+
+}
+
+
+/* =====================================================
+                TABLE BODY
+====================================================== */
+
+.tracking-table tbody tr{
+
+    animation:
+        trackingRowIn .35s ease both;
+
+    transition:
+        background .2s ease;
+
+}
+
+
+@keyframes trackingRowIn{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(5px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+.tracking-table tbody tr:hover{
+
+    background:#F8FBF9;
+
+}
+
+
+.tracking-table td{
+
+    padding:
+        12px 14px;
+
+    color:#526158;
+
+    font-size:9px;
+
+    white-space:nowrap;
+
+    border-bottom:
+        1px solid #EEF2EF;
+
+}
+
+
+.tracking-table tbody tr:last-child td{
+
+    border-bottom:none;
+
+}
+
+
+/* =====================================================
+                SCHOLAR ID
+====================================================== */
+
+.tracking-table td:first-child{
+
+    color:#597264;
+
+    font-weight:500;
+
+}
+
+
+/* =====================================================
+                STUDENT NAME
+====================================================== */
+
+.tracking-table td:nth-child(2){
+
+    color:#30473A;
+
+    font-weight:600;
+
+}
+
+
+/* =====================================================
+                GPA
+====================================================== */
+
+.tracking-table td:nth-child(4){
+
+    color:#315A40;
+
+    font-weight:600;
+
+}
+
+
+/* =====================================================
+                STATUS
+====================================================== */
+
+.tracking-status{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:5px;
+
+    padding:
+        4px 9px;
+
+    border-radius:20px;
+
+    background:#E5F5EA;
+
+    color:#25804B;
+
+    font-size:7px;
+
+    font-weight:600;
+
+}
+
+
+.tracking-status::before{
+
+    content:"";
+
+    width:4px;
+
+    height:4px;
+
+    border-radius:50%;
+
+    background:#2E9B5A;
+
+}
+
+
+/* WARNING */
+
+.tracking-status.warning{
+
+    background:#FFF3D8;
+
+    color:#B27B00;
+
+}
+
+
+.tracking-status.warning::before{
+
+    background:#D99A13;
+
+}
+
+
+/* DANGER */
+
+.tracking-status.danger{
+
+    background:#FDEAEA;
+
+    color:#C0392B;
+
+}
+
+
+.tracking-status.danger::before{
+
+    background:#D9534F;
+
+}
+
+
+/* =====================================================
+                ACTION
+====================================================== */
+
+.tracking-action-btn{
+
+    width:27px;
+
+    height:27px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:transparent;
+
+    color:#87948D;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease;
+
+}
+
+
+.tracking-action-btn:hover{
+
+    background:#EFF8F2;
+
+    color:#196738;
+
+    transform:
+        translateY(-1px);
+
+}
+
+
+/* =====================================================
+                EMPTY STATE
+====================================================== */
+
+.tracking-empty{
+
+    display:none;
+
+    padding:
+        45px 20px;
+
+    text-align:center;
+
+}
+
+
+.tracking-empty.show{
+
+    display:block;
+
+}
+
+
+.tracking-empty-icon{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:
+        0 auto 9px;
+
+    border-radius:50%;
+
+    background:#EFF5F1;
+
+    color:#779281;
+
+    font-size:14px;
+
+}
+
+
+.tracking-empty h3{
+
+    color:#3B4D42;
+
+    font-size:11px;
+
+    font-weight:600;
+
+}
+
+
+.tracking-empty p{
+
+    margin-top:3px;
+
+    color:#929D97;
+
+    font-size:8px;
+
+}
+
+
+/* =====================================================
+                FOOTER
+====================================================== */
+
+.tracking-footer{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:12px;
+
+    padding:
+        12px 20px;
+
+    border-top:
+        1px solid #EDF1EE;
+
+}
+
+
+.tracking-footer > span{
+
+    color:#89948D;
+
+    font-size:8px;
+
+}
+
+
+/* =====================================================
+                PAGINATION
+====================================================== */
+
+.tracking-pagination{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:3px;
+
+}
+
+
+.tracking-pagination button{
+
+    width:27px;
+
+    height:27px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:
+        1px solid #E1E8E3;
+
+    border-radius:6px;
+
+    background:#FFFFFF;
+
+    color:#68766E;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        color .2s ease,
+        border-color .2s ease;
+
+}
+
+
+.tracking-pagination button:hover{
+
+    background:#F1F8F3;
+
+    border-color:#9DC3A9;
+
+    color:#247746;
+
+}
+
+
+.tracking-pagination button.active{
+
+    background:#1A6A3B;
+
+    border-color:#1A6A3B;
+
+    color:#FFFFFF;
+
+}
+
+
+/* =====================================================
+                TABLE SCROLLBAR
+====================================================== */
+
+.tracking-table-wrapper::-webkit-scrollbar{
+
+    height:6px;
+
+}
+
+
+.tracking-table-wrapper::-webkit-scrollbar-track{
+
+    background:#F0F3F1;
+
+}
+
+
+.tracking-table-wrapper::-webkit-scrollbar-thumb{
+
+    background:#B5C9BC;
+
+    border-radius:20px;
+
+}
+
+
+.tracking-table-wrapper::-webkit-scrollbar-thumb:hover{
+
+    background:#7EA18A;
+
+}
+
+
+/* =====================================================
+                RESPONSIVE
+====================================================== */
+
+@media(max-width:900px){
+
+    .tracking-intro{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+    }
+
+
+    .tracking-total{
+
+        width:100%;
+
+        padding:
+            12px 0 0;
+
+        border-left:none;
+
+        border-top:
+            1px solid #D5E5DA;
+
+    }
+
+
+    .tracking-card-header{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+    }
+
+
+    .new-entry-btn{
+
+        width:100%;
+
+    }
+
+}
+
+
+@media(max-width:700px){
+
+    .tracking-tabs{
+
+        overflow-x:auto;
+
+    }
+
+
+    .tracking-tab{
+
+        flex-shrink:0;
+
+    }
+
+
+    .tracking-toolbar{
+
+        align-items:stretch;
+
+        flex-direction:column;
+
+    }
+
+
+    .tracking-search{
+
+        width:100%;
+
+    }
+
+
+    .tracking-filter-info{
+
+        justify-content:flex-end;
+
+    }
+
+
+    .tracking-footer{
+
+        align-items:flex-start;
+
+        flex-direction:column;
+
+    }
+
+}
+
+
+@media(max-width:500px){
+
+    .tracking-intro-left{
+
+        align-items:flex-start;
+
+    }
+
+
+    .tracking-intro-icon{
+
+        width:38px;
+
+        height:38px;
+
+        font-size:14px;
+
+    }
+
+
+    .tracking-intro-left h2{
+
+        font-size:14px;
+
+    }
+
+
+    .tracking-card-header{
+
+        padding:
+            16px;
+
+    }
+
+
+    .tracking-tabs{
+
+        padding:
+            0 12px;
+
+    }
+
+
+    .tracking-toolbar{
+
+        padding:
+            12px 16px;
+
+    }
+
+
+    .tracking-footer{
+
+        padding:
+            12px 16px;
+
+    }
+
+}
+
+/* =====================================================
+        TRACKING ACTION BUTTON
+===================================================== */
+
+.tracking-action-btn {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #687b71;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.tracking-action-btn:hover {
+    background: #edf5f0;
+    color: #1e5a37;
+}
+
+.tracking-action-btn:active {
+    transform: scale(0.94);
+}
+
+
+/* =====================================================
+        ACTION MENU
+===================================================== */
+
+.tracking-action-menu {
+    position: fixed;
+
+    min-width: 165px;
+
+    padding: 6px;
+
+    background: #ffffff;
+
+    border: 1px solid #d9e7de;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 12px 30px rgba(6, 38, 24, 0.12),
+        0 3px 8px rgba(6, 38, 24, 0.06);
+
+    z-index: 9999;
+
+    opacity: 0;
+
+    transform:
+        translateY(-5px)
+        scale(0.98);
+
+    transform-origin: top right;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.15s ease,
+        transform 0.15s ease;
+}
+
+.tracking-action-menu.show {
+    opacity: 1;
+
+    transform:
+        translateY(0)
+        scale(1);
+
+    pointer-events: auto;
+}
+
+
+/* =====================================================
+        ACTION MENU BUTTON
+===================================================== */
+
+.tracking-action-menu button {
+    width: 100%;
+
+    min-height: 38px;
+
+    padding: 9px 11px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: transparent;
+
+    color: #24372d;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.tracking-action-menu button:hover {
+    background: #f1f7f3;
+
+    color: #1e5a37;
+}
+
+
+/* =====================================================
+        ACTION ICONS
+===================================================== */
+
+.tracking-action-menu button i {
+    width: 18px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #63776b;
+}
+
+.tracking-action-menu button:hover i {
+    color: #1e5a37;
+}
+
+
+/* =====================================================
+        DELETE ACTION
+===================================================== */
+
+.tracking-action-menu button.delete-action {
+    color: #b33a3a;
+}
+
+.tracking-action-menu button.delete-action i {
+    color: #b33a3a;
+}
+
+.tracking-action-menu button.delete-action:hover {
+    background: #fff1f1;
+
+    color: #b33a3a;
+}
+
+.tracking-action-menu button.delete-action:hover i {
+    color: #b33a3a;
+}
+
+/* =====================================================
+        SCHOLAR DRAWER
+===================================================== */
+
+.scholar-drawer{
+
+    position:fixed;
+
+    top:0;
+    right:0;
+    bottom:0;
+
+    width:560px;
+
+    max-width:92vw;
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    background:#FFFFFF;
+
+    border-left:1px solid #DDE7E1;
+
+    box-shadow:
+        -12px 0 35px rgba(6,38,24,.15);
+
+    z-index:10001;
+
+    transform:translateX(105%);
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:
+        transform .3s ease,
+        visibility .3s ease;
+
+    overflow:hidden;
+
+}
+
+
+/* =====================================================
+        DRAWER SHOW
+===================================================== */
+
+.scholar-drawer.show{
+
+    transform:translateX(0);
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+
+/* =====================================================
+        DRAWER OVERLAY
+===================================================== */
+
+.scholar-drawer-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(6,38,24,.30);
+
+    z-index:10000;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    transition:
+        opacity .25s ease,
+        visibility .25s ease;
+
+}
+
+
+.scholar-drawer-overlay.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+
+/* =====================================================
+        DRAWER HEADER
+===================================================== */
+
+.scholar-drawer-header{
+
+    position:relative;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    padding:21px 25px 18px;
+
+    background:#FFFFFF;
+
+    border-bottom:1px solid #E5ECE7;
+
+}
+
+
+.scholar-drawer-header > div{
+
+    min-width:0;
+
+}
+
+
+.scholar-drawer-header span{
+
+    display:block;
+
+    margin-bottom:4px;
+
+    color:#4E8062;
+
+    font-size:8px;
+
+    font-weight:700;
+
+    letter-spacing:1.1px;
+
+}
+
+
+.scholar-drawer-header h2{
+
+    margin:0;
+
+    color:#20372A;
+
+    font-size:18px;
+
+    line-height:1.25;
+
+    font-weight:600;
+
+}
+
+
+/* =====================================================
+        DRAWER CLOSE BUTTON
+===================================================== */
+
+.drawer-close{
+
+    width:34px;
+
+    height:34px;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:1px solid #DFE8E2;
+
+    border-radius:8px;
+
+    background:#F7F9F8;
+
+    color:#68776F;
+
+    font-size:12px;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease,
+        transform .2s ease;
+
+}
+
+
+.drawer-close:hover{
+
+    background:#EAF4ED;
+
+    border-color:#C9DED0;
+
+    color:#1E5A37;
+
+}
+
+
+.drawer-close:active{
+
+    transform:scale(.94);
+
+}
+
+
+/* =====================================================
+        SCHOLAR FORM
+===================================================== */
+
+#scholarForm{
+
+    flex:1;
+
+    min-height:0;
+
+    overflow-y:auto;
+
+    overflow-x:hidden;
+
+    padding:22px 25px 30px;
+
+}
+
+
+/* =====================================================
+        FORM SCROLLBAR
+===================================================== */
+
+#scholarForm::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+
+#scholarForm::-webkit-scrollbar-track{
+
+    background:#F5F8F6;
+
+}
+
+
+#scholarForm::-webkit-scrollbar-thumb{
+
+    background:#B7C9BC;
+
+    border-radius:20px;
+
+}
+
+
+#scholarForm::-webkit-scrollbar-thumb:hover{
+
+    background:#8DA795;
+
+}
+
+
+/* =====================================================
+        DRAWER SECTION
+===================================================== */
+
+.drawer-section{
+
+    margin-bottom:24px;
+
+    padding-bottom:22px;
+
+    border-bottom:1px solid #E8EEEA;
+
+}
+
+
+.drawer-section:last-of-type{
+
+    margin-bottom:0;
+
+    padding-bottom:5px;
+
+    border-bottom:none;
+
+}
+
+
+/* =====================================================
+        SECTION TITLE
+===================================================== */
+
+.drawer-section-title{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    margin-bottom:15px;
+
+    color:#294A36;
+
+    font-size:11px;
+
+    font-weight:600;
+
+}
+
+
+.drawer-section-title i{
+
+    width:27px;
+
+    height:27px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-shrink:0;
+
+    border-radius:8px;
+
+    background:#EAF4ED;
+
+    color:#287448;
+
+    font-size:11px;
+
+}
+
+
+/* =====================================================
+        DRAWER GRID
+===================================================== */
+
+.drawer-grid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0,1fr));
+
+    column-gap:14px;
+
+    row-gap:14px;
+
+}
+
+
+/* =====================================================
+        FULL WIDTH FIELD
+===================================================== */
+
+.drawer-field.full{
+
+    grid-column:1 / -1;
+
+}
+
+
+/* =====================================================
+        DRAWER FIELD
+===================================================== */
+
+.drawer-field{
+
+    min-width:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+
+/* =====================================================
+        FIELD LABEL
+===================================================== */
+
+.drawer-field label{
+
+    display:block;
+
+    color:#596960;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    line-height:1.3;
+
+}
+
+
+/* =====================================================
+        INPUTS
+===================================================== */
+
+.drawer-field input,
+.drawer-field select,
+.drawer-field textarea{
+
+    width:100%;
+
+    box-sizing:border-box;
+
+    border:1px solid #DCE6E0;
+
+    border-radius:7px;
+
+    background:#FFFFFF;
+
+    color:#33463B;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:9px;
+
+    font-weight:400;
+
+    outline:none;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background .2s ease;
+
+}
+
+
+/* =====================================================
+        INPUT / SELECT
+===================================================== */
+
+.drawer-field input,
+.drawer-field select{
+
+    height:36px;
+
+    padding:0 10px;
+
+}
+
+
+/* =====================================================
+        TEXTAREA
+===================================================== */
+
+.drawer-field textarea{
+
+    min-height:76px;
+
+    padding:9px 10px;
+
+    line-height:1.5;
+
+    resize:vertical;
+
+}
+
+
+/* =====================================================
+        FOCUS
+===================================================== */
+
+.drawer-field input:focus,
+.drawer-field select:focus,
+.drawer-field textarea:focus{
+
+    border-color:#8FB9A0;
+
+    background:#FFFFFF;
+
+    box-shadow:
+        0 0 0 3px rgba(46,139,87,.07);
+
+}
+
+
+/* =====================================================
+        VIEW MODE
+===================================================== */
+
+.scholar-drawer.view-mode
+.drawer-field input:disabled,
+.scholar-drawer.view-mode
+.drawer-field select:disabled,
+.scholar-drawer.view-mode
+.drawer-field textarea:disabled{
+
+    opacity:1;
+
+    background:#F7F9F8;
+
+    border-color:#E1E9E4;
+
+    color:#46564D;
+
+    cursor:default;
+
+}
+
+
+/* =====================================================
+        VIEW MODE - IMPORTANT INFORMATION
+===================================================== */
+
+.scholar-drawer.view-mode
+.drawer-field input:disabled,
+.scholar-drawer.view-mode
+.drawer-field select:disabled,
+.scholar-drawer.view-mode
+.drawer-field textarea:disabled{
+
+    box-shadow:none;
+
+}
+
+
+/* =====================================================
+        HIDDEN DATABASE ID
+===================================================== */
+
+#scholarDatabaseId{
+
+    display:none;
+
+}
+
+
+/* =====================================================
+        DRAWER FOOTER
+===================================================== */
+
+.scholar-drawer-footer{
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:flex-end;
+
+    gap:9px;
+
+    padding:15px 25px;
+
+    background:#FFFFFF;
+
+    border-top:1px solid #E4EBE6;
+
+    box-shadow:
+        0 -4px 15px rgba(6,38,24,.035);
+
+}
+
+
+/* =====================================================
+        FOOTER BUTTONS
+===================================================== */
+
+.drawer-cancel-btn,
+.drawer-save-btn{
+
+    height:35px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:7px;
+
+    padding:0 15px;
+
+    border-radius:7px;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease,
+        transform .2s ease;
+
+}
+
+
+.drawer-cancel-btn{
+
+    border:1px solid #DCE5DF;
+
+    background:#FFFFFF;
+
+    color:#65736B;
+
+}
+
+
+.drawer-cancel-btn:hover{
+
+    background:#F4F7F5;
+
+    border-color:#C8D7CD;
+
+}
+
+
+.drawer-save-btn{
+
+    border:1px solid #1A6A3B;
+
+    background:#1A6A3B;
+
+    color:#FFFFFF;
+
+}
+
+
+.drawer-save-btn:hover{
+
+    background:#145C36;
+
+    border-color:#145C36;
+
+}
+
+
+.drawer-save-btn:active,
+.drawer-cancel-btn:active{
+
+    transform:scale(.97);
+
+}
+
+
+/* =====================================================
+        ACTION MENU
+===================================================== */
+
+.tracking-action-menu{
+
+    z-index:11000;
+
+}
+
+
+/* =====================================================
+        RESPONSIVE
+===================================================== */
+
+@media(max-width:700px){
+
+    .scholar-drawer{
+
+        width:100%;
+
+        max-width:100%;
+
+    }
+
+
+    .scholar-drawer-header{
+
+        padding:
+            18px 18px 16px;
+
+    }
+
+
+    #scholarForm{
+
+        padding:
+            18px 18px 25px;
+
+    }
+
+
+    .scholar-drawer-footer{
+
+        padding:
+            13px 18px;
+
+    }
+
+}
+
+
+@media(max-width:520px){
+
+    .drawer-grid{
+
+        grid-template-columns:1fr;
+
+        row-gap:13px;
+
+    }
+
+
+    .drawer-field.full{
+
+        grid-column:auto;
+
+    }
+
+}
+
+
+@media(max-width:400px){
+
+    .scholar-drawer-header h2{
+
+        font-size:16px;
+
+    }
+
+
+    .scholar-drawer-header span{
+
+        font-size:7px;
+
+    }
+
+
+    .drawer-section-title{
+
+        font-size:10px;
+
+    }
+
+}
+
+/* =====================================================
+        DELETE CONFIRMATION MODAL
+===================================================== */
+
+.delete-modal-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:20px;
+
+    background:
+        rgba(6,38,24,.35);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    pointer-events:none;
+
+    z-index:12000;
+
+    transition:
+        opacity .2s ease,
+        visibility .2s ease;
+
+}
+
+
+/* =====================================================
+        DELETE MODAL SHOW
+===================================================== */
+
+.delete-modal-overlay.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    pointer-events:auto;
+
+}
+
+
+/* =====================================================
+        DELETE MODAL
+===================================================== */
+
+.delete-modal{
+
+    width:420px;
+
+    max-width:100%;
+
+    padding:28px;
+
+    background:#FFFFFF;
+
+    border:
+        1px solid #E0E8E3;
+
+    border-radius:14px;
+
+    box-shadow:
+        0 20px 50px rgba(6,38,24,.18);
+
+    text-align:center;
+
+    transform:
+        translateY(8px)
+        scale(.98);
+
+    transition:
+        transform .2s ease;
+
+}
+
+
+/* =====================================================
+        DELETE MODAL ANIMATION
+===================================================== */
+
+.delete-modal-overlay.show
+.delete-modal{
+
+    transform:
+        translateY(0)
+        scale(1);
+
+}
+
+
+/* =====================================================
+        DELETE ICON
+===================================================== */
+
+.delete-icon{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:
+        0 auto 14px;
+
+    border-radius:50%;
+
+    background:#FDEAEA;
+
+    color:#C0392B;
+
+    font-size:16px;
+
+}
+
+
+/* =====================================================
+        DELETE TITLE
+===================================================== */
+
+.delete-modal h3{
+
+    margin:0;
+
+    color:#263E30;
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+
+/* =====================================================
+        DELETE MESSAGE
+===================================================== */
+
+.delete-modal p{
+
+    margin:
+        8px auto 0;
+
+    max-width:330px;
+
+    color:#7B8780;
+
+    font-size:9px;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================================
+        DELETE ACTIONS
+===================================================== */
+
+.delete-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:9px;
+
+    margin-top:22px;
+
+}
+
+
+/* =====================================================
+        DELETE BUTTONS
+===================================================== */
+
+.delete-actions button{
+
+    height:35px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:7px;
+
+    padding:
+        0 15px;
+
+    border-radius:7px;
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:8px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        color .2s ease,
+        transform .2s ease;
+
+}
+
+
+/* =====================================================
+        CANCEL DELETE
+===================================================== */
+
+#cancelDelete{
+
+    border:
+        1px solid #DCE5DF;
+
+    background:#FFFFFF;
+
+    color:#65736B;
+
+}
+
+
+#cancelDelete:hover{
+
+    background:#F4F7F5;
+
+    border-color:#C8D7CD;
+
+}
+
+
+/* =====================================================
+        CONFIRM DELETE
+===================================================== */
+
+#confirmDelete{
+
+    border:
+        1px solid #C0392B;
+
+    background:#C0392B;
+
+    color:#FFFFFF;
+
+}
+
+
+#confirmDelete:hover{
+
+    background:#A93226;
+
+    border-color:#A93226;
+
+}
+
+
+.delete-actions button:active{
+
+    transform:
+        scale(.97);
+
+}
+
+
+/* =====================================================
+        DISABLED DELETE BUTTON
+===================================================== */
+
+#confirmDelete:disabled{
+
+    opacity:.65;
+
+    cursor:not-allowed;
+
+    transform:none;
+
+}
+
+
+/* =====================================================
+        DELETE MODAL RESPONSIVE
+===================================================== */
+
+@media(max-width:500px){
+
+    .delete-modal{
+
+        padding:23px;
+
+        border-radius:12px;
+
+    }
+
+
+    .delete-actions{
+
+        flex-direction:column-reverse;
+
+        width:100%;
+
+    }
+
+
+    .delete-actions button{
+
+        width:100%;
+
+    }
+
+}

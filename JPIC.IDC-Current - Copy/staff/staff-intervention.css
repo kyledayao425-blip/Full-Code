@@ -1,0 +1,2939 @@
+/* =====================================================
+        JPIC.IDC
+        STAFF VISITS & INTERVENTION
+===================================================== */
+
+
+/* =====================================================
+                PAGE HEADER
+===================================================== */
+
+.page-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 28px;
+
+}
+
+.page-header h1 {
+
+    font-size: 36px;
+
+    font-weight: 700;
+
+    color: #163A27;
+
+    margin-bottom: 8px;
+
+}
+
+.page-header p {
+
+    color: #708278;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    max-width: 750px;
+
+}
+
+
+/* =====================================================
+                SUMMARY CARDS
+===================================================== */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 22px;
+
+    margin-bottom: 28px;
+
+}
+
+.card {
+
+    background: #FFFFFF;
+
+    border: 1px solid #E3ECE7;
+
+    border-radius: 18px;
+
+    padding: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+
+    transition: 0.30s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+
+}
+
+.icon {
+
+    width: 68px;
+
+    height: 68px;
+
+    border-radius: 18px;
+
+    background: #EDF8F2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #2E8B57;
+
+    font-size: 28px;
+
+    flex-shrink: 0;
+
+}
+
+.card span {
+
+    display: block;
+
+    color: #6D8175;
+
+    font-size: 14px;
+
+    margin-bottom: 6px;
+
+}
+
+.card h2 {
+
+    color: #163A27;
+
+    font-size: 36px;
+
+    margin-bottom: 4px;
+
+}
+
+.card small {
+
+    color: #93A097;
+
+}
+
+
+/* =====================================================
+                MAIN LAYOUT
+===================================================== */
+
+.monitoring-layout {
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 3fr) 360px;
+
+    gap: 24px;
+
+    align-items: start;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* =====================================================
+                TABLE CARD
+===================================================== */
+
+.table-card {
+
+    min-width: 0;
+
+    width: 100%;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E3ECE7;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+
+    overflow: hidden;
+
+}
+
+
+/* =====================================================
+                SCHEDULE CARD
+===================================================== */
+
+.schedule-card {
+
+    width: 100%;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E3ECE7;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+
+    position: sticky;
+
+    top: 20px;
+
+}
+
+
+/* =====================================================
+                PANEL HEADERS
+===================================================== */
+
+.table-header,
+.schedule-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    margin-bottom: 22px;
+
+}
+
+.table-header h2,
+.schedule-header h3 {
+
+    color: #163A27;
+
+    font-size: 26px;
+
+    margin-bottom: 5px;
+
+}
+
+.table-header p,
+.schedule-header p {
+
+    color: #7B8C82;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =====================================================
+                TABLE TOOLBAR
+===================================================== */
+
+.table-toolbar {
+
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* =====================================================
+                SEARCH BOX
+===================================================== */
+
+.search-box {
+
+    width: 270px;
+
+    height: 46px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    background: #F8FAF9;
+
+    border: 1px solid #DCE7E0;
+
+    border-radius: 12px;
+
+    padding: 0 16px;
+
+    transition: 0.30s;
+
+}
+
+.search-box:focus-within {
+
+    border-color: #2E8B57;
+
+    background: #FFFFFF;
+
+}
+
+.search-box input {
+
+    flex: 1;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    font-size: 14px;
+
+    color: #31483B;
+
+}
+
+.search-box input::placeholder {
+
+    color: #8A9891;
+
+}
+
+.search-box i {
+
+    color: #6F8176;
+
+}
+
+
+/* =====================================================
+                FILTERS
+===================================================== */
+
+.table-toolbar select {
+
+    height: 46px;
+
+    padding: 0 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #DCE7E0;
+
+    background: #F8FAF9;
+
+    min-width: 135px;
+
+    cursor: pointer;
+
+    outline: none;
+
+    color: #43584D;
+
+}
+
+.table-toolbar select:focus {
+
+    border-color: #2E8B57;
+
+    background: #FFFFFF;
+
+}
+
+
+/* =====================================================
+                    TABLE
+===================================================== */
+
+.table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    border-radius: 14px;
+
+}
+
+.table-wrapper::-webkit-scrollbar {
+
+    height: 8px;
+
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+
+    background: #D8E4DD;
+
+    border-radius: 10px;
+
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+
+    background: #F4F8F6;
+
+}
+
+table {
+
+    width: 100%;
+
+    min-width: 950px;
+
+    border-collapse: collapse;
+
+}
+
+thead {
+
+    background: #F5F9F6;
+
+}
+
+thead th {
+
+    padding: 18px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #315140;
+
+    border-bottom: 1px solid #E3ECE7;
+
+    white-space: nowrap;
+
+}
+
+tbody td {
+
+    padding: 18px;
+
+    font-size: 14px;
+
+    color: #4D6257;
+
+    border-bottom: 1px solid #EEF3F0;
+
+    vertical-align: middle;
+
+}
+
+tbody tr {
+
+    transition: 0.25s;
+
+}
+
+tbody tr:hover {
+
+    background: #F9FCFA;
+
+}
+
+tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+/* =====================================================
+                SCHOLAR CELL
+===================================================== */
+
+.scholar-cell {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+.scholar-avatar {
+
+    width: 46px;
+
+    height: 46px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 2px solid #EDF4F0;
+
+    flex-shrink: 0;
+
+}
+
+.scholar-details {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.scholar-details strong {
+
+    color: #163A27;
+
+    font-weight: 600;
+
+}
+
+.scholar-details small {
+
+    color: #8A9891;
+
+    margin-top: 3px;
+
+}
+
+
+/* =====================================================
+                STATUS BADGES
+===================================================== */
+
+.status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 7px 15px;
+
+    border-radius: 25px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+}
+
+.status.active {
+
+    background: #EAF8EF;
+
+    color: #2E8B57;
+
+}
+
+.status.scheduled {
+
+    background: #EDF5FF;
+
+    color: #2B79D6;
+
+}
+
+.status.followup {
+
+    background: #FFF7E6;
+
+    color: #D69A00;
+
+}
+
+.status.closed {
+
+    background: #ECECEC;
+
+    color: #666666;
+
+}
+
+
+/* =====================================================
+                PRIORITY BADGES
+===================================================== */
+
+.priority {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 7px 15px;
+
+    border-radius: 25px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+}
+
+.priority.high {
+
+    background: #FFECEC;
+
+    color: #D93025;
+
+}
+
+.priority.medium {
+
+    background: #FFF8E8;
+
+    color: #D59A00;
+
+}
+
+.priority.low {
+
+    background: #EAF8EF;
+
+    color: #2E8B57;
+
+}
+
+
+/* =====================================================
+                ACTION BUTTON
+===================================================== */
+
+.action-btn {
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #F4F8F6;
+
+    color: #567063;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.action-btn:hover {
+
+    background: #2E8B57;
+
+    color: #FFFFFF;
+
+}
+
+
+/* =====================================================
+                EMPTY STATE
+===================================================== */
+
+.empty-row td {
+
+    padding: 70px 20px;
+
+}
+
+.empty-state {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+}
+
+.empty-icon {
+
+    width: 95px;
+
+    height: 95px;
+
+    border-radius: 50%;
+
+    background: #F3F8F5;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+}
+
+.empty-icon i {
+
+    font-size: 36px;
+
+    color: #2E8B57;
+
+}
+
+.empty-state h3 {
+
+    color: #163A27;
+
+    margin-bottom: 10px;
+
+}
+
+.empty-state p {
+
+    color: #7C8D83;
+
+    max-width: 360px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =====================================================
+                TABLE FOOTER
+===================================================== */
+
+.table-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 22px;
+
+}
+
+.footer-left {
+
+    color: #73857A;
+
+    font-size: 14px;
+
+}
+
+.footer-left strong {
+
+    color: #163A27;
+
+}
+
+
+/* =====================================================
+                PAGINATION
+===================================================== */
+
+.pagination {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+.pagination button {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: 1px solid #DCE7E0;
+
+    background: #FFFFFF;
+
+    color: #52675B;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.pagination button:hover:not(:disabled) {
+
+    background: #EDF8F2;
+
+}
+
+.pagination button.active {
+
+    background: #2E8B57;
+
+    color: #FFFFFF;
+
+    border-color: #2E8B57;
+
+}
+
+.pagination button:disabled {
+
+    opacity: 0.45;
+
+    cursor: not-allowed;
+
+}
+
+
+/* =====================================================
+            UPCOMING VISITS PANEL
+===================================================== */
+
+.schedule-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+
+}
+
+.schedule-item {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 14px;
+
+    padding: 16px;
+
+    border: 1px solid #E6EEE9;
+
+    border-radius: 14px;
+
+    background: #F9FCFA;
+
+    transition: 0.25s;
+
+}
+
+.schedule-item:hover {
+
+    background: #EDF8F2;
+
+    transform: translateY(-2px);
+
+}
+
+.schedule-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 12px;
+
+    background: #EAF7F0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #2E8B57;
+
+    flex-shrink: 0;
+
+}
+
+.schedule-content {
+
+    flex: 1;
+
+}
+
+.schedule-content h4 {
+
+    font-size: 15px;
+
+    color: #163A27;
+
+    margin-bottom: 4px;
+
+}
+
+.schedule-content span {
+
+    display: block;
+
+    font-size: 13px;
+
+    color: #6F8176;
+
+    margin-bottom: 3px;
+
+}
+
+.schedule-content small {
+
+    color: #98A69E;
+
+}
+
+
+/* =====================================================
+                EMPTY SCHEDULE
+===================================================== */
+
+.schedule-empty {
+
+    text-align: center;
+
+    padding: 70px 15px;
+
+}
+
+.schedule-empty i {
+
+    font-size: 48px;
+
+    color: #C5D8CC;
+
+    margin-bottom: 16px;
+
+}
+
+.schedule-empty h4 {
+
+    color: #163A27;
+
+    margin-bottom: 8px;
+
+}
+
+.schedule-empty p {
+
+    color: #7B8C82;
+
+    line-height: 1.6;
+
+}
+
+
+/* =====================================================
+                CALENDAR BUTTON
+===================================================== */
+
+.schedule-footer {
+
+    margin-top: 22px;
+
+}
+
+.schedule-footer .primary-btn {
+
+    width: 100%;
+
+    justify-content: center;
+
+}
+
+
+/* =====================================================
+                    MODALS
+===================================================== */
+
+.modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    background: rgba(12, 31, 22, 0.48);
+
+    z-index: 1000;
+
+}
+
+.modal-overlay.active {
+
+    display: flex;
+
+}
+
+.modal {
+
+    width: 100%;
+
+    max-width: 760px;
+
+    max-height: 90vh;
+
+    background: #FFFFFF;
+
+    border-radius: 18px;
+
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.18);
+
+    overflow: hidden;
+
+    animation: modalFadeIn 0.22s ease;
+
+}
+
+@keyframes modalFadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(12px) scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+/* =====================================================
+                MODAL HEADER
+===================================================== */
+
+.modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    padding: 24px 26px;
+
+    border-bottom: 1px solid #E6EEE9;
+
+}
+
+.modal-header h2 {
+
+    color: #163A27;
+
+    font-size: 24px;
+
+    margin-bottom: 5px;
+
+}
+
+.modal-header p {
+
+    color: #7B8C82;
+
+    font-size: 14px;
+
+}
+
+.close-modal {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #F4F8F6;
+
+    color: #5B7064;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.close-modal:hover {
+
+    background: #EAF8EF;
+
+    color: #2E8B57;
+
+}
+
+
+/* =====================================================
+                MODAL BODY
+===================================================== */
+
+.modal-body {
+
+    padding: 26px;
+
+    overflow-y: auto;
+
+    max-height: calc(90vh - 150px);
+
+}
+
+
+/* =====================================================
+                SCHOLAR PROFILE
+===================================================== */
+
+.profile-section {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding-bottom: 24px;
+
+    margin-bottom: 24px;
+
+    border-bottom: 1px solid #E8EFEA;
+
+}
+
+.profile-section img {
+
+    width: 72px;
+
+    height: 72px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 3px solid #EDF4F0;
+
+}
+
+.profile-section h3 {
+
+    color: #163A27;
+
+    font-size: 20px;
+
+    margin-bottom: 5px;
+
+}
+
+.profile-section span {
+
+    color: #7C8D83;
+
+    font-size: 13px;
+
+}
+
+.profile-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+
+}
+
+.profile-grid label {
+
+    display: block;
+
+    color: #829188;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 6px;
+
+}
+
+.profile-grid p {
+
+    color: #30493B;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =====================================================
+                MODAL ACTIONS
+===================================================== */
+
+.modal-actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    margin-top: 28px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #E8EFEA;
+
+}
+
+.primary-btn,
+.secondary-btn,
+.cancel-btn,
+.save-btn {
+
+    min-height: 42px;
+
+    padding: 0 18px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    transition: 0.25s;
+
+}
+
+.primary-btn {
+
+    border: 1px solid #2E8B57;
+
+    background: #2E8B57;
+
+    color: #FFFFFF;
+
+}
+
+.primary-btn:hover {
+
+    background: #246F46;
+
+    border-color: #246F46;
+
+}
+
+.secondary-btn {
+
+    border: 1px solid #D5E2DA;
+
+    background: #FFFFFF;
+
+    color: #3F5B4C;
+
+}
+
+.secondary-btn:hover {
+
+    background: #EDF8F2;
+
+    border-color: #2E8B57;
+
+    color: #2E8B57;
+
+}
+
+
+/* =====================================================
+                INTERVENTION HISTORY
+===================================================== */
+
+.intervention-history {
+
+    min-height: 300px;
+
+}
+
+.empty-history {
+
+    min-height: 280px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+}
+
+.empty-history i {
+
+    font-size: 44px;
+
+    color: #C5D8CC;
+
+    margin-bottom: 16px;
+
+}
+
+.empty-history h3 {
+
+    color: #163A27;
+
+    margin-bottom: 8px;
+
+}
+
+.empty-history p {
+
+    color: #7B8C82;
+
+}
+
+
+/* =====================================================
+                INTERVENTION FORM
+===================================================== */
+
+.intervention-form-modal {
+
+    max-width: 720px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    max-height: 90vh;
+
+    overflow: hidden;
+
+}
+
+.form-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+
+}
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+.form-group.full-width {
+
+    grid-column: 1 / -1;
+
+}
+
+.form-group label {
+
+    color: #40594B;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    border: 1px solid #DCE7E0;
+
+    background: #F8FAF9;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    color: #30493B;
+
+    transition: 0.25s;
+
+}
+
+.form-group input,
+.form-group select {
+
+    height: 44px;
+
+    padding: 0 13px;
+
+}
+
+.form-group textarea {
+
+    padding: 12px 13px;
+
+    resize: vertical;
+
+    min-height: 100px;
+
+    line-height: 1.5;
+
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #2E8B57;
+
+    background: #FFFFFF;
+
+    box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.08);
+
+}
+
+.form-group input[readonly] {
+
+    background: #F1F5F3;
+
+    color: #607368;
+
+    cursor: default;
+
+}
+
+
+/* =========================================================
+   ADD INTERVENTION MODAL BODY
+========================================================= */
+
+.intervention-form-modal .modal-body {
+
+    flex: 1;
+
+    min-height: 0;
+
+    overflow-y: auto;
+
+    max-height: none;
+
+}
+
+
+/* =========================================================
+   ADD INTERVENTION BODY SCROLLBAR
+========================================================= */
+
+.intervention-form-modal .modal-body::-webkit-scrollbar {
+
+    width: 7px;
+
+}
+
+.intervention-form-modal .modal-body::-webkit-scrollbar-track {
+
+    background: #F4F8F6;
+
+}
+
+.intervention-form-modal .modal-body::-webkit-scrollbar-thumb {
+
+    background: #D2DED7;
+
+    border-radius: 10px;
+
+}
+
+.intervention-form-modal .modal-body::-webkit-scrollbar-thumb:hover {
+
+    background: #B9CCC0;
+
+}
+
+
+/* =========================================================
+   FOLLOW-UP SCHEDULE
+========================================================= */
+
+.follow-up-group {
+
+    margin-top: 2px;
+
+    grid-column: 1 / -1;
+
+}
+
+
+.follow-up-description {
+
+    display: block;
+
+    margin-top: -2px;
+
+    margin-bottom: 1px;
+
+    color: #8A9891;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+
+}
+
+
+.follow-up-date-wrapper {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+
+.follow-up-date-wrapper > i {
+
+    position: absolute;
+
+    left: 14px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #6F8176;
+
+    font-size: 15px;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+}
+
+
+.follow-up-date-wrapper input {
+
+    width: 100%;
+
+    height: 44px;
+
+    padding: 0 13px 0 42px;
+
+    border: 1px solid #DCE7E0;
+
+    background: #F8FAF9;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    color: #30493B;
+
+    transition: 0.25s;
+
+}
+
+
+.follow-up-date-wrapper input:focus {
+
+    border-color: #2E8B57;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 0 0 3px rgba(46, 139, 87, 0.08);
+
+}
+
+
+.follow-up-date-wrapper input::-webkit-calendar-picker-indicator {
+
+    cursor: pointer;
+
+    opacity: 0.65;
+
+}
+
+
+/* =========================================================
+                MODAL FOOTER
+========================================================= */
+
+.modal-footer {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 18px 26px;
+
+    border-top: 1px solid #E6EEE9;
+
+    background: #FBFCFB;
+
+}
+
+
+/* =========================================================
+   ADD INTERVENTION MODAL FOOTER
+========================================================= */
+
+.intervention-form-modal .modal-footer {
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 18px 26px;
+
+    border-top: 1px solid #E6EEE9;
+
+    background: #FBFCFB;
+
+}
+
+
+.cancel-btn {
+
+    border: 1px solid #DCE7E0;
+
+    background: #FFFFFF;
+
+    color: #5D7165;
+
+}
+
+.cancel-btn:hover {
+
+    background: #F3F7F5;
+
+}
+
+.save-btn {
+
+    border: 1px solid #2E8B57;
+
+    background: #2E8B57;
+
+    color: #FFFFFF;
+
+}
+
+.save-btn:hover {
+
+    background: #246F46;
+
+    border-color: #246F46;
+
+}
+
+
+/* =====================================================
+                RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 1250px) {
+
+    .cards {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .monitoring-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .schedule-card {
+
+        position: static;
+
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .table-header {
+
+        flex-direction: column;
+
+    }
+
+    .table-toolbar {
+
+        width: 100%;
+
+    }
+
+    .search-box {
+
+        width: 100%;
+
+    }
+
+    .table-toolbar select {
+
+        flex: 1;
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .page-header h1 {
+
+        font-size: 30px;
+
+    }
+
+    .profile-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .form-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .form-group.full-width {
+
+        grid-column: auto;
+
+    }
+
+    .modal-overlay {
+
+        padding: 15px;
+
+    }
+
+    .modal-header,
+    .modal-body {
+
+        padding: 20px;
+
+    }
+
+    .modal-actions,
+    .modal-footer {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .cancel-btn,
+    .save-btn {
+
+        width: 100%;
+
+    }
+
+}
+
+
+/* =========================================================
+   INTERVENTION TABLE ACTIONS
+========================================================= */
+
+.intervention-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   HISTORY BUTTON
+========================================================= */
+
+.history-action-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    height: 38px;
+
+    padding: 0 14px;
+
+    border: 1px solid #2f8f5b;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #24784b;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+.history-action-btn i {
+
+    font-size: 13px;
+
+}
+
+.history-action-btn:hover {
+
+    background: #edf8f2;
+
+    border-color: #24784b;
+
+    color: #1d6b42;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 3px 8px rgba(36, 120, 75, 0.10);
+
+}
+
+.history-action-btn:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* =========================================================
+   ADD BUTTON
+========================================================= */
+
+.add-action-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    height: 38px;
+
+    padding: 0 15px;
+
+    border: 1px solid #2f8f5b;
+
+    border-radius: 9px;
+
+    background: #2f8f5b;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+.add-action-btn i {
+
+    font-size: 12px;
+
+}
+
+.add-action-btn:hover {
+
+    background: #267d4e;
+
+    border-color: #267d4e;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 4px 10px rgba(36, 120, 75, 0.18);
+
+}
+
+.add-action-btn:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* =========================================================
+   ACTION COLUMN
+========================================================= */
+
+.table-wrapper table th:last-child,
+.table-wrapper table td:last-child {
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .intervention-actions {
+
+        gap: 5px;
+
+    }
+
+    .history-action-btn,
+    .add-action-btn {
+
+        height: 35px;
+
+        padding: 0 10px;
+
+        font-size: 12px;
+
+    }
+
+    .history-action-btn i,
+    .add-action-btn i {
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* =========================================================
+   INTERVENTION HISTORY TABLE
+========================================================= */
+
+.intervention-history-table-wrapper {
+
+    width: 100%;
+
+    overflow: hidden;
+
+}
+
+.intervention-history-table {
+
+    width: 100%;
+
+    min-width: 0 !important;
+
+    max-width: 100%;
+
+    border-collapse: collapse;
+
+    table-layout: fixed;
+
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.intervention-history-table thead {
+
+    background: #f3f8f5;
+
+}
+
+.intervention-history-table th {
+
+    padding: 16px 20px;
+
+    text-align: left;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #164b36;
+
+    border-bottom: 1px solid #dfe9e4;
+
+}
+
+
+/* =========================================================
+   COLUMN WIDTHS
+========================================================= */
+
+.intervention-history-table th:nth-child(1),
+.intervention-history-table td:nth-child(1) {
+
+    width: 25%;
+
+}
+
+.intervention-history-table th:nth-child(2),
+.intervention-history-table td:nth-child(2) {
+
+    width: 50%;
+
+}
+
+.intervention-history-table th:nth-child(3),
+.intervention-history-table td:nth-child(3) {
+
+    width: 25%;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   TABLE ROW
+========================================================= */
+
+.intervention-history-table tbody tr {
+
+    border-bottom: 1px solid #e5ece8;
+
+}
+
+.intervention-history-table tbody tr:last-child {
+
+    border-bottom: none;
+
+}
+
+.intervention-history-table tbody tr:hover {
+
+    background: #f9fbfa;
+
+}
+
+
+/* =========================================================
+   TABLE CELLS
+========================================================= */
+
+.intervention-history-table td {
+
+    padding: 20px;
+
+    font-size: 14px;
+
+    color: #52665d;
+
+    vertical-align: middle;
+
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.history-date {
+
+    font-weight: 500;
+
+    color: #53675e;
+
+}
+
+
+/* =========================================================
+   INTERVENTION TYPE
+========================================================= */
+
+.history-intervention-type {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+}
+
+.history-type-icon {
+
+    width: 30px;
+
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: #eef7f2;
+
+    color: #278b5b;
+
+    flex-shrink: 0;
+
+}
+
+.history-type-icon i {
+
+    font-size: 13px;
+
+}
+
+.history-intervention-type strong {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #38564a;
+
+}
+
+
+/* =========================================================
+   VIEW BUTTON
+========================================================= */
+
+.history-view-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 68px;
+
+    height: 36px;
+
+    padding: 0 14px;
+
+    border: 1px solid #2b8c5b;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #237449;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+
+}
+
+.history-view-btn:hover {
+
+    background: #2b8c5b;
+
+    border-color: #2b8c5b;
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+
+}
+
+.history-view-btn:active {
+
+    transform: translateY(0);
+
+}
+
+
+/* =========================================================
+   INTERVENTION DETAIL MODAL
+========================================================= */
+
+.intervention-detail-modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    max-width: none;
+
+    max-height: none;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    background: rgba(12, 31, 22, 0.48);
+
+    z-index: 1100;
+
+}
+
+.intervention-detail-modal.active {
+
+    display: flex;
+
+}
+
+
+.intervention-detail-modal .modal-content {
+
+    width: 100%;
+
+    max-width: 720px;
+
+    max-height: 90vh;
+
+    background: #FFFFFF;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.18);
+
+    overflow: hidden;
+
+    animation: modalFadeIn 0.22s ease;
+
+}
+
+
+/* =========================================================
+   DETAIL MODAL HEADER
+========================================================= */
+
+.intervention-detail-modal .modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    padding: 24px 26px;
+
+    border-bottom: 1px solid #E6EEE9;
+
+}
+
+.intervention-detail-modal .modal-header h2 {
+
+    color: #163A27;
+
+    font-size: 24px;
+
+    margin-bottom: 5px;
+
+}
+
+.intervention-detail-modal .modal-header p {
+
+    color: #7B8C82;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================================
+   DETAIL MODAL BODY
+========================================================= */
+
+.intervention-detail-modal .intervention-detail-body {
+
+    padding: 26px;
+
+    overflow-y: auto;
+
+    max-height: calc(90vh - 150px);
+
+}
+
+
+/* =========================================================
+   DETAIL ROW
+========================================================= */
+
+.intervention-detail-modal .detail-row {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 18px;
+
+}
+
+.intervention-detail-modal .detail-row span {
+
+    display: block;
+
+    color: #40594B;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-align: left;
+
+}
+
+.intervention-detail-modal .detail-row strong {
+
+    width: 100%;
+
+    min-height: 44px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    padding: 0 13px;
+
+    border: 1px solid #DCE7E0;
+
+    background: #F8FAF9;
+
+    border-radius: 10px;
+
+    color: #30493B;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    text-align: left;
+
+}
+
+
+/* =========================================================
+   CONCERNS / REMARKS
+========================================================= */
+
+.intervention-detail-modal .detail-section {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    margin-bottom: 20px;
+
+    display: block;
+
+    text-align: left;
+
+}
+
+
+/* =========================================================
+   CONCERNS / REMARKS LABEL
+========================================================= */
+
+.intervention-detail-modal .detail-section > span {
+
+    display: block;
+
+    width: 100%;
+
+    margin: 0 0 8px 0;
+
+    padding: 0;
+
+    color: #40594B;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    text-align: left;
+
+}
+
+
+/* =========================================================
+   CONCERNS / REMARKS CONTENT
+========================================================= */
+
+.intervention-detail-modal .detail-section > p {
+
+    width: 100%;
+
+    min-height: 120px;
+
+    box-sizing: border-box;
+
+    display: block !important;
+
+    margin: 0 !important;
+
+    padding: 18px !important;
+
+    border: 1px solid #DCE7E0;
+
+    background: #F8FAF9;
+
+    border-radius: 10px;
+
+    color: #30493B;
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+    text-align: left !important;
+
+    white-space: pre-wrap;
+
+    word-break: break-word;
+
+    overflow-wrap: anywhere;
+
+    align-items: unset !important;
+
+    justify-content: unset !important;
+
+}
+
+
+/* =========================================================
+   DETAIL MODAL FOOTER
+========================================================= */
+
+.intervention-detail-modal .modal-footer {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 18px 26px;
+
+    border-top: 1px solid #E6EEE9;
+
+    background: #FBFCFB;
+
+}
+
+
+/* =========================================================
+   DETAIL MODAL CLOSE BUTTON
+========================================================= */
+
+.intervention-detail-modal .close-modal {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #F4F8F6;
+
+    color: #5B7064;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.intervention-detail-modal .close-modal:hover {
+
+    background: #EAF8EF;
+
+    color: #2E8B57;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .intervention-detail-modal {
+
+        padding: 15px;
+
+    }
+
+    .intervention-detail-modal .intervention-detail-body {
+
+        padding: 20px;
+
+    }
+
+    .intervention-detail-modal .detail-row {
+
+        margin-bottom: 16px;
+
+    }
+
+    .intervention-detail-modal .detail-section {
+
+        margin-top: 18px;
+
+        margin-bottom: 18px;
+
+    }
+
+    .intervention-detail-modal .detail-section > p {
+
+        min-height: 110px;
+
+        padding: 15px !important;
+
+    }
+
+    .intervention-detail-modal .modal-header {
+
+        padding: 20px;
+
+    }
+
+    .intervention-detail-modal .modal-footer {
+
+        padding: 16px 20px;
+
+    }
+
+
+    /* =====================================================
+       ADD INTERVENTION MOBILE
+    ===================================================== */
+
+    .intervention-form-modal {
+
+        max-height: 92vh;
+
+    }
+
+    .intervention-form-modal .modal-body {
+
+        padding: 20px;
+
+    }
+
+    .intervention-form-modal .modal-footer {
+
+        padding: 16px 20px;
+
+    }
+
+}
+
+/* =====================================================
+        ADMIN ALLOWANCE TABLE
+        SCHOLAR PHOTO FIX
+====================================================== */
+
+
+/* Keep the allowance table controlled */
+
+.allowance-table{
+
+    width:100% !important;
+
+    table-layout:fixed !important;
+
+    border-collapse:collapse !important;
+
+}
+
+
+/* Keep rows at normal height */
+
+.allowance-table tbody tr{
+
+    height:58px !important;
+
+}
+
+
+/* Prevent the first column from expanding */
+
+.allowance-table tbody td:first-child{
+
+    width:260px !important;
+
+    max-width:260px !important;
+
+    height:58px !important;
+
+    padding:8px 14px !important;
+
+    overflow:hidden !important;
+
+}
+
+
+/* =====================================================
+        ANY IMAGE INSIDE ALLOWANCE FIRST COLUMN
+====================================================== */
+
+.allowance-table tbody td:first-child img{
+
+    width:38px !important;
+
+    height:38px !important;
+
+    min-width:38px !important;
+
+    min-height:38px !important;
+
+    max-width:38px !important;
+
+    max-height:38px !important;
+
+    object-fit:cover !important;
+
+    object-position:center !important;
+
+    display:block !important;
+
+    flex-shrink:0 !important;
+
+    border-radius:50% !important;
+
+}
+
+
+/* =====================================================
+        SCHOLAR CELL
+====================================================== */
+
+.allowance-table .allowance-scholar-cell{
+
+    width:100% !important;
+
+    height:42px !important;
+
+    min-height:42px !important;
+
+    max-height:42px !important;
+
+    display:flex !important;
+
+    align-items:center !important;
+
+    gap:9px !important;
+
+    overflow:hidden !important;
+
+}
+
+
+/* =====================================================
+        AVATAR CONTAINER
+====================================================== */
+
+.allowance-table .allowance-table-avatar{
+
+    width:38px !important;
+
+    height:38px !important;
+
+    min-width:38px !important;
+
+    min-height:38px !important;
+
+    max-width:38px !important;
+
+    max-height:38px !important;
+
+    flex:0 0 38px !important;
+
+    display:flex !important;
+
+    align-items:center !important;
+
+    justify-content:center !important;
+
+    overflow:hidden !important;
+
+    border-radius:50% !important;
+
+}
+
+
+/* Image inside avatar */
+
+.allowance-table .allowance-table-avatar img{
+
+    width:38px !important;
+
+    height:38px !important;
+
+    min-width:38px !important;
+
+    min-height:38px !important;
+
+    max-width:38px !important;
+
+    max-height:38px !important;
+
+    object-fit:cover !important;
+
+    border-radius:50% !important;
+
+}
+
+
+/* =====================================================
+        SCHOLAR INFORMATION
+====================================================== */
+
+.allowance-table .allowance-scholar-info{
+
+    min-width:0 !important;
+
+    max-width:190px !important;
+
+    overflow:hidden !important;
+
+    display:flex !important;
+
+    flex-direction:column !important;
+
+}
+
+
+.allowance-table .allowance-scholar-info strong{
+
+    display:block !important;
+
+    max-width:100% !important;
+
+    overflow:hidden !important;
+
+    text-overflow:ellipsis !important;
+
+    white-space:nowrap !important;
+
+}
+
+
+.allowance-table .allowance-scholar-info span{
+
+    display:block !important;
+
+    max-width:100% !important;
+
+    overflow:hidden !important;
+
+    text-overflow:ellipsis !important;
+
+    white-space:nowrap !important;
+
+}
+
+
+/* =====================================================
+        EXTRA PROTECTION
+        Prevent global IMG rules from affecting
+        allowance photos
+====================================================== */
+
+.allowance-table img{
+
+    max-width:38px !important;
+
+    max-height:38px !important;
+
+}
+
+
+/* =====================================================
+        TABLE OVERFLOW
+====================================================== */
+
+.allowance-table-wrapper{
+
+    width:100% !important;
+
+    max-width:100% !important;
+
+    overflow-x:auto !important;
+
+    overflow-y:hidden !important;
+
+}

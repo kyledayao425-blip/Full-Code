@@ -1,0 +1,1008 @@
+/* ===============================
+   GOOGLE FONT
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ===============================
+   RESET
+================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#edf1ee;
+    overflow-x:hidden;
+}
+
+
+/* ===============================
+   BACKGROUND
+================================= */
+
+body::before{
+
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+        linear-gradient(rgba(255,255,255,.75),
+        rgba(255,255,255,.75)),
+        url("images/network-bg.png");
+
+    background-size:cover;
+    background-position:center;
+
+    opacity:.22;
+
+    z-index:-1;
+
+}
+
+
+/* ===============================
+   MAIN CONTAINER
+================================= */
+
+.staff-container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+
+/* ===============================
+   SIDEBAR
+================================= */
+
+.sidebar{
+
+    width:255px;
+
+    background:#0b3d28;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    padding:25px 20px;
+
+    box-shadow:5px 0 20px rgba(0,0,0,.18);
+
+}
+
+
+/* ===============================
+   LOGO
+================================= */
+
+.logo-section{
+
+    text-align:center;
+    margin-bottom:45px;
+
+}
+
+.logo-section img{
+
+    width:150px;
+    max-width:100%;
+
+}
+
+
+/* ===============================
+   MENU
+================================= */
+
+.sidebar-menu{
+
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+
+}
+
+
+/* ===============================
+   BUTTONS
+================================= */
+
+.menu-btn{
+
+    width:100%;
+
+    height:52px;
+
+    border-radius:12px;
+
+    border:2px solid rgba(255,255,255,.55);
+
+    background:transparent;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    font-size:15px;
+    font-weight:600;
+
+    transition:.30s ease;
+
+}
+
+
+.menu-btn i{
+
+    font-size:16px;
+
+}
+
+
+.menu-btn:hover{
+
+    background:#145a38;
+
+    transform:translateY(-2px);
+
+    border-color:#2db26c;
+
+}
+
+
+.menu-btn.active{
+
+    background:#145a38;
+
+    border:none;
+
+    box-shadow:
+    0 8px 18px rgba(0,0,0,.20);
+
+}
+
+
+/* ===============================
+   SIDEBAR FOOTER
+================================= */
+
+.sidebar-bottom{
+
+    margin-top:45px;
+
+}
+
+
+.back-btn{
+
+    width:100%;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ededed;
+
+    color:#245438;
+
+    cursor:pointer;
+
+    font-size:15px;
+    font-weight:600;
+
+    transition:.30s;
+
+}
+
+
+.back-btn:hover{
+
+    background:#ffffff;
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ===============================
+   CONTENT
+================================= */
+
+.settings-content{
+
+    flex:1;
+
+    padding:28px 34px;
+
+}
+
+
+/* ===============================
+   HEADER
+================================= */
+
+.page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    margin-bottom:18px;
+
+}
+
+
+.page-header h1{
+
+    font-size:39px;
+
+    color:#1d1d1d;
+
+    font-weight:700;
+
+}
+
+
+.page-header p{
+
+    margin-top:4px;
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+
+/* ===============================
+   WELCOME
+================================= */
+
+.welcome-banner{
+
+    background:#155934;
+
+    color:white;
+
+    padding:14px 36px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    box-shadow:
+    0 8px 18px rgba(0,0,0,.18);
+
+}
+
+
+/* ===============================
+   SETTINGS CARD
+================================= */
+
+.settings-card{
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(8px);
+
+    border-radius:18px;
+
+    padding:22px 25px;
+
+    border:2px solid rgba(18,95,58,.35);
+
+    margin-bottom:20px;
+
+    box-shadow:
+    0 10px 28px rgba(0,0,0,.08);
+
+}
+
+
+/* ===============================
+   CARD TITLE
+================================= */
+
+.card-title{
+
+    margin-bottom:20px;
+
+}
+
+
+.card-title h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#194d33;
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+
+.card-title h2 i{
+
+    color:#245d3d;
+
+    font-size:10px;
+
+}
+
+
+.card-title p{
+
+    margin-top:5px;
+
+    color:#666;
+
+    font-size:14px;
+
+}
+
+
+/* ===============================
+   GENERAL GRID
+================================= */
+
+.general-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    1fr
+    1fr
+    220px;
+
+    gap:35px;
+
+    align-items:center;
+
+}
+
+
+/* ===============================
+   FORM
+================================= */
+
+.left-form,
+.right-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+/* ===============================
+   INPUT
+================================= */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+.input-group label{
+
+    margin-bottom:7px;
+
+    color:#23553b;
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+
+.input-wrapper{
+
+    position:relative;
+
+}
+
+
+.input-wrapper input{
+
+    width:100%;
+
+    height:46px;
+
+    border-radius:9px;
+
+    border:1px solid #9fb4a7;
+
+    padding:0 45px 0 14px;
+
+    background:#f6f8f7;
+
+    outline:none;
+
+    font-size:14px;
+
+    transition:.25s;
+
+}
+
+
+.input-wrapper input:hover{
+
+    border-color:#145934;
+
+}
+
+
+.input-wrapper input:focus{
+
+    border-color:#145934;
+
+    box-shadow:
+    0 0 0 4px rgba(20,89,52,.12);
+
+}
+
+
+.input-wrapper i{
+
+    position:absolute;
+
+    right:15px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    color:#1f5b38;
+
+}
+
+
+/* ===============================
+   SETTINGS IMAGE
+================================= */
+
+.settings-image{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+.settings-image img{
+
+    width:180px;
+
+    max-width:100%;
+
+}
+
+/* ==========================================
+   SYSTEM CONFIGURATION GRID
+========================================== */
+
+.switch-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px 40px;
+
+    margin-top:10px;
+
+}
+
+
+.switch-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:10px 0;
+
+    border-bottom:1px solid rgba(0,0,0,.06);
+
+}
+
+
+.switch-item:last-child{
+
+    border-bottom:none;
+
+}
+
+
+.switch-item h4{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#214d36;
+
+    margin-bottom:4px;
+
+}
+
+
+.switch-item small{
+
+    color:#7b7b7b;
+
+    font-size:13px;
+
+    line-height:1.4;
+
+}
+
+
+/* ==========================================
+   IOS TOGGLE SWITCH
+========================================== */
+
+.switch{
+
+    position:relative;
+
+    display:inline-block;
+
+    width:58px;
+
+    height:30px;
+
+}
+
+
+.switch input{
+
+    display:none;
+
+}
+
+
+.slider{
+
+    position:absolute;
+
+    inset:0;
+
+    cursor:pointer;
+
+    background:#cfd6d2;
+
+    border-radius:50px;
+
+    transition:.35s;
+
+}
+
+
+.slider::before{
+
+    content:"";
+
+    position:absolute;
+
+    height:22px;
+
+    width:22px;
+
+    left:4px;
+
+    bottom:4px;
+
+    background:white;
+
+    border-radius:50%;
+
+    transition:.35s;
+
+    box-shadow:0 3px 8px rgba(0,0,0,.25);
+
+}
+
+
+.switch input:checked + .slider{
+
+    background:#0f5a36;
+
+}
+
+
+.switch input:checked + .slider::before{
+
+    transform:translateX(28px);
+
+}
+
+
+.switch:hover .slider{
+
+    box-shadow:0 0 0 4px rgba(15,90,54,.12);
+
+}
+
+
+/* ==========================================
+   SECURITY GRID
+========================================== */
+
+.security-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 320px;
+
+    gap:40px;
+
+    align-items:start;
+
+}
+
+
+.security-left{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+.security-right{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+
+/* ==========================================
+   CARD HOVER EFFECT
+========================================== */
+
+.settings-card{
+
+    transition:
+        transform .30s ease,
+        box-shadow .30s ease;
+
+}
+
+
+.settings-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.10);
+
+}
+
+
+/* ==========================================
+   BUTTON ANIMATION
+========================================== */
+
+.menu-btn,
+.back-btn{
+
+    transition:
+        .30s ease;
+
+}
+
+
+.menu-btn:active,
+.back-btn:active{
+
+    transform:scale(.98);
+
+}
+
+
+/* ==========================================
+   INPUT ANIMATION
+========================================== */
+
+.input-wrapper input{
+
+    transition:
+        border-color .30s,
+        box-shadow .30s,
+        background .30s;
+
+}
+
+
+.input-wrapper input:focus{
+
+    background:#ffffff;
+
+}
+
+
+/* ==========================================
+   FADE ANIMATION
+========================================== */
+
+.settings-card{
+
+    animation:fadeUp .55s ease;
+
+}
+
+
+.settings-card:nth-child(2){
+
+    animation-delay:.10s;
+
+}
+
+
+.settings-card:nth-child(3){
+
+    animation-delay:.20s;
+
+}
+
+
+.settings-card:nth-child(4){
+
+    animation-delay:.30s;
+
+}
+
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   HEADER ANIMATION
+========================================== */
+
+.page-header{
+
+    animation:fadeHeader .6s ease;
+
+}
+
+
+@keyframes fadeHeader{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+
+::-webkit-scrollbar-track{
+
+    background:#edf2ef;
+
+}
+
+
+::-webkit-scrollbar-thumb{
+
+    background:#0f5a36;
+
+    border-radius:20px;
+
+}
+
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#0b4428;
+
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+    .general-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .settings-image{
+
+        order:-1;
+
+    }
+
+    .settings-image img{
+
+        width:160px;
+
+    }
+
+    .security-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+@media(max-width:900px){
+
+    .staff-container{
+
+        flex-direction:column;
+
+    }
+
+    .sidebar{
+
+        width:100%;
+
+        height:auto;
+
+    }
+
+    .sidebar-menu{
+
+        flex-direction:row;
+
+        flex-wrap:wrap;
+
+    }
+
+    .menu-btn{
+
+        flex:1;
+
+    }
+
+    .page-header{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .welcome-banner{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .switch-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .settings-content{
+
+        padding:18px;
+
+    }
+
+    .page-header h1{
+
+        font-size:30px;
+
+    }
+
+    .card-title h2{
+
+        font-size:20px;
+
+    }
+
+    .switch-item{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+}

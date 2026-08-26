@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | User Management</title>
+
+
+    <!-- GLOBAL ADMIN CSS -->
+
+    <link rel="stylesheet"
+          href="../multivalue/global-admin.css">
+
+    <link rel="stylesheet"
+          href="admin-users.css">
+
+
+    <!-- FAVICON -->
+
+    <link rel="icon"
+          type="image/png"
+          href="../image/JPIC.IDC LOGO.png">
+
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <!-- POPPINS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+    <!-- =================================================
+                        SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <div class="logo-section">
+
+            <div class="logo">
+
+                <img src="../image/JPIC.IDC LOGO.png"
+                     alt="JPIC.IDC Logo">
+
+            </div>
+
+
+            <h2>
+                JPIC.IDC
+            </h2>
+
+
+            <span>
+                Scholarship Management
+            </span>
+
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+
+            <a href="admin-dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="admin-users.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>
+                    Users
+                </span>
+
+            </a>
+
+
+            <a href="admin-tracking.html">
+
+                <i class="fa-solid fa-list-check"></i>
+
+                <span>
+                    Scholars
+                </span>
+
+            </a>
+
+             <a href="admin-intervention.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>
+                    Interventions
+                </span>
+
+            </a>
+
+
+            <a href="admin-allowances.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>
+                    Allowances
+                </span>
+
+            </a>
+
+            <a href="admin-academics.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>
+                    Academics
+                </span>
+
+            </a>
+
+
+            
+
+
+        </nav>
+
+
+        <!-- ADMIN PROFILE -->
+
+        <div class="admin-profile"
+             id="profileDropdown">
+
+
+            <img src="../image/sample Profile.webp"
+                 alt="Administrator">
+
+
+            <div class="profile-info">
+
+                <h4>
+                    John Moreto
+                </h4>
+
+                <span>
+                    Administrator
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-chevron-down arrow"></i>
+
+
+            <div class="profile-menu"
+                 id="profileMenu">
+
+
+                <a href="admin-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        View Profile
+                    </span>
+
+                </a>
+
+
+                <a href="../index.html"
+                   class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Log Out
+                    </span>
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+                        MAIN CONTENT
+    ================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+                            HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+
+            <div class="page-title">
+
+                <span class="page-label">
+                    ADMINISTRATION
+                </span>
+
+
+                <h1>
+                    User Management
+                </h1>
+
+
+                <p>
+                    Manage system users and authorized personnel.
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+
+                <div class="calendar">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input type="date"
+                           id="userDate">
+
+                </div>
+
+
+                <button class="notification"
+                        type="button"
+                        aria-label="Notifications">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+                <button class="profile-btn"
+                        type="button"
+                        aria-label="Administrator Profile">
+
+                    <img src="../image/sample Profile.webp"
+                         alt="Administrator">
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+                    PAGE INTRO
+        ================================================== -->
+
+        <section class="users-intro">
+
+
+            <div class="users-intro-content">
+
+
+                <div class="users-intro-icon">
+
+                    <i class="fa-solid fa-user-gear"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span>
+                        ACCOUNT ADMINISTRATION
+                    </span>
+
+
+                    <h2>
+                        Manage system access
+                    </h2>
+
+
+                    <p>
+                        Review authorized personnel,
+                        account status, and assigned roles.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="users-intro-info">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <div>
+
+                    <small>
+                        ACCESS CONTROL
+                    </small>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+                    SECTION HEADER
+        ================================================== -->
+
+        <div class="section-heading">
+
+
+            <div>
+
+                <h2>
+                    User Overview
+                </h2>
+
+                <p>
+                    Current system account statistics
+                </p>
+
+            </div>
+
+
+            <span class="updated-label">
+
+                <span class="status-dot"></span>
+
+                System updated
+
+            </span>
+
+        </div>
+
+
+
+        <!-- =================================================
+                    STATISTICS
+        ================================================== -->
+
+        <section class="users-stats">
+
+
+            <!-- TOTAL -->
+
+            <article class="user-stat-card">
+
+                <div class="stat-top">
+
+
+                    <div class="user-stat-icon green">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </div>
+
+
+                    <span class="stat-tag green">
+                        All Accounts
+                    </span>
+
+                </div>
+
+
+                <div class="user-stat-content">
+
+                    <span>
+                        Total Users
+                    </span>
+
+
+                    <strong id="totalUsers">
+                        0
+                    </strong>
+
+
+                    <small>
+                        Registered system accounts
+                    </small>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- STAFF -->
+
+            <article class="user-stat-card">
+
+                <div class="stat-top">
+
+
+                    <div class="user-stat-icon blue">
+
+                        <i class="fa-solid fa-user-group"></i>
+
+                    </div>
+
+
+                    <span class="stat-tag blue">
+                        Personnel
+                    </span>
+
+                </div>
+
+
+                <div class="user-stat-content">
+
+                    <span>
+                        Staff
+                    </span>
+
+
+                    <strong id="staffUsers">
+                        0
+                    </strong>
+
+
+                    <small>
+                        Active staff accounts
+                    </small>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- ADMIN -->
+
+            <article class="user-stat-card">
+
+                <div class="stat-top">
+
+
+                    <div class="user-stat-icon purple">
+
+                        <i class="fa-solid fa-user-shield"></i>
+
+                    </div>
+
+
+                    <span class="stat-tag purple">
+                        Secure Access
+                    </span>
+
+                </div>
+
+
+                <div class="user-stat-content">
+
+                    <span>
+                        Administrators
+                    </span>
+
+
+                    <strong id="adminUsers">
+                        0
+                    </strong>
+
+
+                    <small>
+                        System administrators
+                    </small>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+                    USER DIRECTORY
+        ================================================== -->
+
+        <section class="users-card">
+
+
+            <!-- HEADER -->
+
+            <div class="users-card-header">
+
+
+                <div class="users-heading">
+
+                    <span>
+                        USER DIRECTORY
+                    </span>
+
+
+                    <h2>
+                        Master Registry
+                    </h2>
+
+
+                    <p>
+                        View and manage registered system users.
+                    </p>
+
+                </div>
+
+
+                <button class="add-user-btn"
+                        id="addUserBtn"
+                        type="button">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Add User
+
+                </button>
+
+            </div>
+
+
+
+            <!-- TOOLBAR -->
+
+            <div class="users-toolbar">
+
+
+                <div class="user-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+
+                    <input type="search"
+                           id="searchInput"
+                           placeholder="Search by name, ID, role or area..."
+                           autocomplete="off">
+
+                </div>
+
+
+                <button class="user-filter-btn"
+                        id="filterBtn"
+                        type="button">
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                    Filters
+
+                </button>
+
+            </div>
+
+
+
+            <!-- FILTER PANEL -->
+
+            <div class="user-filter-panel"
+                 id="filterPanel">
+
+
+                <div class="filter-field">
+
+                    <label for="roleFilter">
+                        Role
+                    </label>
+
+
+                    <select id="roleFilter">
+
+                        <option value="all">
+                            All Roles
+                        </option>
+
+                        <option value="Staff">
+                            Staff
+                        </option>
+
+                        <option value="Administrator">
+                            Administrator
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="statusFilter">
+                        Status
+                    </label>
+
+
+                    <select id="statusFilter">
+
+                        <option value="all">
+                            All Status
+                        </option>
+
+                        <option value="Active">
+                            Active
+                        </option>
+
+                        <option value="Inactive">
+                            Inactive
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button type="button"
+                        id="clearFilters">
+
+                    Clear Filters
+
+                </button>
+
+            </div>
+
+
+
+            <!-- TABLE -->
+
+            <div class="users-table-wrapper">
+
+
+                <table class="users-table">
+
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                USER
+                            </th>
+
+                            <th>
+                                ROLE
+                            </th>
+
+                            <th>
+                                ASSIGNED AREA
+                            </th>
+
+                            <th>
+                                STATUS
+                            </th>
+
+                            <th>
+                                LAST LOGIN
+                            </th>
+
+                            <th class="action-column">
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="tableBody">
+
+
+                        <tr data-role="Staff"
+                            data-status="Active">
+
+
+                            <td>
+
+                                <div class="user-profile-cell">
+
+                                    <img src="../image/sample Profile.webp"
+                                         alt="James Harden">
+
+                                    <div>
+
+                                        <strong>
+                                            James Harden
+                                        </strong>
+
+                                        <span>
+                                            ID-2024
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="role-badge staff">
+                                    Staff
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                Pardo Elementary
+                            </td>
+
+
+                            <td>
+
+                                <span class="status-badge active">
+
+                                    <i class="fa-solid fa-circle"></i>
+
+                                    Active
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                Jul 18, 2026 · 2:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <button class="user-action"
+                                        type="button"
+                                        aria-label="User actions">
+
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <tr data-role="Staff"
+                            data-status="Active">
+
+
+                            <td>
+
+                                <div class="user-profile-cell">
+
+                                    <img src="../image/sample Profile.webp"
+                                         alt="LeBron James">
+
+                                    <div>
+
+                                        <strong>
+                                            LeBron James
+                                        </strong>
+
+                                        <span>
+                                            ID-2025
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="role-badge staff">
+                                    Staff
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                Pardo Elementary
+                            </td>
+
+
+                            <td>
+
+                                <span class="status-badge active">
+
+                                    <i class="fa-solid fa-circle"></i>
+
+                                    Active
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                Jul 18, 2026 · 2:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <button class="user-action"
+                                        type="button"
+                                        aria-label="User actions">
+
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+
+
+                        <tr data-role="Staff"
+                            data-status="Active">
+
+
+                            <td>
+
+                                <div class="user-profile-cell">
+
+                                    <img src="../image/sample Profile.webp"
+                                         alt="Stephen Curry">
+
+                                    <div>
+
+                                        <strong>
+                                            Stephen Curry
+                                        </strong>
+
+                                        <span>
+                                            ID-2026
+                                        </span>
+
+                                    </div>
+
+                                </div>
+
+                            </td>
+
+
+                            <td>
+
+                                <span class="role-badge staff">
+                                    Staff
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                Pardo Elementary
+                            </td>
+
+
+                            <td>
+
+                                <span class="status-badge active">
+
+                                    <i class="fa-solid fa-circle"></i>
+
+                                    Active
+
+                                </span>
+
+                            </td>
+
+
+                            <td>
+                                Jul 18, 2026 · 2:30 PM
+                            </td>
+
+
+                            <td>
+
+                                <button class="user-action"
+                                        type="button"
+                                        aria-label="User actions">
+
+                                    <i class="fa-solid fa-ellipsis-vertical"></i>
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+
+                <!-- EMPTY -->
+
+                <div class="users-empty"
+                     id="usersEmpty">
+
+                    <div class="empty-icon">
+
+                        <i class="fa-solid fa-user-slash"></i>
+
+                    </div>
+
+
+                    <h3>
+                        No users found
+                    </h3>
+
+
+                    <p>
+                        Try changing your search or filters.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- FOOTER -->
+
+            <div class="users-footer">
+
+
+                <span id="tableSummary">
+                    Showing 1 to 3 of 151 Entries
+                </span>
+
+
+                <div class="pagination">
+
+
+                    <button type="button"
+                            data-page="prev">
+
+                        <i class="fa-solid fa-chevron-left"></i>
+
+                    </button>
+
+
+                    <button type="button"
+                            class="active"
+                            data-page="1">
+                        1
+                    </button>
+
+
+                    <button type="button"
+                            data-page="2">
+                        2
+                    </button>
+
+
+                    <button type="button"
+                            data-page="3">
+                        3
+                    </button>
+
+
+                    <button type="button"
+                            data-page="4">
+                        4
+                    </button>
+
+
+                    <button type="button"
+                            data-page="5">
+                        5
+                    </button>
+
+
+                    <button type="button"
+                            data-page="next">
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+
+<!-- =====================================================
+                USER ACTION MENU
+====================================================== -->
+
+<div class="user-action-menu"
+     id="userActionMenu">
+
+
+    <button type="button"
+            data-action="view">
+
+        <i class="fa-regular fa-eye"></i>
+
+        View Profile
+
+    </button>
+
+
+    <button type="button"
+            data-action="edit">
+
+        <i class="fa-regular fa-pen-to-square"></i>
+
+        Edit User
+
+    </button>
+
+
+    <button type="button"
+            class="danger"
+            data-action="delete">
+
+        <i class="fa-regular fa-trash-can"></i>
+
+        Delete User
+
+    </button>
+
+
+</div>
+
+
+
+<!-- =====================================================
+                ADD USER DRAWER
+====================================================== -->
+
+<div class="user-drawer-overlay"
+     id="drawerOverlay">
+
+
+    <aside class="user-drawer"
+           id="userDrawer">
+
+
+        <div class="drawer-header">
+
+
+            <div>
+
+                <span>
+                    USER ACCOUNT
+                </span>
+
+
+                <h2>
+                    Add New Profile
+                </h2>
+
+
+                <p>
+                    Create a new authorized system user.
+                </p>
+
+            </div>
+
+
+            <button type="button"
+                    id="closeDrawer">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+
+        <form id="userForm">
+
+
+            <!-- PERSONAL -->
+
+            <div class="form-section">
+
+
+                <div class="form-section-heading">
+
+                    <span>
+                        01
+                    </span>
+
+                    <h3>
+                        Personal Information
+                    </h3>
+
+                </div>
+
+
+                <label for="profileType">
+                    Profile Type
+                </label>
+
+                <select id="profileType">
+
+                    <option value="">
+                        Select profile type
+                    </option>
+
+                    <option value="Staff">
+                        Staff
+                    </option>
+
+                    <option value="Administrator">
+                        Administrator
+                    </option>
+
+                </select>
+
+
+                <label for="fullName">
+                    Full Name
+                </label>
+
+                <input type="text"
+                       id="fullName"
+                       placeholder="Enter full name"
+                       required>
+
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input type="email"
+                       id="email"
+                       placeholder="name@example.com">
+
+
+                <div class="form-two-column">
+
+
+                    <div>
+
+                        <label for="contact">
+                            Contact Number
+                        </label>
+
+                        <input type="text"
+                               id="contact"
+                               placeholder="+63">
+
+                    </div>
+
+
+                    <div>
+
+                        <label for="birthdate">
+                            Date of Birth
+                        </label>
+
+                        <input type="date"
+                               id="birthdate">
+
+                    </div>
+
+
+                </div>
+
+
+                <label for="gender">
+                    Gender
+                </label>
+
+                <select id="gender">
+
+                    <option value="">
+                        Select gender
+                    </option>
+
+                    <option value="Male">
+                        Male
+                    </option>
+
+                    <option value="Female">
+                        Female
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- ACCOUNT -->
+
+            <div class="form-section">
+
+
+                <div class="form-section-heading">
+
+                    <span>
+                        02
+                    </span>
+
+                    <h3>
+                        Account Information
+                    </h3>
+
+                </div>
+
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input type="text"
+                       id="username"
+                       placeholder="Enter username"
+                       required>
+
+
+                <label for="userPassword">
+                    Password
+                </label>
+
+
+                <div class="password-input">
+
+                    <input type="password"
+                           id="userPassword"
+                           placeholder="Create password"
+                           required>
+
+
+                    <button type="button"
+                            id="togglePassword">
+
+                        <i class="fa-regular fa-eye"></i>
+
+                    </button>
+
+                </div>
+
+
+                <label for="role">
+                    Role
+                </label>
+
+                <select id="role"
+                        required>
+
+                    <option value="">
+                        Select role
+                    </option>
+
+                    <option value="Administrator">
+                        Administrator
+                    </option>
+
+                    <option value="Staff">
+                        Staff
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+         
+
+
+               
+
+
+
+            <div class="drawer-actions">
+
+
+                <button type="button"
+                        class="drawer-cancel"
+                        id="cancelUser">
+
+                    Cancel
+
+                </button>
+
+
+                <button type="submit"
+                        class="drawer-save">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Save Profile
+
+                </button>
+
+
+            </div>
+
+
+            <div class="user-welcome">
+
+                <div class="welcome-icon">
+
+                    <i class="fa-solid fa-hands-holding-child"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        Let's Help More Filipino Children
+                    </strong>
+
+                    <p>
+                        Start Their Academic Journey.
+                    </p>
+
+                    <small>
+                        From JPIC Admins
+                    </small>
+
+                </div>
+
+            </div>
+
+
+        </form>
+
+    </aside>
+
+</div>
+
+
+
+<!-- GLOBAL ADMIN JS -->
+
+<script src="../multivalue/main-admin.js"></script>
+
+
+<!-- USERS PAGE JS -->
+
+<script src="admin-users.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Reports</title>
+
+
+    <!-- =================================================
+                    FAVICON
+    ================================================== -->
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../image/JPIC.IDC LOGO.png"
+    >
+
+
+    <!-- =================================================
+                    GLOBAL ADMIN CSS
+    ================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="../multivalue/global-admin.css"
+    >
+
+
+    <!-- =================================================
+                    REPORTS PAGE CSS
+    ================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin-reports.css"
+    >
+
+
+    <!-- =================================================
+                    FONT AWESOME
+    ================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+
+    <!-- =================================================
+                    POPPINS
+    ================================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+                    ADMIN LAYOUT
+====================================================== -->
+
+<div class="admin-layout">
+
+
+    <!-- =================================================
+                        SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+
+        <!-- =================================================
+                            LOGO
+        ================================================== -->
+
+        <div class="logo-section">
+
+
+            <div class="logo">
+
+                <img
+                    src="../image/JPIC.IDC LOGO.png"
+                    alt="JPIC.IDC Logo"
+                >
+
+            </div>
+
+
+            <h2>
+                JPIC.IDC
+            </h2>
+
+
+            <span>
+                Scholarship Management
+            </span>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+                        NAVIGATION
+        ================================================== -->
+
+        <nav class="sidebar-menu">
+
+
+            <!-- DASHBOARD -->
+
+            <a href="admin-dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+
+            <!-- USERS -->
+
+            <a href="admin-users.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>
+                    Users
+                </span>
+
+            </a>
+
+
+
+            <!-- TRACKING -->
+
+            <a href="admin-tracking.html">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <span>
+                    Tracking
+                </span>
+
+            </a>
+
+
+
+            <!-- INTERVENTIONS -->
+
+            <a href="admin-intervention.html">
+
+                <i class="fa-solid fa-hand-holding-heart"></i>
+
+                <span>
+                    Interventions
+                </span>
+
+            </a>
+
+
+
+            <!-- ALLOWANCE -->
+
+            <a href="admin-allowances.html">
+
+                <i class="fa-solid fa-wallet"></i>
+
+                <span>
+                    Allowance
+                </span>
+
+            </a>
+
+
+
+            <!-- ACADEMICS -->
+
+            <a href="admin-academics.html">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <span>
+                    Academics
+                </span>
+
+            </a>
+
+
+
+            <!-- REPORTS -->
+
+            <a
+                href="admin-reports.html"
+                class="active"
+            >
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>
+                    Reports
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+
+        <!-- =================================================
+                        ADMIN PROFILE
+        ================================================== -->
+
+        <div
+            class="admin-profile"
+            id="profileDropdown"
+        >
+
+
+            <img
+                src="/image/sample Profile.webp"
+                alt="Administrator"
+            >
+
+
+            <div class="profile-info">
+
+                <h4>
+                    John Moreto
+                </h4>
+
+                <span>
+                    Administrator
+                </span>
+
+            </div>
+
+
+            <i class="fa-solid fa-chevron-down arrow"></i>
+
+
+
+            <!-- PROFILE MENU -->
+
+            <div
+                class="profile-menu"
+                id="profileMenu"
+            >
+
+
+                <a href="admin-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>
+                        View Profile
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="../index.html"
+                    class="logout"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Log Out
+                    </span>
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =================================================
+                        MAIN CONTENT
+    ================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- =================================================
+                            PAGE HEADER
+        ================================================== -->
+
+        <header class="top-header">
+
+
+            <div class="page-title">
+
+
+                <span class="page-label">
+                    ADMINISTRATION
+                </span>
+
+
+                <h1>
+                    Reports
+                </h1>
+
+
+                <p>
+                    Generate organized reports from scholarship records.
+                </p>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                            HEADER RIGHT
+            ================================================== -->
+
+            <div class="header-right">
+
+
+                <!-- DATE -->
+
+                <div class="calendar">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input
+                        type="date"
+                        id="reportsDate"
+                    >
+
+                </div>
+
+
+
+                <!-- NOTIFICATION -->
+
+                <button
+                    class="notification"
+                    type="button"
+                    aria-label="Notifications"
+                >
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span class="notification-dot"></span>
+
+                </button>
+
+
+
+                <!-- PROFILE -->
+
+                <button
+                    class="profile-btn"
+                    type="button"
+                    aria-label="Administrator Profile"
+                >
+
+                    <img
+                        src="/image/sample Profile.webp"
+                        alt="Profile"
+                    >
+
+                </button>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =================================================
+                    REPORT PAGE INTRODUCTION
+        ================================================== -->
+
+        <section class="reports-welcome">
+
+
+            <div class="reports-welcome-content">
+
+
+                <div class="reports-welcome-icon">
+
+                    <i class="fa-solid fa-file-invoice"></i>
+
+                </div>
+
+
+                <div>
+
+                    <span class="reports-welcome-label">
+                        REPORT CENTER
+                    </span>
+
+
+                    <h2>
+                        Scholarship Reports
+                    </h2>
+
+
+                    <p>
+                        Select the report you need, apply the available
+                        filters, and generate a report for review or export.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="reports-welcome-info">
+
+                <span>
+                    REPORTING
+                </span>
+
+                <strong>
+                    Generate & Preview
+                </strong>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+                    REPORT GENERATOR
+        ================================================== -->
+
+        <section class="panel report-generator-panel">
+
+
+            <!-- =================================================
+                        PANEL HEADER
+            ================================================== -->
+
+            <div class="panel-header">
+
+
+                <div>
+
+                    <span class="panel-label">
+                        REPORT GENERATOR
+                    </span>
+
+
+                    <h3>
+                        Generate a Report
+                    </h3>
+
+
+                    <p>
+                        Choose a report type and apply the appropriate filters.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                        REPORT FORM
+            ================================================== -->
+
+            <form
+                id="reportGeneratorForm"
+                class="report-generator-form"
+            >
+
+
+                <!-- =================================================
+                            REPORT TYPE
+                ================================================== -->
+
+                <div class="form-group">
+
+
+                    <label for="reportType">
+                        Report Type
+                    </label>
+
+
+                    <div class="select-wrapper">
+
+                        <select
+                            id="reportType"
+                            name="report_type"
+                            required
+                        >
+
+                            <option
+                                value=""
+                                selected
+                                disabled
+                            >
+                                Select report type
+                            </option>
+
+
+                            <option value="scholar_summary">
+                                Scholar Summary
+                            </option>
+
+
+                            <option value="academic_performance">
+                                Academic Performance
+                            </option>
+
+
+                            <option value="scholarship_status">
+                                Scholarship Status
+                            </option>
+
+
+                            <option value="sponsor_report">
+                                Sponsor Report
+                            </option>
+
+                        </select>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+
+                    <small>
+                        Select the type of report you want to generate.
+                    </small>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                            SCHOOL YEAR
+                ================================================== -->
+
+                <div class="form-group">
+
+
+                    <label for="schoolYear">
+                        School Year
+                    </label>
+
+
+                    <div class="select-wrapper">
+
+                        <select
+                            id="schoolYear"
+                            name="school_year"
+                        >
+
+                            <option value="">
+                                All School Years
+                            </option>
+
+
+                            <option value="2025-2026">
+                                2025–2026
+                            </option>
+
+
+                            <option value="2024-2025">
+                                2024–2025
+                            </option>
+
+
+                            <option value="2023-2024">
+                                2023–2024
+                            </option>
+
+
+                        </select>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                            STATUS
+                ================================================== -->
+
+                <div class="form-group">
+
+
+                    <label for="reportStatus">
+                        Status
+                    </label>
+
+
+                    <div class="select-wrapper">
+
+                        <select
+                            id="reportStatus"
+                            name="status"
+                        >
+
+                            <option value="">
+                                All Statuses
+                            </option>
+
+
+                            <option value="Active">
+                                Active
+                            </option>
+
+
+                            <option value="Pending">
+                                Pending
+                            </option>
+
+
+                            <option value="Completed">
+                                Completed
+                            </option>
+
+
+                            <option value="Discontinued">
+                                Discontinued
+                            </option>
+
+
+                        </select>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                            SCHOLAR
+                ================================================== -->
+
+                <div
+                    class="form-group"
+                    id="scholarFilterGroup"
+                >
+
+
+                    <label for="reportScholar">
+                        Scholar
+                    </label>
+
+
+                    <div class="select-wrapper">
+
+                        <select
+                            id="reportScholar"
+                            name="scholar_id"
+                        >
+
+                            <option value="">
+                                All Scholars
+                            </option>
+
+                        </select>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                            SPONSOR
+                ================================================== -->
+
+                <div
+                    class="form-group"
+                    id="sponsorFilterGroup"
+                >
+
+
+                    <label for="reportSponsor">
+                        Sponsor
+                    </label>
+
+
+                    <div class="select-wrapper">
+
+                        <select
+                            id="reportSponsor"
+                            name="sponsor_id"
+                        >
+
+                            <option value="">
+                                All Sponsors
+                            </option>
+
+                        </select>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                            ACADEMIC PERIOD
+                ================================================== -->
+
+                <div
+                    class="form-group"
+                    id="academicPeriodGroup"
+                >
+
+
+                    <label for="academicPeriod">
+                        Academic Period
+                    </label>
+
+
+                    <div class="select-wrapper">
+
+                        <select
+                            id="academicPeriod"
+                            name="academic_period"
+                        >
+
+                            <option value="">
+                                All Academic Periods
+                            </option>
+
+
+                            <option value="1st_quarter">
+                                1st Quarter
+                            </option>
+
+
+                            <option value="2nd_quarter">
+                                2nd Quarter
+                            </option>
+
+
+                            <option value="3rd_quarter">
+                                3rd Quarter
+                            </option>
+
+
+                            <option value="4th_quarter">
+                                4th Quarter
+                            </option>
+
+
+                        </select>
+
+
+                        <i class="fa-solid fa-chevron-down"></i>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                        FORM ACTIONS
+                ================================================== -->
+
+                <div class="report-generator-actions">
+
+
+                    <button
+                        type="button"
+                        class="report-reset-btn"
+                        id="resetReportForm"
+                    >
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        class="generate-report-btn"
+                        id="generateReportBtn"
+                    >
+
+                        <i class="fa-solid fa-file-circle-plus"></i>
+
+                        Generate Report
+
+                    </button>
+
+
+                </div>
+
+
+            </form>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+                    REPORT PREVIEW
+        ================================================== -->
+
+        <section
+            class="panel report-preview-panel"
+            id="reportPreviewPanel"
+        >
+
+
+            <!-- =================================================
+                        PREVIEW HEADER
+            ================================================== -->
+
+            <div class="panel-header report-preview-header">
+
+
+                <div>
+
+                    <span class="panel-label">
+                        GENERATED REPORT
+                    </span>
+
+
+                    <h3>
+                        Report Preview
+                    </h3>
+
+
+                    <p>
+                        Review the generated information before printing or exporting.
+                    </p>
+
+                </div>
+
+
+                <!-- PREVIEW ACTIONS -->
+
+                <div class="preview-actions">
+
+
+                    <button
+                        type="button"
+                        class="preview-secondary-btn"
+                        id="printReportBtn"
+                        disabled
+                    >
+
+                        <i class="fa-solid fa-print"></i>
+
+                        Print
+
+                    </button>
+
+
+                    <button
+                        type="button"
+                        class="preview-primary-btn"
+                        id="exportPdfBtn"
+                        disabled
+                    >
+
+                        <i class="fa-solid fa-file-pdf"></i>
+
+                        Export PDF
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                        EMPTY PREVIEW
+            ================================================== -->
+
+            <div
+                class="report-preview-empty"
+                id="reportPreviewEmpty"
+            >
+
+
+                <div class="preview-empty-icon">
+
+                    <i class="fa-regular fa-file-lines"></i>
+
+                </div>
+
+
+                <h4>
+                    No Report Generated
+                </h4>
+
+
+                <p>
+                    Select a report type and filters above,
+                    then click <strong>Generate Report</strong>
+                    to display the report preview.
+                </p>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                        ACTUAL REPORT PREVIEW
+            ================================================== -->
+
+            <div
+                class="report-preview-content"
+                id="reportPreviewContent"
+                hidden
+            >
+
+
+                <!-- =================================================
+                            REPORT DOCUMENT HEADER
+                ================================================== -->
+
+                <div class="report-document-header">
+
+
+                    <div class="report-document-brand">
+
+
+                        <img
+                            src="../image/JPIC.IDC LOGO.png"
+                            alt="JPIC.IDC Logo"
+                        >
+
+
+                        <div>
+
+                            <strong>
+                                JPIC.IDC
+                            </strong>
+
+                            <span>
+                                Scholarship Management System
+                            </span>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="report-document-title">
+
+
+                        <span>
+                            GENERATED REPORT
+                        </span>
+
+
+                        <h2 id="previewReportTitle">
+                            Report
+                        </h2>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                            REPORT INFORMATION
+                ================================================== -->
+
+                <div class="report-document-meta">
+
+
+                    <div class="report-meta-item">
+
+                        <span>
+                            School Year
+                        </span>
+
+                        <strong id="previewSchoolYear">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="report-meta-item">
+
+                        <span>
+                            Generated
+                        </span>
+
+                        <strong id="previewGeneratedDate">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                    <div class="report-meta-item">
+
+                        <span>
+                            Generated By
+                        </span>
+
+                        <strong id="previewGeneratedBy">
+                            Administrator
+                        </strong>
+
+                    </div>
+
+
+                    <div
+                        class="report-meta-item"
+                        id="previewSponsorMeta"
+                    >
+
+                        <span>
+                            Sponsor
+                        </span>
+
+                        <strong id="previewSponsor">
+                            —
+                        </strong>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                        REPORT SUMMARY
+                ================================================== -->
+
+                <div class="report-summary-section">
+
+
+                    <div class="report-section-heading">
+
+
+                        <div>
+
+                            <span>
+                                SUMMARY
+                            </span>
+
+                            <h4>
+                                Report Overview
+                            </h4>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="report-summary-cards">
+
+
+                        <div class="report-summary-card">
+
+                            <span>
+                                Total Scholars
+                            </span>
+
+                            <strong id="previewTotalScholars">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-summary-card">
+
+                            <span>
+                                Passing
+                            </span>
+
+                            <strong id="previewPassing">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-summary-card">
+
+                            <span>
+                                Needs Attention
+                            </span>
+
+                            <strong id="previewAttention">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="report-summary-card">
+
+                            <span>
+                                Pending
+                            </span>
+
+                            <strong id="previewPending">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                        REPORT TABLE
+                ================================================== -->
+
+                <div class="report-table-section">
+
+
+                    <div class="report-section-heading">
+
+
+                        <div>
+
+                            <span>
+                                REPORT DATA
+                            </span>
+
+                            <h4 id="previewTableTitle">
+                                Scholar Records
+                            </h4>
+
+                        </div>
+
+
+                        <span
+                            class="report-record-count"
+                            id="previewRecordCount"
+                        >
+                            0 records
+                        </span>
+
+
+                    </div>
+
+
+
+                    <div class="report-table-wrapper">
+
+
+                        <table
+                            class="report-preview-table"
+                            id="reportPreviewTable"
+                        >
+
+
+                            <thead id="reportPreviewTableHead">
+
+                                <tr>
+
+                                    <th>
+                                        Scholar
+                                    </th>
+
+                                    <th>
+                                        School
+                                    </th>
+
+                                    <th>
+                                        Grade / Year
+                                    </th>
+
+                                    <th>
+                                        Status
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+
+                            <tbody id="reportPreviewTableBody">
+
+                            </tbody>
+
+
+                        </table>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================================
+                        REPORT FOOTER
+                ================================================== -->
+
+                <div class="report-document-footer">
+
+
+                    <span>
+                        Generated through the JPIC.IDC Scholarship Management System.
+                    </span>
+
+
+                    <span id="previewReportReference">
+                        Report Reference: —
+                    </span>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+                    RECENT REPORTS
+        ================================================== -->
+
+        <section class="panel recent-reports-panel">
+
+
+            <!-- =================================================
+                        PANEL HEADER
+            ================================================== -->
+
+            <div class="panel-header">
+
+
+                <div>
+
+                    <span class="panel-label">
+                        REPORT HISTORY
+                    </span>
+
+
+                    <h3>
+                        Recent Reports
+                    </h3>
+
+
+                    <p>
+                        Previously generated reports for accountability and reference.
+                    </p>
+
+                </div>
+
+
+                <span class="report-history-status">
+
+                    <span class="history-status-dot"></span>
+
+                    Report History
+
+                </span>
+
+
+            </div>
+
+
+
+            <!-- =================================================
+                        REPORT HISTORY TABLE
+            ================================================== -->
+
+            <div class="recent-reports-wrapper">
+
+
+                <table class="recent-reports-table">
+
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                Report
+                            </th>
+
+                            <th>
+                                Report Type
+                            </th>
+
+                            <th>
+                                Generated By
+                            </th>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                            <th>
+                                Action
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="recentReportsBody">
+
+
+                        <!--
+                            Database-generated report history
+                            will be inserted here by reports.js.
+                        -->
+
+
+                        <tr class="reports-empty-row">
+
+
+                            <td colspan="6">
+
+
+                                <div class="reports-history-empty">
+
+
+                                    <div class="history-empty-icon">
+
+                                        <i class="fa-regular fa-folder-open"></i>
+
+                                    </div>
+
+
+                                    <div>
+
+                                        <strong>
+                                            No generated reports yet
+                                        </strong>
+
+
+                                        <span>
+                                            Generated reports will appear here.
+                                        </span>
+
+                                    </div>
+
+
+                                </div>
+
+
+                            </td>
+
+
+                        </tr>
+
+
+                    </tbody>
+
+
+                </table>
+
+
+            </div>
+
+
+        </section>
+
+
+
+    </main>
+
+
+</div>
+
+
+
+<!-- =====================================================
+                REPORT GENERATION STATUS MODAL
+====================================================== -->
+
+<div
+    class="report-status-overlay"
+    id="reportStatusModal"
+    aria-hidden="true"
+>
+
+
+    <div
+        class="report-status-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="reportStatusTitle"
+    >
+
+
+        <div class="report-status-icon">
+
+            <i
+                class="fa-solid fa-circle-check"
+                id="reportStatusIcon"
+            ></i>
+
+        </div>
+
+
+        <div class="report-status-content">
+
+
+            <h3 id="reportStatusTitle">
+                Report Generated
+            </h3>
+
+
+            <p id="reportStatusMessage">
+                The report has been generated successfully.
+            </p>
+
+
+        </div>
+
+
+        <button
+            type="button"
+            class="report-status-close"
+            id="reportStatusClose"
+            aria-label="Close"
+        >
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =====================================================
+                    GLOBAL ADMIN JS
+====================================================== -->
+
+<script src="../multivalue/main-admin.js"></script>
+
+
+
+<!-- =====================================================
+                    REPORTS PAGE JS
+====================================================== -->
+
+<script src="admin-reports.js"></script>
+
+
+</body>
+
+</html>

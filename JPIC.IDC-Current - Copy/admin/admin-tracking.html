@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JPIC.IDC | Tracking</title>
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="../image/JPIC.IDC LOGO.png"
+    >
+
+
+    <link rel="stylesheet"
+          href="../multivalue/global-admin.css">
+
+    <link rel="stylesheet"
+          href="admin-tracking.css">
+
+    <link rel="icon"
+          type="image/png"
+          href="/image/JPIC.IDC LOGO.png">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+    <!-- =================================================
+                    SIDEBAR
+    ================================================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo-section">
+
+            <div class="logo">
+
+                <img src="../image/JPIC.IDC LOGO.png"
+                     alt="JPIC.IDC Logo">
+
+            </div>
+
+            <h2>JPIC.IDC</h2>
+
+            <span>Scholarship Management</span>
+
+        </div>
+
+
+        <nav class="sidebar-menu">
+
+            <a href="admin-dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="admin-users.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>Users</span>
+
+            </a>
+
+
+            <a href="admin-tracking.html"
+               class="active">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <span>Tracking</span>
+
+            </a>
+
+
+            <a href="admin-intervention.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>Interventions</span>
+
+            </a>
+
+            <a href="admin-allowances.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>Alowance</span>
+
+            </a>
+
+              <a href="admin-academics.html">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <span>Academics</span>
+
+            </a>
+
+
+            
+
+        </nav>
+
+
+        <!-- PROFILE -->
+
+        <div class="admin-profile"
+             id="profileDropdown">
+
+            <img src="../image/sample Profile.webp"
+                 alt="Administrator">
+
+            <div class="profile-info">
+
+                <h4>John Moreto</h4>
+
+                <span>Administrator</span>
+
+            </div>
+
+            <i class="fa-solid fa-chevron-down arrow"></i>
+
+
+            <div class="profile-menu"
+                 id="profileMenu">
+
+                <a href="admin-profile.html">
+
+                    <i class="fa-regular fa-user"></i>
+
+                    <span>View Profile</span>
+
+                </a>
+
+
+                <a href="../index.html"
+                   class="logout">
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>Log Out</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================================
+                    MAIN CONTENT
+    ================================================== -->
+
+    <main class="main-content">
+
+
+        <!-- TOP HEADER -->
+
+        <header class="top-header">
+
+            <div class="page-title">
+
+                <h1>Tracking</h1>
+
+                <p>
+                    Monitor and manage registered scholars
+                </p>
+
+            </div>
+
+
+            <div class="header-right">
+
+                <div class="calendar">
+
+                    <i class="fa-regular fa-calendar"></i>
+
+                    <input type="date">
+
+                </div>
+
+
+                <button class="notification"
+                        type="button">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                </button>
+
+
+                <button class="profile-btn"
+                        type="button">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+                    TRACKING CONTENT
+        ================================================== -->
+
+        <section class="tracking-page">
+
+
+            <!-- INTRO -->
+
+            <div class="tracking-intro">
+
+
+                <div class="tracking-intro-left">
+
+
+                    <div class="tracking-intro-icon">
+
+                        <i class="fa-solid fa-graduation-cap"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            SCHOLAR MONITORING
+                        </span>
+
+
+                        <h2>
+                            Scholar Records
+                        </h2>
+
+
+                        <p>
+                            View, monitor and manage registered
+                            scholars in the scholarship system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="tracking-total">
+
+                    <span>
+                        TOTAL SCHOLARS
+                    </span>
+
+
+                    <strong id="totalScholars">
+                        0
+                    </strong>
+
+
+                    <small>
+                        Registered records
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- TRACKING CARD -->
+
+            <section class="tracking-card">
+
+
+                <!-- CARD HEADER -->
+
+                <!-- CARD HEADER -->
+
+<div class="tracking-card-header">
+
+
+    <div class="tracking-heading">
+
+        <span>
+            SCHOLAR RECORDS
+        </span>
+
+
+        <h2>
+            Scholar Registry
+        </h2>
+
+
+        <p>
+            Manage scholar information and
+            scholarship records.
+        </p>
+
+    </div>
+
+
+    <button class="new-entry-btn"
+            id="newEntryBtn"
+            type="button">
+
+        <i class="fa-solid fa-plus"></i>
+
+        Add Scholar
+
+    </button>
+
+
+</div>
+
+
+
+                <!-- TABS -->
+
+                <div class="tracking-tabs">
+
+
+                    <button class="tracking-tab active"
+                            data-tab="all"
+                            type="button">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        All Scholars
+
+                    </button>
+
+
+                    <button class="tracking-tab"
+                            data-tab="active"
+                            type="button">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Active
+
+                    </button>
+
+
+                    <button class="tracking-tab"
+                            data-tab="attention"
+                            type="button">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                        Needs Attention
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- TOOLBAR -->
+
+                <div class="tracking-toolbar">
+
+
+                    <div class="tracking-search">
+
+                        <i class="fa-solid fa-magnifying-glass"></i>
+
+
+                        <input
+                            type="search"
+                            id="trackingSearch"
+                            placeholder="Search scholar, ID or school..."
+                            autocomplete="off">
+
+                    </div>
+
+
+                    <div class="tracking-filter-info">
+
+                        <i class="fa-solid fa-filter"></i>
+
+                        <span id="resultCount">
+                            0 Records
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TABLE -->
+
+                <div class="tracking-table-wrapper">
+
+
+                    <table class="tracking-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Scholar ID
+                                </th>
+
+                                <th>
+                                    Student Name
+                                </th>
+
+                                <th>
+                                    School
+                                </th>
+
+                                <th>
+                                    Grade / Year
+                                </th>
+
+                                <th>
+                                    Average
+                                </th>
+
+                                <th>
+                                    Academic
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                                <th>
+                                    Updated
+                                </th>
+
+                                <th class="tracking-action-column">
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="trackingBody">
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY -->
+
+                    <div class="tracking-empty"
+                         id="trackingEmpty">
+
+                        <div class="tracking-empty-icon">
+
+                            <i class="fa-solid fa-user-graduate"></i>
+
+                        </div>
+
+
+                        <h3>
+                            No scholars found
+                        </h3>
+
+
+                        <p>
+                            Try another scholar name,
+                            ID or school.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FOOTER -->
+
+                <div class="tracking-footer">
+
+
+                    <span id="trackingSummary">
+                        Showing 0 of 0 Entries
+                    </span>
+
+
+                    <div class="tracking-pagination"
+                         id="trackingPagination">
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+
+<!-- =================================================
+                SCHOLAR DRAWER
+================================================== -->
+
+<div class="scholar-drawer-overlay"
+     id="scholarDrawerOverlay"></div>
+
+
+<aside class="scholar-drawer"
+       id="scholarDrawer">
+
+
+    <div class="scholar-drawer-header">
+
+        <div>
+
+            <span id="drawerModeLabel">
+                SCHOLAR RECORD
+            </span>
+
+            <h2 id="drawerTitle">
+                Scholar Information
+            </h2>
+
+        </div>
+
+
+        <button type="button"
+                id="closeScholarDrawer"
+                class="drawer-close">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+    </div>
+
+
+
+    <form id="scholarForm">
+
+
+        <input type="hidden"
+               id="scholarDatabaseId"
+               name="id">
+
+
+        <!-- PERSONAL -->
+
+        <div class="drawer-section">
+
+            <div class="drawer-section-title">
+
+                <i class="fa-solid fa-user"></i>
+
+                Personal Information
+
+            </div>
+
+
+            <div class="drawer-grid">
+
+
+                <div class="drawer-field">
+
+                    <label>Scholar ID</label>
+
+                    <input type="text"
+                           id="scholarId"
+                           name="scholar_id"
+                           required>
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>LRN Number</label>
+
+                    <input type="text"
+                           id="lrnNumber"
+                           name="lrn_number">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>First Name</label>
+
+                    <input type="text"
+                           id="firstName"
+                           name="first_name"
+                           required>
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Middle Name</label>
+
+                    <input type="text"
+                           id="middleName"
+                           name="middle_name">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Last Name</label>
+
+                    <input type="text"
+                           id="lastName"
+                           name="last_name"
+                           required>
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Gender</label>
+
+                    <select id="gender"
+                            name="gender">
+
+                        <option value="">Select</option>
+
+                        <option value="Male">
+                            Male
+                        </option>
+
+                        <option value="Female">
+                            Female
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Birth Date</label>
+
+                    <input type="date"
+                           id="birthDate"
+                           name="birth_date">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Age</label>
+
+                    <input type="number"
+                           id="age"
+                           name="age">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ADDRESS -->
+
+        <div class="drawer-section">
+
+            <div class="drawer-section-title">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                Address
+
+            </div>
+
+
+            <div class="drawer-grid">
+
+
+                <div class="drawer-field">
+
+                    <label>Area Code</label>
+
+                    <input type="text"
+                           id="areaCode"
+                           name="area_code">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Barangay / City</label>
+
+                    <input type="text"
+                           id="barangayCity"
+                           name="barangay_city">
+
+                </div>
+
+
+                <div class="drawer-field full">
+
+                    <label>Complete Address</label>
+
+                    <textarea id="completeAddress"
+                              name="complete_address"
+                              rows="2"></textarea>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SCHOOL -->
+
+        <div class="drawer-section">
+
+            <div class="drawer-section-title">
+
+                <i class="fa-solid fa-school"></i>
+
+                School Information
+
+            </div>
+
+
+            <div class="drawer-grid">
+
+
+                <div class="drawer-field full">
+
+                    <label>School Name</label>
+
+                    <input type="text"
+                           id="schoolName"
+                           name="school_name">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>School Level</label>
+
+                    <input type="text"
+                           id="schoolLevel"
+                           name="school_level">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Grade / Year</label>
+
+                    <input type="text"
+                           id="gradeYear"
+                           name="grade_year">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>School ID</label>
+
+                    <input type="text"
+                           id="schoolId"
+                           name="school_id">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Average Grade</label>
+
+                    <input type="text"
+                           id="averageGrade"
+                           name="average_grade">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Academic Status</label>
+
+                    <input type="text"
+                           id="academicStatus"
+                           name="academic_status">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Target Grade</label>
+
+                    <input type="text"
+                           id="targetGrade"
+                           name="target_grade">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SCHOLARSHIP -->
+
+        <div class="drawer-section">
+
+            <div class="drawer-section-title">
+
+                <i class="fa-solid fa-award"></i>
+
+                Scholarship
+
+            </div>
+
+
+            <div class="drawer-grid">
+
+
+                <div class="drawer-field">
+
+                    <label>Status</label>
+
+                    <select id="scholarStatus"
+                            name="status">
+
+                        <option value="Active">
+                            Active
+                        </option>
+
+                        <option value="Pending">
+                            Pending
+                        </option>
+
+                        <option value="Completed">
+                            Completed
+                        </option>
+
+                        <option value="Discontinued">
+                            Discontinued
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Years Sponsored</label>
+
+                    <input type="text"
+                           id="yearsSponsored"
+                           name="years_sponsored">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Monthly Income</label>
+
+                    <input type="text"
+                           id="monthlyIncome"
+                           name="monthly_income">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FAMILY -->
+
+        <div class="drawer-section">
+
+            <div class="drawer-section-title">
+
+                <i class="fa-solid fa-people-roof"></i>
+
+                Family / Guardian
+
+            </div>
+
+
+            <div class="drawer-grid">
+
+
+                <div class="drawer-field">
+
+                    <label>Father Name</label>
+
+                    <input type="text"
+                           id="fatherName"
+                           name="father_name">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Father Occupation</label>
+
+                    <input type="text"
+                           id="fatherOccupation"
+                           name="father_occupation">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Mother Name</label>
+
+                    <input type="text"
+                           id="motherName"
+                           name="mother_name">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Mother Occupation</label>
+
+                    <input type="text"
+                           id="motherOccupation"
+                           name="mother_occupation">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Guardian Name</label>
+
+                    <input type="text"
+                           id="guardianName"
+                           name="guardian_name">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Guardian Relation</label>
+
+                    <input type="text"
+                           id="guardianRelation"
+                           name="guardian_relation">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Guardian Contact</label>
+
+                    <input type="text"
+                           id="guardianContact"
+                           name="guardian_contact">
+
+                </div>
+
+
+                <div class="drawer-field">
+
+                    <label>Guardian Occupation</label>
+
+                    <input type="text"
+                           id="guardianOccupation"
+                           name="guardian_occupation">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DRAWER FOOTER -->
+
+        <div class="scholar-drawer-footer"
+             id="drawerFooter">
+
+            <button type="button"
+                    class="drawer-cancel-btn"
+                    id="drawerCancelBtn">
+
+                Cancel
+
+            </button>
+
+
+            <button type="submit"
+                    class="drawer-save-btn"
+                    id="drawerSaveBtn">
+
+                <i class="fa-solid fa-floppy-disk"></i>
+
+                Save Changes
+
+            </button>
+
+        </div>
+
+
+    </form>
+
+</aside>
+
+
+
+<!-- DELETE CONFIRMATION -->
+
+<div class="delete-modal-overlay"
+     id="deleteModal">
+
+    <div class="delete-modal">
+
+        <div class="delete-icon">
+
+            <i class="fa-solid fa-trash"></i>
+
+        </div>
+
+
+        <h3>
+            Delete Scholar?
+        </h3>
+
+
+        <p id="deleteMessage">
+            Are you sure you want to permanently
+            delete this scholar record?
+        </p>
+
+
+        <div class="delete-actions">
+
+            <button type="button"
+                    id="cancelDelete">
+
+                Cancel
+
+            </button>
+
+
+            <button type="button"
+                    id="confirmDelete">
+
+                <i class="fa-solid fa-trash"></i>
+
+                Delete Scholar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- JAVASCRIPT -->
+
+<script src="../multivalue/main-admin.js"></script>
+
+<script src="admin-tracking.js"></script>
+
+
+</body>
+
+</html>
